@@ -56,7 +56,7 @@ Everything the run needs is in the git clone: `documents/*.pdf`, `data/annotatio
 ## Quick start
 
 ```bash
-# full run: smoke -> S4 battery (20 docs x 2 layers x 5 methods) -> judge
+# full run: smoke -> S4 battery (20 docs x 2 layers x 6 methods) -> judge
 JOB=all bash farit/hub/run_on_hub.sh
 
 # or step by step
@@ -90,10 +90,10 @@ BASE_URL=http://127.0.0.1:8000 JOB=battery bash farit/hub/run_on_hub.sh
 
 ## What each job computes
 
-- **smoke** — 1 doc (`sds_05`), both layers, all 5 methods. Asserts the predictions
+- **smoke** — 1 doc (`sds_05`), both layers, all 6 methods. Asserts the predictions
   are non-empty, which is how a wrong `chat_template_kwargs` (thinking channel
   reopening, TASK-010) shows up immediately.
-- **battery** — the S4 baseline table (`M1..M5`) on the full dev split
+- **battery** — the S4 baseline table (`M1..M6`) on the full dev split
   (20 docs × 2 layers), for an apples-to-apples speed/parity check against the
   local MLX numbers. Writes `s4_M*_{native,ocr}.json` + metas.
 - **judge** — the pointwise reranker (`llm_reranker.py --backend openai`) scoring
@@ -125,6 +125,3 @@ JSON/MD, a tarball of all prediction JSONs+metas, the judge JSON/MD, and
 - The client always sends `chat_template_kwargs={"enable_thinking": false}` and
   `seed=0`; if a server rejects those fields the backend retries without them
   (and the smoke assertion will then flag the thinking-channel collapse).
-- **Not yet runnable:** the `M6 = Qwen3.5-2B + simple section/entity rules`
-  baseline (steering note p.2 / Argon teardown) still needs to be implemented
-  before it can be scheduled — see the task board.

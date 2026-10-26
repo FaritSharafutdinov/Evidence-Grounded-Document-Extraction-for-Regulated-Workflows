@@ -37,7 +37,7 @@ Source: `steering/2026-10-22-note.md` (latest; sharpens `steering/2026-10-19-not
 - **`farit/hub/run_on_hub.sh`** (agent: `.opencode/agents/hub-runner.md`) drives the full run on the IDH A100 (vLLM). Canonical config = `Qwen/Qwen3.5-2B` **bf16**; local MLX-4bit is dev-only.
 - **First hub run found a real bug** (M1/M3/M5 ≈ 0% joint): M1/M2 prompt templates used a flat `page`/`quote` shape while the request enforced the nested `LlmOutput` schema — fine on MLX, broken on vLLM (`evidence: null`). **Fixed** (commit `a51ad2b`) + regression gates (`farit/tests/`, runner citation-contract gate).
 - **Canonical run DONE** (hub bf16, `farit/logs/TASK-020/`): M1 18.6/11.4, M2 21.4/9.3, M3 18.6/12.1, **M4 55.0/30.7**, M5 20.7/15.7, **M6 17.9/8.6**. S5/S6 recomputed on these predictions (S5 taxonomy evidence 14 / reasoning 9 / values 1 / entity 0; S6 **1236 calls / 3.95M tokens**).
-- **Judge** (hub, 2B, full run): 1349 pages/layer, ~0.11 s/page; native `complete@3 = 0.694` — *below* naive order (0.696). ⚠ The "~26× vs the Mac" speed figure is **withdrawn** (no artifact pins a Mac-2B-bf16 baseline; critic N14).
+- **Judge** (hub, 2B, full run): 1349 pages/layer; native `complete@3 = 0.694` — *below* naive order (0.696). ⚠ Speed figures are **withdrawn** (no committed artifact pins a cold page-time or a Mac baseline; critic N14/M6).
 - **M6 (TASK-021) DONE on the hub** — section-routed individual-field = the supervisor's 6th baseline; now in the canonical battery (17.9/8.6) and S5/S6. Routing keeps the gold page in 90–94% of instances (`farit/results/m6_routing_coverage.md`).
 
 ## Backlog after the 2026-10-26 critic pass (minor findings)

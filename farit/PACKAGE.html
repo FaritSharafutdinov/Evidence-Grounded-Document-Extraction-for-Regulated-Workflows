@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SDS evidence-grounded extraction — work summary (Oct 2026)</title>
+<style>
+  :root { --ink:#1c2430; --muted:#5b6673; --line:#dfe4ea; --accent:#2563a8; --good:#1e7b4f; --warn:#a15c00; }
+  * { box-sizing: border-box; }
+  body { font: 15px/1.55 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; color: var(--ink); margin: 0; background:#f7f8fa; }
+  main { max-width: 980px; margin: 0 auto; padding: 28px 20px 60px; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 34px 0 10px; border-bottom: 2px solid var(--line); padding-bottom: 5px; }
+  h3 { font-size: 15px; margin: 18px 0 6px; }
+  p { margin: 8px 0; }
+  .sub { color: var(--muted); font-size: 13px; }
+  code { background:#eef1f5; padding: 1px 5px; border-radius: 4px; font-size: 12.5px; }
+  table { border-collapse: collapse; width: 100%; margin: 10px 0; font-size: 13.5px; background:#fff; }
+  th, td { border: 1px solid var(--line); padding: 6px 9px; text-align: left; vertical-align: top; }
+  th { background:#eef1f5; font-weight: 600; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 12px; margin: 12px 0; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:8px; padding: 12px 14px; }
+  .card h3 { margin: 0 0 4px; color: var(--accent); }
+  .card p { margin: 5px 0; font-size: 13.5px; }
+  .tag { display:inline-block; font-size:11.5px; background:#eef1f5; border-radius:4px; padding:1px 6px; color:var(--muted); margin-left:4px; }
+  .bar-wrap { background:#eef1f5; border-radius:3px; height:10px; min-width:110px; position:relative; }
+  .bar { background:var(--accent); height:10px; border-radius:3px; }
+  .bar.rules { background:var(--good); }
+  .note { background:#fff8ec; border:1px solid #ecd9b5; border-radius:8px; padding: 10px 14px; margin: 12px 0; font-size: 13.5px; }
+  .ok { color: var(--good); font-weight: 600; }
+  ul { margin: 6px 0 6px 18px; padding: 0; }
+  li { margin: 4px 0; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  @media (max-width: 760px) { .two { grid-template-columns: 1fr; } }
+  @media print { body { background:#fff; } main { padding: 0; } }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Evidence-grounded extraction from Safety Data Sheets — what we did and what we found</h1>
+<p class="sub">Farit Sharafutdinov · work summary, October 2026 · companion to <code>farit/PACKAGE.md</code> (full artifact manifest)<br>
+Repo: <code>github.com/FaritSharafutdinov/Evidence-Grounded-Document-Extraction-for-Regulated-Workflows</code>, branch <code>farit_dev</code>. Canonical configuration: <b>Qwen3.5-2B, bf16, vLLM on the GPU hub</b>, temperature 0 (DEC-007). All numbers below: dev split, gold v1.3, single run.</p>
+
+<h2>1. What the supervisor asked for, and where it is answered</h2>
+<table>
+<tr><th>Request (notes of Oct 19 / Oct 22)</th><th>Status</th><th>Evidence</th></tr>
+<tr><td>Reproduce results; fix evaluation issues; investigate strange zero scores</td><td class="ok">Done</td><td>Clean-room rerun byte-identical; zero scores = fp16 device-softmax artifact (model honest, 27/27 greedy agreement); fixed with fp32 host softmax (DEC-004)</td></tr>
+<tr><td>Audit annotations, incl. product vs ingredient and alternative evidence</td><td class="ok">Done</td><td>40-instance audit + targeted checks; gold v1.0 → v1.3 (§6)</td></tr>
+<tr><td>Strong <b>simple</b> baselines on one 2B configuration (6 methods)</td><td class="ok">Done</td><td>M1–M6 below; canonical battery <code>farit/results/s4_battery_goldv13.*</code></td></tr>
+<tr><td>~24 real extraction cases with causes and a taxonomy</td><td class="ok">Done</td><td><code>farit/results/s5_cases.*</code> (§4)</td></tr>
+<tr><td>Total computation cost, not only final-extractor text</td><td class="ok">Done</td><td><code>farit/results/cost_accounting.*</code> (§5)</td></tr>
+<tr><td>Name the strongest unresolved problem + evidence <b>against</b> our own explanation</td><td class="ok">Done</td><td>§7 and the week report §4</td></tr>
+<tr><td>No complex new architecture; preserve the split</td><td class="ok">Respected</td><td>Only simple baselines + error analysis; all loaders dev-only with <code>guard_split</code></td></tr>
+<tr><td>Complete repository package</td><td class="ok">Done</td><td><code>farit/PACKAGE.md</code> + this page (§8)</td></tr>
+</table>
+
+<h2>2. The six methods (M1–M6) — the part that was not written down anywhere</h2>
+<p>All methods solve the same task: for each SDS product field, produce <b>state + value + derivation + evidence (page, verbatim span, bounding box)</b>. Scoring is the strict 7-axis joint against gold v1.3 — a prediction counts only if <i>all</i> axes pass. All LLM methods share the same model and the same output-contract machinery; only the prompting strategy differs. "Calls" below are per text layer (20 documents).</p>
+
+<div class="cards">
+<div class="card"><h3>M1 — all fields, one pass<span class="tag">20 calls</span></h3>
+<p><b>Input:</b> the whole document, once. <b>Output:</b> every field + the ingredients table in a single structured answer.</p>
+<p>The cheapest LLM method and the base for M3/M5. Tests whether a model can do the full extraction job in one reading.</p></div>
+
+<div class="card"><h3>M2 — individual field<span class="tag">160 calls</span></h3>
+<p><b>Input:</b> the whole document, but one call <i>per field</i> (7 fields + 1 ingredients call per document).</p>
+<p>Tests whether focusing the model on one field at a time helps. The most expensive method (≈2.15M prompt tokens).</p></div>
+
+<div class="card"><h3>M3 — citation verification with context<span class="tag">139 calls</span></h3>
+<p><b>Pipeline:</b> M1 first; then every cited span is re-checked against the cited page <i>and its neighbouring pages</i>. The verifier may correct page/quote; an unrepairable claim degrades to NOT_STATED.</p>
+<p>Tests whether a second, context-aware pass fixes localization errors.</p></div>
+
+<div class="card"><h3>M4 — rules-v4 (no LLM)<span class="tag">0 calls</span></h3>
+<p><b>Input:</b> hand-written rules over the document's row layout (inherited from the earlier project phase, unmodified).</p>
+<p>The non-LLM reference point: precise on known templates, brittle to new ones, zero model cost. Re-scored on gold v1.3 like everything else.</p></div>
+
+<div class="card"><h3>M5 — basic LLM verifier<span class="tag">139 calls</span></h3>
+<p><b>Pipeline:</b> M1 first; then for each claim a gold-free Yes/No call: "does the cited evidence support exactly this claim?" Yes = keep the claim verbatim; No = downgrade to NOT_STATED.</p>
+<p>Tests whether self-verification improves reliability. Observed side effect: over-rejection (see §4).</p></div>
+
+<div class="card"><h3>M6 — section-routed individual field<span class="tag">160 calls</span></h3>
+<p><b>Input:</b> like M2, but each field's prompt contains only the pages selected by simple hand-written section cues (e.g. composition → Section 3); falls back to all pages if no cue matches.</p>
+<p>Tests whether restricting context to the "right" sections helps. Routing keeps the gold evidence pages in <b>90–96%</b> of evidence-bearing instances (<code>m6_routing_coverage.*</code>).</p></div>
+</div>
+
+<h2>3. Results — the canonical battery</h2>
+<p><b>Strict 7-axis joint</b> (state + value + page + verbatim span + bbox + derivation + support), n=140 dev instances per cell. Bars show the native layer.</p>
+<table>
+<tr><th>Method</th><th class="num">native</th><th class="num">OCR</th><th>native joint</th></tr>
+<tr><td>M1 all-fields one-pass</td><td class="num">18.6%</td><td class="num">11.4%</td><td><div class="bar-wrap"><div class="bar" style="width:18.6%"></div></div></td></tr>
+<tr><td>M2 individual-field</td><td class="num">21.4%</td><td class="num">9.3%</td><td><div class="bar-wrap"><div class="bar" style="width:21.4%"></div></div></td></tr>
+<tr><td>M3 citation verification</td><td class="num">18.6%</td><td class="num">12.1%</td><td><div class="bar-wrap"><div class="bar" style="width:18.6%"></div></div></td></tr>
+<tr><td><b>M4 rules-v4</b></td><td class="num"><b>55.0%</b></td><td class="num"><b>30.7%</b></td><td><div class="bar-wrap"><div class="bar rules" style="width:55%"></div></div></td></tr>
+<tr><td>M5 basic LLM verifier</td><td class="num">20.7%</td><td class="num">15.7%</td><td><div class="bar-wrap"><div class="bar" style="width:20.7%"></div></div></td></tr>
+<tr><td>M6 section-routed</td><td class="num">17.9%</td><td class="num">8.6%</td><td><div class="bar-wrap"><div class="bar" style="width:17.9%"></div></div></td></tr>
+</table>
+
+<div class="two">
+<div>
+<h3>Where the LLM methods lose (native, per axis)</h3>
+<table>
+<tr><th>Axis</th><th class="num">M1</th><th class="num">M4 (rules)</th></tr>
+<tr><td>state</td><td class="num">88.6%</td><td class="num">80.0%</td></tr>
+<tr><td>value</td><td class="num">90.7%</td><td class="num">86.4%</td></tr>
+<tr><td>page</td><td class="num">64.2%</td><td class="num">73.9%</td></tr>
+<tr><td>verbatim span</td><td class="num">26.9%</td><td class="num">59.7%</td></tr>
+<tr><td>bounding box</td><td class="num">23.9%</td><td class="num">56.7%</td></tr>
+<tr><td>derivation</td><td class="num">85.0%</td><td class="num">92.7%</td></tr>
+<tr><td>support</td><td class="num">45.3%</td><td class="num">95.4%</td></tr>
+</table>
+<p>Values are read well; <b>grounding is the bottleneck</b> — the strict joint collapses on span/bbox/support, not on values.</p>
+</div>
+<div>
+<h3>Derived fields are the hardest slice (native joint, n=49)</h3>
+<table>
+<tr><th>Method</th><th class="num">derived joint</th></tr>
+<tr><td>M1 / M3</td><td class="num">0.0%</td></tr>
+<tr><td>M2 / M5</td><td class="num">10.2%</td></tr>
+<tr><td>M6</td><td class="num">6.1%</td></tr>
+<tr><td><b>M4 rules</b></td><td class="num"><b>44.9%</b></td></tr>
+</table>
+<p>Derived fields need <i>premises</i> (e.g. composition implies mixture; identifiers undefined for a mixture). The LLM methods mostly find mentions, not premises — the same signal the retrieval judge showed earlier.</p>
+</div>
+</div>
+
+<p><b>Routing did not help in this configuration:</b> M6 halves the prompt but does not beat M2 (17.9% vs 21.4% native). Since the gold evidence is inside the routed input in 90–96% of cases, most failures here are <i>not</i> explained by missing context — suggestive evidence that the problem is interpretation/grounding, not retrieval (one router, one model, one run; section-restriction also hurts absence judgments by construction).</p>
+<p><b>Retrieval judge (full 2B run, hub):</b> native complete@3 = <b>0.694</b> vs naive page order <b>0.696</b> — no gain over simply reading the first pages. <code>farit/results/llm_reranker_hub_Qwen_Qwen3.5-2B_v2.*</code></p>
+
+<h2>4. 24 real cases — what actually fails</h2>
+<p>Deterministic stratified sample (18 hard from derived/cross-page/multi-evidence + 6 controls), scored with the same evaluator (<code>farit/results/s5_cases.*</code>).</p>
+<ul>
+<li><b>Taxonomy:</b> evidence localization <b>14</b>, reasoning/derived <b>9</b>, wrong value <b>1</b>, entity attribution <b>0</b>, annotation defects <b>0</b>. (The one misattribution seen on the local 4-bit run did not reproduce on the canonical config — a single instance, not a category result.)</li>
+<li><b>12 of 24 cases are solved by no method</b> — but the residue is not homogeneous: <b>7</b> are a single OCR bbox-<i>coverage</i> threshold effect (0.55–0.69 vs the 0.8 cutoff; IoU passes; rules solve all 7 on native), <b>2</b> are <code>gold.ambiguous</code>, <b>1</b> is a derivation-label dispute → only <b>~2–3 unambiguously system-side cases</b>. The 24 cases illustrate the problem; the aggregate derived slice (n=49, above) is the stronger evidence for it.</li>
+<li><b>Verifier over-rejection, measured:</b> on native, M5 flipped <b>60 of the 124</b> states M1 had correct — all to NOT_STATED. This is a limitation of the naive verifier prompt, and a concrete motivation for <i>calibrated</i> abstention (<code>farit/results/state_anomaly.*</code>).</li>
+</ul>
+
+<h2>5. Cost (all final canonical runs, retrieval judges included)</h2>
+<table>
+<tr><th>Run</th><th class="num">Model calls</th><th class="num">Prompt tokens</th><th>Notes</th></tr>
+<tr><td>S4 battery (M1–M6, both layers)</td><td class="num">1236</td><td class="num">3.95M</td><td>850 fresh GPU calls + 386 cache hits; M2/M6 are the most expensive per method</td></tr>
+<tr><td>M4 rules-v4</td><td class="num">0</td><td class="num">0</td><td>CPU only</td></tr>
+<tr><td>2B retrieval judge (hub, full run)</td><td class="num">2698</td><td class="num">n/a</td><td>1349 pages per layer</td></tr>
+<tr><td>Inherited 7B judge (old gold, local)</td><td class="num">2606</td><td class="num">n/a</td><td>≈4.5 h on the laptop; not directly comparable (gold v1.0, scoring v1)</td></tr>
+</table>
+<p class="sub">Wall-clock is reported per call where the backend recorded it; cache-warm cells show 0 and speed claims based on them were withdrawn. Details: <code>farit/results/cost_accounting.*</code>.</p>
+
+<h2>6. Gold annotations: v1.0 → v1.3 (all changes documented in <code>data/annotations/CHANGELOG.md</code>)</h2>
+<table>
+<tr><th>Version</th><th>What changed and why</th><th>Effect</th></tr>
+<tr><td><b>v1.1</b></td><td>40-instance stratified audit (verdicts backed by verbatim, machine-checked quotes): <b>4 wrong labels fixed</b>, incl. the missed premise on sds_03 molecular_weight. Policy for product-vs-ingredient, missing values, headers recorded in DEC-005.</td><td>Affected BM25/dense rankings recomputed (|Δ| ≤ 0.021); 0 broken evidence references</td></tr>
+<tr><td><b>v1.2</b></td><td><b>sds_19 coherence:</b> product_form → MIXTURE, substance_or_mixture → PRESENT/MIXTURE (premise "General Use: Concrete Admixture") — resolves the 3 remaining consistency warnings.</td><td>Builder warnings 3 → 0; dev evidence-bearing instances 133 → 134</td></tr>
+<tr><td><b>v1.3</b></td><td><b>sds_18 evidence ownership:</b> product-level form claims were premised on a <i>component's</i> composition table (Part A, p5); premise moved to the product's own kit declaration on the cover (p1). The historical ingredient-CAS-as-product-CAS bug did <b>not</b> reproduce (already absent). DEC-006.</td><td>4 gold records changed (p5 → p1); those instances reclassify multi → single evidence; BM25/dense recomputed (max |Δ| = 0.070)</td></tr>
+</table>
+<p>Three annotation candidates flagged during the case review were read through manually — <b>no confirmed gold defects</b> among them. Current builder status: <b>0 consistency problems</b>.</p>
+
+<h2>7. Strongest unresolved problem, and what checks back this up</h2>
+<p><b>Candidate problem:</b> premise-aware grounding for derived fields — values are found, but the premises that justify them are not located or not combined. <b>Evidence against the easy answers:</b> rules-v4 wins but is hand-built per template family and brittle to new templates (71.4% → 0% across families in earlier measurements) — not a generalizable mechanism; and the small LLM grounds poorly even when the gold evidence is inside its input (M6). So neither simple family closes the gap <i>on this data</i>.</p>
+<div class="note"><b>Deliberately not claimed:</b> that a strong frontier model would also fail — a bounded <b>ceiling probe</b> (strong model, same simple prompts, derived/hard subset) is the planned next experiment before any method design. Also open: 7B judge re-score under scoring v2 + gold v1.3 (until then no 2B-vs-7B claims); single run, no variance estimate; after re-reading the split semantics, <b>no completely untouched documents remain</b> — fresh annotation is needed for a genuinely unbiased final test.</div>
+
+<h3>Verification and quality gates applied to this work</h3>
+<ul>
+<li><b>Independent recompute:</b> all 12 battery cells (joint, evidence-bearing, derived slice, state, support), the S6 cost totals and the S5 gap were recomputed from raw prediction/meta JSONs by a second reviewer — exact match, 0 discrepancies.</li>
+<li><b>Regression tests:</b> 68 inherited tests + new prompt↔schema contract gates (the first hub run failed on a schema mismatch; fixed and gated).</li>
+<li><b>Reproducibility:</b> clean-room clone → corpus rebuild → byte-identical outputs; frozen baselines never edited (new gold versions get new files).</li>
+<li><b>Claims audit:</b> 23/23 artifact-backed claims PASS before anything goes to the supervisor (numbers recomputed from raw artifacts, split semantics checked).</li>
+<li><b>Adversarial review:</b> three internal critic rounds + one external teardown (Gemini Argon), each with a point-by-point response on file in <code>farit/steering/reviews/</code>.</li>
+</ul>
+
+<h2>8. Where everything lives</h2>
+<table>
+<tr><th>What</th><th>Where</th></tr>
+<tr><td>Prompts (M1–M6, verbatim)</td><td><code>farit/src/extraction/methods.py</code> (system prompts + templates); <code>sdsbench/extractors/llm.py</code> (shared contract)</td></tr>
+<tr><td>Raw battery results</td><td><code>farit/results/s4_battery_goldv13.{json,md}</code></td></tr>
+<tr><td>24 cases + taxonomy</td><td><code>farit/results/s5_cases.{json,md}</code></td></tr>
+<tr><td>Cost accounting</td><td><code>farit/results/cost_accounting.{json,md}</code></td></tr>
+<tr><td>Judge, routing coverage, state anomaly</td><td><code>farit/results/llm_reranker_hub_*</code>, <code>m6_routing_coverage.*</code>, <code>state_anomaly.*</code></td></tr>
+<tr><td>Annotations + every gold change</td><td><code>data/annotations/</code> (gold.json, source/, CHANGELOG.md)</td></tr>
+<tr><td>Run provenance (hub env, pip-freeze, commit)</td><td><code>farit/logs/TASK-020/</code>; driver <code>farit/hub/run_on_hub.sh</code></td></tr>
+<tr><td>Decisions and experiment report</td><td><code>farit/decisions/DEC-003…007</code>, <code>farit/experiments/EXP-06-canonical-hub-rerun/</code></td></tr>
+<tr><td>Critic reviews + responses</td><td><code>farit/steering/reviews/</code></td></tr>
+<tr><td>Week report (full prose)</td><td><code>farit/docs/report-2026-10-23.md</code> (attach separately, gitignored)</td></tr>
+<tr><td>Raw predictions + LLM caches</td><td><code>farit/data/predictions/</code> (attach separately, gitignored)</td></tr>
+<tr><td>Full manifest + reproduce commands</td><td><code>farit/PACKAGE.md</code></td></tr>
+</table>
+<p class="sub">Generated 2026-10-27. All figures from the canonical hub bf16 run (single run), gold v1.3, dev split only.</p>
+
+</main>
+</body>
+</html>

@@ -1,9 +1,10 @@
-# S8 — repository package for the supervisor
+# S8 — repository package 
 
-This maps your request (*"send the complete repository, development documents,
-annotations, prompts, raw results, and configurations"*, note 2026-10-19) to
-concrete paths. Everything under **committed** is in the git repo; everything
-under **attach separately** is gitignored by policy and Farit sends it alongside.
+**Visual companion:** `farit/PACKAGE.html` — the same work explained simply (M1–M6 method cards, results with charts, gold changes, artifact map). Open in a browser.
+
+This shows repository, dev documents, annotations, promts, raw results, and configurations
+Everything under **committed** is in the git repo; everything
+under **attach separately** is gitignored.
 
 - **Repo:** `https://github.com/FaritSharafutdinov/Evidence-Grounded-Document-Extraction-for-Regulated-Workflows`
 - **Branch:** `farit_dev` (the working line; `main` is not the current state)
@@ -11,7 +12,7 @@ under **attach separately** is gitignored by policy and Farit sends it alongside
 
 ## Repository (committed)
 
-| What you asked for | Where |
+| Part | Where |
 |---|---|
 | Framework code | `sdsbench/` (inherited), `scripts/`, `ocr.py` |
 | Our extraction code | `farit/src/` (retrieval, extraction, analysis) |

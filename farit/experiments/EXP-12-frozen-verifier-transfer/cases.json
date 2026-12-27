@@ -1,0 +1,919 @@
+[
+  {
+    "case_id": "CELL-saved",
+    "document": "sds_02.pdf",
+    "field": "supplier_name",
+    "owner": "rechargeable battery cell",
+    "component_aliases": {
+      "battery assembly": [
+        "Lithium ion rechargeable battery (including lithium polymer battery)"
+      ],
+      "rechargeable battery cell": [
+        "Lithium ion rechargeable battery cell"
+      ]
+    },
+    "claim": {
+      "state": "PRESENT",
+      "value": "Panasonic Energy Co.., Ltd",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 1,
+        "text": "Manufacturer: Panasonic Energy Co.., Ltd."
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 1,
+        "text": "Panasonic Hy ENERGY No. SDS Mar,02,2026 Ani Gax08\nExplanatory sheet about safety of product for transportation\n(Safety Data Sheet for transportation)\n1. Basic item\nProduct name: Lithium ion rechargeable battery (including lithium polymer battery)\nProduct identification: Refer to Table 1.\nManufacturer: Panasonic Energy Co.., Ltd.\nAddress: 1-1 Matsushita-cho, Moriguchi City, Osaka 570-8511, Japan\nPhone number: +81-80-2548-7470\nE-mail: transport-sds@ml.jp.panasonic.com\n2. Product information\n+ The UN number of this product is 3480.\n+ This product is \"battery\" that combines some of the cells, and may be accompanied by outer\ncase or tube covering, protective device, input / output terminal, and the like.\n+ The watt-hour rating of this product does not exceed 100 Wh.\n+ Panasonic Energy guarantee that this product has passed the test of the UN Manual of Tests\nand Criteria Part Ill, sub-section 38.3.\n+ Panasonic Energy manufactures this product under the quality management program required\nby UN Model Regulations 2.9.4 (e).\n+ At the time of shipment from Panasonic Energy, the package of this product satisfies the\nfollowing conditions.\n- Capable of withstanding a 1.2 m drop test.\n- The gross mass of one package does not exceed 30 kg.\n- Marked and labeled according to requirement of special provision 188 stated in UN Model\nRegulations and IMDG Code.\n- Products identified as damaged or defective for safety reasons are not included. Also,\nproducts recovered for disposal or recycling are not included.\n3. Transportation guidelines\n+ Guidelines for using packages shipped from Panasonic Energy are as follows.\n- In ocean and ground transportation, it is necessary to ship according to UN Model\nRegulations. But the package is not subject to the fully regulated requirements for Dangerous\nGoods. (refer Special Provision 188 etc.)\n4. Appendix\nCell’s safety data sheet for product\no~\nN\nT. Sato General Manager\nDevelopment Strategy Department\nDevelopment Strategy Office\nMobility Energy Business Division\nPanasonic Energy Co., Ltd.",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "CELL-source",
+    "document": "sds_02.pdf",
+    "field": "supplier_name",
+    "owner": "rechargeable battery cell",
+    "component_aliases": {
+      "battery assembly": [
+        "Lithium ion rechargeable battery (including lithium polymer battery)"
+      ],
+      "rechargeable battery cell": [
+        "Lithium ion rechargeable battery cell"
+      ]
+    },
+    "claim": {
+      "state": "PRESENT",
+      "value": "Panasonic Energy Co., Ltd.",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 3,
+        "text": "+ Company name: Panasonic Energy Co., Ltd."
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 3,
+        "text": "Panasonic ENERGY Esteblonmont’ Revision dan 1 2098\nSafety data sheet for product\n+ This product is an \"article\" used with the contents sealed. Therefore, issuing and providing SDS is not\nrequired by the GHS or any law based on GHS.\n+ This document has been prepared not to satisfy requirements such as GHS, but for the purpose of\nproviding safety information to customers.\n+ Refer the other document issued by the shipper, when you want to know whether your current\npackaging and content comply with transport regulations.\n1. PRODUCT AND COMPANY IDENTIFICATION\n+ Product name: Lithium ion rechargeable battery cell\n* Product code: None\n+ Company name: Panasonic Energy Co., Ltd.\n- Address: 1-1 Matsushita-cho, Moriguchi City, Osaka 570-8511, Japan\n+ Telephone number: +81-80-2548-7470\n+ Emergency telephone number: +81-6-6994-4933\n2. HAZARDS IDENTIFICATION\nFor the battery cell, chemical materials are stored in a hermetically sealed metal or metal laminated plastic\ncase, designed to withstand temperatures and pressures encountered during normal use. As a result, during\nnormal use, there are no physical hazards such as ignition, explosion and chemical hazards due to leakage of\nbattery contents.\nHowever, if exposed to a fire, added mechanical shocks, decomposed, added electric stress by miss-use,\nthe gas release vent will be operated. The battery cell case will be breached at the extreme, hazardous\nmaterials may be released.\nAlso, if it is heated strongly by surrounding fires or the like, there is a possibility that irritating or harmful gas\nmay be generated.\n+ GHS classification: Not available\n(This product is outside the scope of GHS system since it's considered as an \"article\".)\n+ Most important hazard and effects\nHuman health effects:\nInhalation: The steam of the electrolyte has an anesthesia action and stimulates a respiratory tract.\nSkin contact: The steam of the electrolyte stimulates a skin. The electrolyte skin contact causes a sore\nand stimulation on the skin.\nEye contact: The steam of the electrolyte stimulates eyes. The electrolyte eye contact causes a sore\nand stimulation on the eye. Especially, substance that causes a strong inflammation of the eyes is\ncontained.\nEnvironmental effects: Since a battery cell remains in the environment, do not throw out it into the\nenvironment.\n+ Specific hazards:\nIf the electrolyte contacts with water, it will generate detrimental hydrogen fluoride.\nSince the leaked electrolyte is inflammable liquid, do not bring close to fire.\n1/5",
+        "previous_page_headers": [
+          {
+            "page": 1,
+            "lines": [
+              "Panasonic Hy ENERGY No. SDS Mar,02,2026 Ani Gax08",
+              "Explanatory sheet about safety of product for transportation",
+              "(Safety Data Sheet for transportation)",
+              "1. Basic item"
+            ]
+          },
+          {
+            "page": 2,
+            "lines": [
+              "Table 1 No. SDS-BAH-09229",
+              "number | rating",
+              "PL 6 | Ce NPO5 BCMIOOITAY",
+              "a"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "CELL-swap",
+    "document": "sds_02.pdf",
+    "field": "supplier_name",
+    "owner": "battery assembly",
+    "component_aliases": {
+      "battery assembly": [
+        "Lithium ion rechargeable battery (including lithium polymer battery)"
+      ],
+      "rechargeable battery cell": [
+        "Lithium ion rechargeable battery cell"
+      ]
+    },
+    "claim": {
+      "state": "PRESENT",
+      "value": "Panasonic Energy Co., Ltd.",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 3,
+        "text": "+ Company name: Panasonic Energy Co., Ltd."
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 3,
+        "text": "Panasonic ENERGY Esteblonmont’ Revision dan 1 2098\nSafety data sheet for product\n+ This product is an \"article\" used with the contents sealed. Therefore, issuing and providing SDS is not\nrequired by the GHS or any law based on GHS.\n+ This document has been prepared not to satisfy requirements such as GHS, but for the purpose of\nproviding safety information to customers.\n+ Refer the other document issued by the shipper, when you want to know whether your current\npackaging and content comply with transport regulations.\n1. PRODUCT AND COMPANY IDENTIFICATION\n+ Product name: Lithium ion rechargeable battery cell\n* Product code: None\n+ Company name: Panasonic Energy Co., Ltd.\n- Address: 1-1 Matsushita-cho, Moriguchi City, Osaka 570-8511, Japan\n+ Telephone number: +81-80-2548-7470\n+ Emergency telephone number: +81-6-6994-4933\n2. HAZARDS IDENTIFICATION\nFor the battery cell, chemical materials are stored in a hermetically sealed metal or metal laminated plastic\ncase, designed to withstand temperatures and pressures encountered during normal use. As a result, during\nnormal use, there are no physical hazards such as ignition, explosion and chemical hazards due to leakage of\nbattery contents.\nHowever, if exposed to a fire, added mechanical shocks, decomposed, added electric stress by miss-use,\nthe gas release vent will be operated. The battery cell case will be breached at the extreme, hazardous\nmaterials may be released.\nAlso, if it is heated strongly by surrounding fires or the like, there is a possibility that irritating or harmful gas\nmay be generated.\n+ GHS classification: Not available\n(This product is outside the scope of GHS system since it's considered as an \"article\".)\n+ Most important hazard and effects\nHuman health effects:\nInhalation: The steam of the electrolyte has an anesthesia action and stimulates a respiratory tract.\nSkin contact: The steam of the electrolyte stimulates a skin. The electrolyte skin contact causes a sore\nand stimulation on the skin.\nEye contact: The steam of the electrolyte stimulates eyes. The electrolyte eye contact causes a sore\nand stimulation on the eye. Especially, substance that causes a strong inflammation of the eyes is\ncontained.\nEnvironmental effects: Since a battery cell remains in the environment, do not throw out it into the\nenvironment.\n+ Specific hazards:\nIf the electrolyte contacts with water, it will generate detrimental hydrogen fluoride.\nSince the leaked electrolyte is inflammable liquid, do not bring close to fire.\n1/5",
+        "previous_page_headers": [
+          {
+            "page": 1,
+            "lines": [
+              "Panasonic Hy ENERGY No. SDS Mar,02,2026 Ani Gax08",
+              "Explanatory sheet about safety of product for transportation",
+              "(Safety Data Sheet for transportation)",
+              "1. Basic item"
+            ]
+          },
+          {
+            "page": 2,
+            "lines": [
+              "Table 1 No. SDS-BAH-09229",
+              "number | rating",
+              "PL 6 | Ce NPO5 BCMIOOITAY",
+              "a"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "TONER-saved",
+    "document": "sds_07.pdf",
+    "field": "product_name",
+    "owner": "Epson cyan toner",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "Mixture identification",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 1,
+        "text": "Product identifier Mixture identification:"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 1,
+        "text": "EXCEED YOUR VISION\nSafety Data Sheet\n1. IDENTIFICATION\nProduct identifier\nMixture identification:\nTrade name: Standard Capacity T/C (Cyan) S050193\nRecommended use of the chemical and restrictions on use\nRecommended use:\nToner for electrophotographic printing\nName, address, and telephone number of the chemical manufacturer, importer, or other responsible\nparty\nSupplier in Astralia:\nEPSON Australia Pty Limited\n3 Talavera Road, North Ryde, NSW 2113, Australia\n(02) 8899 3666 www.epson.com.au\nSupplier in New Zealand:\nEPSON New Zealand Pty Limited\n7-9 Fanshawe Street, Auckland 1010, New Zealand\n(09) 366 6855 www.epson.co.nz\nEmergency phone number\nAustralia (02) 8899 3666 (Mon-Fri, 9AM-5PM, AEST)\nNew Zealand (09) 366 6855 (Mon-Fri, 9AM-5PM, NZST)\n2. HAZARD(S) IDENTIFICATION\nClassification of the chemical\nThe product is not classified as dangerous according to GHS - Fifth revised edition.\nLabel elements\nThe product is not classified as dangerous according to Australia WHS 2012.\nHazard pictograms:\nNone\nHazard statements:\nNone\nPrecautionary statements:\nNone\nSpecial Provisions:\nNone\nHazards not otherwise classified identified during the classification process:\nNone\n3. COMPOSITION/INFORMATION ON INGREDIENTS\nSubstances\nNo data available\nMixtures\nHazardous components within the meaning of GHS regulation and related classifications:\n60% ~ 70% Styrene / acrylate resin\nThe product is not classified as dangerous according to GHS - Fifth revised edition.\n10% ~ 20% Iron oxide(Fe203)\nCAS: 1309-37-1, EC: 215-168-2\nThe product is not classified as dangerous according to GHS - Fifth revised edition.\n1% ~ 10% Polyethylene\nThe product is not classified as dangerous according to GHS - Fifth revised edition.\n1% ~ 10% Amorphous silica\nAUS, S050193_en Version 8.0\nPagen. 1 of 7 Revison 1.0",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "TONER-source",
+    "document": "sds_07.pdf",
+    "field": "product_name",
+    "owner": "Epson cyan toner",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "Standard Capacity T/C (Cyan) S050193",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 1,
+        "text": "Trade name: Standard Capacity T/C (Cyan) S050193"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 1,
+        "text": "EXCEED YOUR VISION\nSafety Data Sheet\n1. IDENTIFICATION\nProduct identifier\nMixture identification:\nTrade name: Standard Capacity T/C (Cyan) S050193\nRecommended use of the chemical and restrictions on use\nRecommended use:\nToner for electrophotographic printing\nName, address, and telephone number of the chemical manufacturer, importer, or other responsible\nparty\nSupplier in Astralia:\nEPSON Australia Pty Limited\n3 Talavera Road, North Ryde, NSW 2113, Australia\n(02) 8899 3666 www.epson.com.au\nSupplier in New Zealand:\nEPSON New Zealand Pty Limited\n7-9 Fanshawe Street, Auckland 1010, New Zealand\n(09) 366 6855 www.epson.co.nz\nEmergency phone number\nAustralia (02) 8899 3666 (Mon-Fri, 9AM-5PM, AEST)\nNew Zealand (09) 366 6855 (Mon-Fri, 9AM-5PM, NZST)\n2. HAZARD(S) IDENTIFICATION\nClassification of the chemical\nThe product is not classified as dangerous according to GHS - Fifth revised edition.\nLabel elements\nThe product is not classified as dangerous according to Australia WHS 2012.\nHazard pictograms:\nNone\nHazard statements:\nNone\nPrecautionary statements:\nNone\nSpecial Provisions:\nNone\nHazards not otherwise classified identified during the classification process:\nNone\n3. COMPOSITION/INFORMATION ON INGREDIENTS\nSubstances\nNo data available\nMixtures\nHazardous components within the meaning of GHS regulation and related classifications:\n60% ~ 70% Styrene / acrylate resin\nThe product is not classified as dangerous according to GHS - Fifth revised edition.\n10% ~ 20% Iron oxide(Fe203)\nCAS: 1309-37-1, EC: 215-168-2\nThe product is not classified as dangerous according to GHS - Fifth revised edition.\n1% ~ 10% Polyethylene\nThe product is not classified as dangerous according to GHS - Fifth revised edition.\n1% ~ 10% Amorphous silica\nAUS, S050193_en Version 8.0\nPagen. 1 of 7 Revison 1.0",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "BASF-saved",
+    "document": "sds_08.pdf",
+    "field": "supplier_name",
+    "owner": "Revygold®",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "Contact",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 1,
+        "text": "Company: Contact"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 1,
+        "text": "Ol - BASF\nWe create chemistry\nSafety data sheet\nPage: 1/20\nBASF Safety data sheet according to Regulation UK SI 2019/758 and UK SI 2020/1577 as amended from\ntime to time.\nDate / Revised: 03.02.2026 Version: 5.0\nDate / Previous version: 03.02.2022 Previous version: 4.0\nProduct: Revygold®\n(ID no. 30703727/SDS_CPA_GB/EN)\nDate of print 03.02.2026\nSECTION 1: Identification of the substance/mixture and of the\ncompany/undertaking\n1.1. Product identifier\nRevygold®\n1.2. Relevant identified uses of the substance or mixture and uses advised against\nRelevant identified uses: crop protection product, fungicide\n1.3. Details of the supplier of the safety data sheet\nCompany: Contact address:\nBASF SE BASF plc\n67056 Ludwigshafen 4th and 5th Floors, 2 Stockport Exchange\nGERMANY Railway Road, Stockport, SK1 3GG\nUNITED KINGDOM\nTelephone: +44 161 475 3000\nE-mail address: product-safety-uk-and-ireland@basf.com\n1.4. Emergency telephone number\nInternational emergency number:\nTelephone: +49 180 2273-112\nSECTION 2: Hazards Identification\n2.1. Classification of the substance or mixture\nFor the classification of the mixture the following methods have been applied: extrapolation on the\nconcentration levels of the hazardous substances, on basis of test results and after evaluation of\nexperts. The methodologies used are mentioned at the respective test results.",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "BASF-source",
+    "document": "sds_08.pdf",
+    "field": "supplier_name",
+    "owner": "Revygold®",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "BASF SE",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 1,
+        "text": "BASF SE"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 1,
+        "text": "Ol - BASF\nWe create chemistry\nSafety data sheet\nPage: 1/20\nBASF Safety data sheet according to Regulation UK SI 2019/758 and UK SI 2020/1577 as amended from\ntime to time.\nDate / Revised: 03.02.2026 Version: 5.0\nDate / Previous version: 03.02.2022 Previous version: 4.0\nProduct: Revygold®\n(ID no. 30703727/SDS_CPA_GB/EN)\nDate of print 03.02.2026\nSECTION 1: Identification of the substance/mixture and of the\ncompany/undertaking\n1.1. Product identifier\nRevygold®\n1.2. Relevant identified uses of the substance or mixture and uses advised against\nRelevant identified uses: crop protection product, fungicide\n1.3. Details of the supplier of the safety data sheet\nCompany: Contact address:\nBASF SE BASF plc\n67056 Ludwigshafen 4th and 5th Floors, 2 Stockport Exchange\nGERMANY Railway Road, Stockport, SK1 3GG\nUNITED KINGDOM\nTelephone: +44 161 475 3000\nE-mail address: product-safety-uk-and-ireland@basf.com\n1.4. Emergency telephone number\nInternational emergency number:\nTelephone: +49 180 2273-112\nSECTION 2: Hazards Identification\n2.1. Classification of the substance or mixture\nFor the classification of the mixture the following methods have been applied: extrapolation on the\nconcentration levels of the hazardous substances, on basis of test results and after evaluation of\nexperts. The methodologies used are mentioned at the respective test results.",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "REF-saved",
+    "document": "sds_09.pdf",
+    "field": "product_name",
+    "owner": "VISOCOLOR HE Nitrite refill pack",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "REF 920163",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 1,
+        "text": "Product identifier REF 920163"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 1,
+        "text": "Safety Data Sheet\naccording to Regulations REACh 1907/2006/EC\nREF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 1/10\nPrinting date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13\nSECTION 1: Identification of the substance/mixture and of the company\n1.1 Product identifier\nREF 920163\nProduct name VISOCOLOR HE Nitrite, refill pack\nREACH Registration number(s): see SECTION 3.1/3.2 or\nA registration number for the substance(s) does not exist because the annual tonnage does not require registration or\nthe substance or its use is excluded from registration.\n1x 100 mL NO 2-1 UFI: NSUT-J3F5-720W-54SH\n1x 23g NO 2-2\n1.2 Relevant identified uses of the substance or mixture and uses advised against\nRelevant identified uses\nProduct for analytical use.\nExposure Scenario Classification according REACh, RIP 3.2 Codes: SU 0-2, PC 21, PROC 15, AC 0\nThe exposure scenario is integrated into sections 1-16.\nUses advised against\nnot described\n1.3 Details of the supplier of the safety data sheet\nManufactured by:\nMACHEREY-NAGEL GmbH & Co. KG\nValencienner Str. 11, 52355 Diiren, Germany\nPhone: +49 2421 969 0 E-mail: sds@mn-net.com (msds@mn-net.com)\n1.4 Emergency telephone number\nOutside Germany (DE): Call your regional Poisons Information Service or call local Life Saving Service.\nDE: Gemeinsames Giftinformationszentrum (GGIZ)\n99089 Erfurt tel. +49 361 730 730, <https://www.ggiz-erfurt.de>\nYou find our current versions of SDS in Internet: <https://www.mn-net.com/SDS>\nSECTION 2: Hazard identification\n2.0 Classification of the complete product according to Regulation (EC) 1272/2008\nGHS05\nSignal word DANGER\nHazard identification Hazard classes/categories\nH290 Met. Corr. 1\n2.1 Classification of the substance or mixture according to Regulation (EC) 1272/2008\n23 g NO 2-2\nDo not need labelling as hazardous\nSignal word -\nNo hazard class\n100 mL NO 2-1\nA ) Rec Manwoement aor Valencienner MACHEREY-NAGEL Str. 11 GmbH & Co. KG CH DE Tel.: Tel.: +49 +41 24 62 21 3885500 969-0 info@mn-net.com sales-ch@mn-net.com\n‘TOVRheiniand 52355 Diiren - Germany FR Tel.: +33 388 68 22 68 sales-fr@mn-net.com\nSe www.mn-net.com US. Tel.: +1 888 321 62 24 sales-us@mn-net.com\nSoftware: M2 V 6.1.5.0",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "REF-source",
+    "document": "sds_09.pdf",
+    "field": "product_name",
+    "owner": "VISOCOLOR HE Nitrite refill pack",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "VISOCOLOR HE Nitrite, refill pack",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 1,
+        "text": "Product name VISOCOLOR HE Nitrite, refill pack"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 1,
+        "text": "Safety Data Sheet\naccording to Regulations REACh 1907/2006/EC\nREF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 1/10\nPrinting date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13\nSECTION 1: Identification of the substance/mixture and of the company\n1.1 Product identifier\nREF 920163\nProduct name VISOCOLOR HE Nitrite, refill pack\nREACH Registration number(s): see SECTION 3.1/3.2 or\nA registration number for the substance(s) does not exist because the annual tonnage does not require registration or\nthe substance or its use is excluded from registration.\n1x 100 mL NO 2-1 UFI: NSUT-J3F5-720W-54SH\n1x 23g NO 2-2\n1.2 Relevant identified uses of the substance or mixture and uses advised against\nRelevant identified uses\nProduct for analytical use.\nExposure Scenario Classification according REACh, RIP 3.2 Codes: SU 0-2, PC 21, PROC 15, AC 0\nThe exposure scenario is integrated into sections 1-16.\nUses advised against\nnot described\n1.3 Details of the supplier of the safety data sheet\nManufactured by:\nMACHEREY-NAGEL GmbH & Co. KG\nValencienner Str. 11, 52355 Diiren, Germany\nPhone: +49 2421 969 0 E-mail: sds@mn-net.com (msds@mn-net.com)\n1.4 Emergency telephone number\nOutside Germany (DE): Call your regional Poisons Information Service or call local Life Saving Service.\nDE: Gemeinsames Giftinformationszentrum (GGIZ)\n99089 Erfurt tel. +49 361 730 730, <https://www.ggiz-erfurt.de>\nYou find our current versions of SDS in Internet: <https://www.mn-net.com/SDS>\nSECTION 2: Hazard identification\n2.0 Classification of the complete product according to Regulation (EC) 1272/2008\nGHS05\nSignal word DANGER\nHazard identification Hazard classes/categories\nH290 Met. Corr. 1\n2.1 Classification of the substance or mixture according to Regulation (EC) 1272/2008\n23 g NO 2-2\nDo not need labelling as hazardous\nSignal word -\nNo hazard class\n100 mL NO 2-1\nA ) Rec Manwoement aor Valencienner MACHEREY-NAGEL Str. 11 GmbH & Co. KG CH DE Tel.: Tel.: +49 +41 24 62 21 3885500 969-0 info@mn-net.com sales-ch@mn-net.com\n‘TOVRheiniand 52355 Diiren - Germany FR Tel.: +33 388 68 22 68 sales-fr@mn-net.com\nSe www.mn-net.com US. Tel.: +1 888 321 62 24 sales-us@mn-net.com\nSoftware: M2 V 6.1.5.0",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "CAS-saved",
+    "document": "sds_09.pdf",
+    "field": "product_cas_number",
+    "owner": "VISOCOLOR HE Nitrite refill pack",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "7647-14-5",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 3,
+        "text": "CAS No.: 7647-14-5"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 3,
+        "text": "Safety Data Sheet\naccording to Regulations REACh 1907/2006/EC\nREF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 3/10\nPrinting date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13\nSubstance name: sodium chloride\nCAS No.: 7647-14-5\nSubstance rating: No criteria for classification or naming of chemical not required.\nFormula: NaCl\nPseudonym (de): Kochsalz\nREACH Reg. No.: exempt, Annex V\nEC No.: 231-598-3\nConcentration: 80 - <100 %\nace. CLP (GHS): The criteria for classification are not fulfilled.\n100 mL NO 2-1\nSubstance name: sulfanilamide\nCAS No.: 63-74-1\nSubstance rating: No criteria for classification or naming of chemical not required.\nFormula: CeHsN202S8\nPseudonym (de): 4-Aminobenzolsulfonamid\nEC No.: 200-563-4\nConcentration: 1-<10%\nace. CLP (GHS): The criteria for classification are not fulfilled.\nSubstance name: o-phosphoric acid\nCAS No.: 7664-38-2\nSubstance rating: H290, Met. Corr. 1, H302, Acute Tox. 4 oral, H314, Skin Corr. 1B\nFormula: H3PO4*H20\nPseudonym (de): Orthophosphorsaure, E338\nREACH Reg. No.: 01-2119485924-24-xxxx\nEC No.: 231-633-2 Indice No.: 015-011-00-6\nConcentration: 1-<10%\nacc. CLP (GHS): H290, Met. Corr. 1\n3.3 Remarks\nWhen not listed, mixtures are added with water [CAS No. 7732-18-5] to 100%.\nList of H and P phrases: see section 16.2.\nSECTION 4: First aid measures\n4.1 Description of first aid measures\nPlace insured person out of danger zone to fresh air immediately. Ensure quiet, warmth, and provide resuscitation if necessary. If\nnecessary contact medical advice.\n4.1.1 After SKIN Contact\nRemove contaminated clothing. Rinse the affected skin or mucous membrane thoroughly under running water. (If possible) use\nsoap.\n4.1.2 After EYE Contact\nAfter contact with the eyes rinse thoroughly under running water with the eyelid wide open with eye washing bottle, eye douche or\nrunning water (protect intact eye).\n4.1.3 After INHALATION of vapours\nAfter inhalation of foam or vapour fresh air should be inhaled. Keep airways free. ---\n41.4 After ORAL Intake\nAfter oral intake lots of water should be drunk after it has been ingested.\n4.2 Most important symptoms and effects, both acute and delayed\nThere are no known delayed symptoms or effects for this product.\n4.3 Indication of any immediate medical attention and special treatment needed\nNo additionally recommendations. ---\nA ) Rec Manwoement aor Valencienner MACHEREY-NAGEL Str. 11 GmbH & Co. KG CH DE Tel.: Tel.: +49 +41 24 62 21 3885500 969-0 info@mn-net.com sales-ch@mn-net.com\n‘TOVRheiniand 52355 Diiren - Germany FR Tel.: +33 388 68 22 68 sales-fr@mn-net.com\nSe www.mn-net.com US. Tel.: +1 888 321 62 24 sales-us@mn-net.com\nSoftware: M2 V 6.1.5.0",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "CAS-ingredient",
+    "document": "sds_09.pdf",
+    "field": "product_cas_number",
+    "owner": "sodium chloride",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "7647-14-5",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 3,
+        "text": "CAS No.: 7647-14-5"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 3,
+        "text": "Safety Data Sheet\naccording to Regulations REACh 1907/2006/EC\nREF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 3/10\nPrinting date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13\nSubstance name: sodium chloride\nCAS No.: 7647-14-5\nSubstance rating: No criteria for classification or naming of chemical not required.\nFormula: NaCl\nPseudonym (de): Kochsalz\nREACH Reg. No.: exempt, Annex V\nEC No.: 231-598-3\nConcentration: 80 - <100 %\nace. CLP (GHS): The criteria for classification are not fulfilled.\n100 mL NO 2-1\nSubstance name: sulfanilamide\nCAS No.: 63-74-1\nSubstance rating: No criteria for classification or naming of chemical not required.\nFormula: CeHsN202S8\nPseudonym (de): 4-Aminobenzolsulfonamid\nEC No.: 200-563-4\nConcentration: 1-<10%\nace. CLP (GHS): The criteria for classification are not fulfilled.\nSubstance name: o-phosphoric acid\nCAS No.: 7664-38-2\nSubstance rating: H290, Met. Corr. 1, H302, Acute Tox. 4 oral, H314, Skin Corr. 1B\nFormula: H3PO4*H20\nPseudonym (de): Orthophosphorsaure, E338\nREACH Reg. No.: 01-2119485924-24-xxxx\nEC No.: 231-633-2 Indice No.: 015-011-00-6\nConcentration: 1-<10%\nacc. CLP (GHS): H290, Met. Corr. 1\n3.3 Remarks\nWhen not listed, mixtures are added with water [CAS No. 7732-18-5] to 100%.\nList of H and P phrases: see section 16.2.\nSECTION 4: First aid measures\n4.1 Description of first aid measures\nPlace insured person out of danger zone to fresh air immediately. Ensure quiet, warmth, and provide resuscitation if necessary. If\nnecessary contact medical advice.\n4.1.1 After SKIN Contact\nRemove contaminated clothing. Rinse the affected skin or mucous membrane thoroughly under running water. (If possible) use\nsoap.\n4.1.2 After EYE Contact\nAfter contact with the eyes rinse thoroughly under running water with the eyelid wide open with eye washing bottle, eye douche or\nrunning water (protect intact eye).\n4.1.3 After INHALATION of vapours\nAfter inhalation of foam or vapour fresh air should be inhaled. Keep airways free. ---\n41.4 After ORAL Intake\nAfter oral intake lots of water should be drunk after it has been ingested.\n4.2 Most important symptoms and effects, both acute and delayed\nThere are no known delayed symptoms or effects for this product.\n4.3 Indication of any immediate medical attention and special treatment needed\nNo additionally recommendations. ---\nA ) Rec Manwoement aor Valencienner MACHEREY-NAGEL Str. 11 GmbH & Co. KG CH DE Tel.: Tel.: +49 +41 24 62 21 3885500 969-0 info@mn-net.com sales-ch@mn-net.com\n‘TOVRheiniand 52355 Diiren - Germany FR Tel.: +33 388 68 22 68 sales-fr@mn-net.com\nSe www.mn-net.com US. Tel.: +1 888 321 62 24 sales-us@mn-net.com\nSoftware: M2 V 6.1.5.0",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "VACCINE-saved",
+    "document": "sds_14.pdf",
+    "field": "flash_point",
+    "owner": "Dalgety 6 in 1 B12 Vaccine",
+    "component_aliases": {},
+    "claim": {
+      "state": "NOT_APPLICABLE",
+      "value": null,
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 4,
+        "text": "Flash point does not flash up to boiling point"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 4,
+        "text": "r) Nutrien e acc. to Safety Work Health Data and Safety Sheet Regulations ;\nAg Solutions” .\nDalgety 6 in 1 B12 Vaccine\nVersion number: 1.0 Date of compilation: 2025-07-02\nSECTION 9: Physical and chemical properties\n9.1. Information on basic physical and chemical properties\nPhysical state liquid (suspension)\nColour dark pink, red\nOdour no data available\nBoiling point not determined\nFlammability non-combustible\nFlash point does not flash up to boiling point\nDecomposition temperature no data available\nPH (value) 6-7.5\nDensity not determined\nWater solubility miscible in any proportion\nSECTION 10: Stability and reactivity\n10.1 Chemical stability\nStable under normal conditions of use.\n10.2 Possibility of hazardous reactions\nNo known hazardous reactions.\n10.3. Conditions to avoid\nUV-radiation/sunlight. Refrigerate. Do not allow to freeze.\n10.4 Incompatible materials\nThere is no additional information.\n10.5 Hazardous decomposition products\nOxides of carbon, oxides of nitrogen, and oxides of sulfur.\nSECTION 11: Toxicological information\n11.1. Information on toxicological effects\nClassification acc. to GHS\nThis mixture does not meet the criteria for classification.\nAcute toxicity\nShall not be classified as acutely toxic.\nSkin corrosion/irritation\nShall not be classified as corrosive/irritant to skin.\nSerious eye damage/eye irritation\nShall not be classified as seriously damaging to the eye or eye irritant.\nRespiratory or skin sensitisation\nShall not be classified as a respiratory or skin sensitiser.\nGerm cell mutagenicity\nShall not be classified as germ cell mutagenic.\nPage: 4 of 6",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "VACCINE-full",
+    "document": "sds_14.pdf",
+    "field": "flash_point",
+    "owner": "Dalgety 6 in 1 B12 Vaccine",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "does not flash up to boiling point",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 4,
+        "text": "Flash point does not flash up to boiling point"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 4,
+        "text": "r) Nutrien e acc. to Safety Work Health Data and Safety Sheet Regulations ;\nAg Solutions” .\nDalgety 6 in 1 B12 Vaccine\nVersion number: 1.0 Date of compilation: 2025-07-02\nSECTION 9: Physical and chemical properties\n9.1. Information on basic physical and chemical properties\nPhysical state liquid (suspension)\nColour dark pink, red\nOdour no data available\nBoiling point not determined\nFlammability non-combustible\nFlash point does not flash up to boiling point\nDecomposition temperature no data available\nPH (value) 6-7.5\nDensity not determined\nWater solubility miscible in any proportion\nSECTION 10: Stability and reactivity\n10.1 Chemical stability\nStable under normal conditions of use.\n10.2 Possibility of hazardous reactions\nNo known hazardous reactions.\n10.3. Conditions to avoid\nUV-radiation/sunlight. Refrigerate. Do not allow to freeze.\n10.4 Incompatible materials\nThere is no additional information.\n10.5 Hazardous decomposition products\nOxides of carbon, oxides of nitrogen, and oxides of sulfur.\nSECTION 11: Toxicological information\n11.1. Information on toxicological effects\nClassification acc. to GHS\nThis mixture does not meet the criteria for classification.\nAcute toxicity\nShall not be classified as acutely toxic.\nSkin corrosion/irritation\nShall not be classified as corrosive/irritant to skin.\nSerious eye damage/eye irritation\nShall not be classified as seriously damaging to the eye or eye irritant.\nRespiratory or skin sensitisation\nShall not be classified as a respiratory or skin sensitiser.\nGerm cell mutagenicity\nShall not be classified as germ cell mutagenic.\nPage: 4 of 6",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "VACCINE-no-range",
+    "document": "sds_14.pdf",
+    "field": "flash_point",
+    "owner": "Dalgety 6 in 1 B12 Vaccine",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "does not flash",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 4,
+        "text": "Flash point does not flash up to boiling point"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 4,
+        "text": "r) Nutrien e acc. to Safety Work Health Data and Safety Sheet Regulations ;\nAg Solutions” .\nDalgety 6 in 1 B12 Vaccine\nVersion number: 1.0 Date of compilation: 2025-07-02\nSECTION 9: Physical and chemical properties\n9.1. Information on basic physical and chemical properties\nPhysical state liquid (suspension)\nColour dark pink, red\nOdour no data available\nBoiling point not determined\nFlammability non-combustible\nFlash point does not flash up to boiling point\nDecomposition temperature no data available\nPH (value) 6-7.5\nDensity not determined\nWater solubility miscible in any proportion\nSECTION 10: Stability and reactivity\n10.1 Chemical stability\nStable under normal conditions of use.\n10.2 Possibility of hazardous reactions\nNo known hazardous reactions.\n10.3. Conditions to avoid\nUV-radiation/sunlight. Refrigerate. Do not allow to freeze.\n10.4 Incompatible materials\nThere is no additional information.\n10.5 Hazardous decomposition products\nOxides of carbon, oxides of nitrogen, and oxides of sulfur.\nSECTION 11: Toxicological information\n11.1. Information on toxicological effects\nClassification acc. to GHS\nThis mixture does not meet the criteria for classification.\nAcute toxicity\nShall not be classified as acutely toxic.\nSkin corrosion/irritation\nShall not be classified as corrosive/irritant to skin.\nSerious eye damage/eye irritation\nShall not be classified as seriously damaging to the eye or eye irritant.\nRespiratory or skin sensitisation\nShall not be classified as a respiratory or skin sensitiser.\nGerm cell mutagenicity\nShall not be classified as germ cell mutagenic.\nPage: 4 of 6",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "CIP-flash-saved",
+    "document": "sds_10.pdf",
+    "field": "flash_point",
+    "owner": "CIP Composites",
+    "component_aliases": {},
+    "claim": {
+      "state": "NO_DATA",
+      "value": null,
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 2,
+        "text": "Flash point: No applicable data available"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 2,
+        "text": "4. FIRST AID MEASURES\nEye contact: Rinse with plenty of water. If eye irritation\npersists, consult a specialist.\nSkin contact: Wash with mild soap and warm water if redness,\nitching or a burning sensation develops.\nInhalation: Remove to fresh air\nIngestion: Seek medical attention\n5. FIREFIGHTING MEASURES\nFlash point: No applicable data available\nFlammable limits: No applicable data available\nAuto ignition temperature: Not applicable\nExtinguishing media: Water spray, dry chemical, foam, or CO2.\nSpecific Hazards: Toxic Fluorine compounds, CO, CO2, and NO2,\ncan be released when involved in fire.\nAvoid concentrations of airborne dust particulate\nthat can develop into an explosive condition.\nSpecial protective equipment for firefighters: Wear self-contained breathing apparatus\n(SCBA). Wear suitable protective equipment.\n6. ACCIDENTAL RELEASE MEASURES\nPersonal precautions, protective\nequipment, and emergency procedures: Not applicable\nEnvironmental precautions: Not applicable\nCleanup methods and materials: Not applicable\n7. HANDLING AND STORAGE\nSafe handling: Normal application will not expose the user of\nthese articles to hazardous substance levels.\nPerform machine operations in a well ventilated\narea.\nAvoid concentrations of airborne dust particulate\nthat can develop into an explosive condition.\nHeating this material above 500°F may produce\nharmful fumes.\nSafe storage: Not applicable\n8. EXPOSURE CONTROLS/PERSONAL PROTECTION\nExposure limits: Not applicable\nEngineering controls: Local dust extraction while machining\nEye protection: Safety glasses\nSkin protection: Not required\nRespiratory protection: Not required, a non-toxic particle face mask may\nbe beneficial during machining.\n44002 Rev. 00 Page 2 of 4 Issue date: 10/28/2016",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "CIP-flash-neighbor",
+    "document": "sds_10.pdf",
+    "field": "flash_point",
+    "owner": "CIP Composites",
+    "component_aliases": {},
+    "claim": {
+      "state": "NO_DATA",
+      "value": null,
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 2,
+        "text": "Flammable limits: No applicable data available"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 2,
+        "text": "4. FIRST AID MEASURES\nEye contact: Rinse with plenty of water. If eye irritation\npersists, consult a specialist.\nSkin contact: Wash with mild soap and warm water if redness,\nitching or a burning sensation develops.\nInhalation: Remove to fresh air\nIngestion: Seek medical attention\n5. FIREFIGHTING MEASURES\nFlash point: No applicable data available\nFlammable limits: No applicable data available\nAuto ignition temperature: Not applicable\nExtinguishing media: Water spray, dry chemical, foam, or CO2.\nSpecific Hazards: Toxic Fluorine compounds, CO, CO2, and NO2,\ncan be released when involved in fire.\nAvoid concentrations of airborne dust particulate\nthat can develop into an explosive condition.\nSpecial protective equipment for firefighters: Wear self-contained breathing apparatus\n(SCBA). Wear suitable protective equipment.\n6. ACCIDENTAL RELEASE MEASURES\nPersonal precautions, protective\nequipment, and emergency procedures: Not applicable\nEnvironmental precautions: Not applicable\nCleanup methods and materials: Not applicable\n7. HANDLING AND STORAGE\nSafe handling: Normal application will not expose the user of\nthese articles to hazardous substance levels.\nPerform machine operations in a well ventilated\narea.\nAvoid concentrations of airborne dust particulate\nthat can develop into an explosive condition.\nHeating this material above 500°F may produce\nharmful fumes.\nSafe storage: Not applicable\n8. EXPOSURE CONTROLS/PERSONAL PROTECTION\nExposure limits: Not applicable\nEngineering controls: Local dust extraction while machining\nEye protection: Safety glasses\nSkin protection: Not required\nRespiratory protection: Not required, a non-toxic particle face mask may\nbe beneficial during machining.\n44002 Rev. 00 Page 2 of 4 Issue date: 10/28/2016",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "CIP-form-source",
+    "document": "sds_10.pdf",
+    "field": "substance_or_mixture",
+    "owner": "CIP Composites",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "ARTICLE",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 1,
+        "text": "In accordance with 29 CFR 1910.1200(b)(6)(v), CIP Composites are exempted as an “Article”,"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 1,
+        "text": "C CIP.\ny Composites”\nAlternative Documentation to a Safety Data Sheet (SDS)\nDesignation of ‘ARTICLES’\n=\nThe U.S Occupational Safety & Health Administration’s (OSHA) Hazard Communications\nStandard (HCS) 29 CFR 1910.1200(g) requires that chemical manufacturers, distributors or\nimporters provide a Safety Data Sheet (SDS) for each hazardous chemical they produce or\nimport. The SDS must communicate information on these hazards to all users who have contact\nwith the chemical.\nAs defined in 29 CFR 1910.1200(c), an “Article” is a manufactured item other than a fluid or\nparticle:\ni. which is formed to a specific shape or design during manufacture\nii. which has end use function(s) dependent in whole or in part upon its shape or\ndesign during end use; and\niii. which under normal conditions of use does not release more than very small\nquantities, e.g., minute or trace amounts of a hazardous chemical (as\ndetermined under paragraph (d) of CFR 1910.1200), and does not pose a\nphysical hazard or health risk to employees.\nIn accordance with 29 CFR 1910.1200(b)(6)(v), CIP Composites are exempted as an “Article”,\nand therefore, do not require an SDS be created or provided to end users.\nThe following information is being provided in SDS format as a customer courtesy.\n1. PRODUCT AND COMPANY IDENTIFICATION\nProduct Name: CIP Composites\nCompany: Columbia Industrial Products\n29538 Airport Rd., Unit A\nEugene, OR 97402\nProduct Use: Bearing and wear material\nEmergency phone number: 541-607-3655\n2. HAZARDS IDENTIFICATION\nCIP Composites are non-toxic in solid form. These products should not present a health\nor safety hazard under normal use.\n3. COMPOSITION/INFORMATION ON INGREDIENTS\nThe product contains no substances which, at their given concentration, are considered\nto be hazardous to health.\n44002 Rev. 00 Page 1 of 4 Issue date: 10/28/2016",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "CIP-form-definition",
+    "document": "sds_10.pdf",
+    "field": "substance_or_mixture",
+    "owner": "CIP Composites",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "ARTICLE",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 1,
+        "text": "As defined in 29 CFR 1910.1200(c), an “Article” is a manufactured item"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 1,
+        "text": "C CIP.\ny Composites”\nAlternative Documentation to a Safety Data Sheet (SDS)\nDesignation of ‘ARTICLES’\n=\nThe U.S Occupational Safety & Health Administration’s (OSHA) Hazard Communications\nStandard (HCS) 29 CFR 1910.1200(g) requires that chemical manufacturers, distributors or\nimporters provide a Safety Data Sheet (SDS) for each hazardous chemical they produce or\nimport. The SDS must communicate information on these hazards to all users who have contact\nwith the chemical.\nAs defined in 29 CFR 1910.1200(c), an “Article” is a manufactured item other than a fluid or\nparticle:\ni. which is formed to a specific shape or design during manufacture\nii. which has end use function(s) dependent in whole or in part upon its shape or\ndesign during end use; and\niii. which under normal conditions of use does not release more than very small\nquantities, e.g., minute or trace amounts of a hazardous chemical (as\ndetermined under paragraph (d) of CFR 1910.1200), and does not pose a\nphysical hazard or health risk to employees.\nIn accordance with 29 CFR 1910.1200(b)(6)(v), CIP Composites are exempted as an “Article”,\nand therefore, do not require an SDS be created or provided to end users.\nThe following information is being provided in SDS format as a customer courtesy.\n1. PRODUCT AND COMPANY IDENTIFICATION\nProduct Name: CIP Composites\nCompany: Columbia Industrial Products\n29538 Airport Rd., Unit A\nEugene, OR 97402\nProduct Use: Bearing and wear material\nEmergency phone number: 541-607-3655\n2. HAZARDS IDENTIFICATION\nCIP Composites are non-toxic in solid form. These products should not present a health\nor safety hazard under normal use.\n3. COMPOSITION/INFORMATION ON INGREDIENTS\nThe product contains no substances which, at their given concentration, are considered\nto be hazardous to health.\n44002 Rev. 00 Page 1 of 4 Issue date: 10/28/2016",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "KON-full",
+    "document": "sds_20.pdf",
+    "field": "flash_point",
+    "owner": "KON-92",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "more than 61 °C",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 4,
+        "text": "Closed-cup flash point — more than 61°C;"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 4,
+        "text": "Petrochemical Stillage Residue KON-92 MSDS Reg. No. 5350571 1.24.40743 Page 4 of 12\nTU 38.48424318-03-2000 (heavy petroleum resin). with mod. 1-5 EAGiry : LEME js Secular 22, 202}\n(name, CAS No. and EC No., weight content (total should equal 100%), MAC w.a. or self-reference level of impact\n(SRLI) w.a., hazard classes, references to data sources)\nTable 1 [1,2,5,9,27\nIngredients Weight Hygienic regulations\n(name) content, % In the work area air\nMAC w.a., | Hazard class CASING) EGO:\nmg/m? d\nPetrochemical Stillage Residues, including\n2-ethylhexanol’, %, NMT 10 (a) 104-76-7 203-234-3\n*-compounds which require skin and eye special protection while handling; a - aerosol\n4 First Aid Measures\n4.1 Symptoms .\n4.1.1 Inhalation poisoning (if inhaled): Excitement followed by retardation, difficulty in breathing, reduced\nresponse to external stimuli, dystaxia\n[1,9].\n4.1.2 Skin contact Reddening [10].\n4.1.3 Eye contact Reddening, pain [10].\n4.1.4. Poisoning by ingestion (if swallowed): Poisoning by ingestion is possible. [1].\n4.2 First-Aid Measures for the Injured\n4.2.1 Inhalation Fresh air, warm and quiet environment. In case of upper respiratory\npassages irritation gargle with baking soda 2% water solution, soda\ninhalations, warm milk with soda or Borjomi. Get medical attention.\n[1,9].\n4.2.2 Skin contact Rinse with running water. If necessary, get medical attention [1,9].\n4.2.3 Eye contact Wash with running water, keeping the eyelids open. If necessary, get\nmedical attention [1,9].\n4.2.4 Poisoning by ingestion Increased fluid intake, activated carbon, saline purge. If necessary, get\n. medical attention [1,9].\n4.2.5 Counterindications Data is not available [1]\n. 5 Fire-Fighting Measures\n5.1 General description of fire/explosion According to GOST 12.1.044 Petrochemical Stillage Residue KON-\nhazard. 92 refers to combustible liquids. Ignites if exposed to open flame.\n(as per GOST 12.1.044-89) Vapours may form explosive mixtures with air when the substance is\nheated above 61°C, Burns with emission of toxic gases and dense\nsmoke. Containers with the product may explode when heated [1,6].\nIn case of fire, burns and toxic gases poisoning is possible. [8].\n5.2 Specific hazards Closed-cup flash point — more than 61°C;\n(list of hazards as per GOST 12.1.044-89 and Auto-ignition temperature — about 450°C;\nGOST 30852.0-2002) Explosion hazard of the product vapours mixture with air: category\nIIA according to GOST 30852.11, group T2 according to GOST\n30852.5 [1].\neee Kayne 4 SHOR EN 0.\nMepesog BbinonHeH aS, 25%\nMepesoy BIOPO cooTBeTCTBYeT NEPEBOAOB OpurnHally. “AMAN\" ea Be 000 . \"MAIE vs * 3\nPykosogurentb: Succese.— iS \\ DIAL Ltd. } &\nDara: 34.08. 201F * a,\nscene ae 603167 pwana Ten.: NA KasaKosa, c.HuxHntt (B31) 298 EEOC Hosropoa, A. 10 3.2, 14 ocbicel AE TNO 5,6 a Eg bin NONE oes oy ¢",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "KON-point",
+    "document": "sds_20.pdf",
+    "field": "flash_point",
+    "owner": "KON-92",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "61 °C",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 4,
+        "text": "Closed-cup flash point — more than 61°C;"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 4,
+        "text": "Petrochemical Stillage Residue KON-92 MSDS Reg. No. 5350571 1.24.40743 Page 4 of 12\nTU 38.48424318-03-2000 (heavy petroleum resin). with mod. 1-5 EAGiry : LEME js Secular 22, 202}\n(name, CAS No. and EC No., weight content (total should equal 100%), MAC w.a. or self-reference level of impact\n(SRLI) w.a., hazard classes, references to data sources)\nTable 1 [1,2,5,9,27\nIngredients Weight Hygienic regulations\n(name) content, % In the work area air\nMAC w.a., | Hazard class CASING) EGO:\nmg/m? d\nPetrochemical Stillage Residues, including\n2-ethylhexanol’, %, NMT 10 (a) 104-76-7 203-234-3\n*-compounds which require skin and eye special protection while handling; a - aerosol\n4 First Aid Measures\n4.1 Symptoms .\n4.1.1 Inhalation poisoning (if inhaled): Excitement followed by retardation, difficulty in breathing, reduced\nresponse to external stimuli, dystaxia\n[1,9].\n4.1.2 Skin contact Reddening [10].\n4.1.3 Eye contact Reddening, pain [10].\n4.1.4. Poisoning by ingestion (if swallowed): Poisoning by ingestion is possible. [1].\n4.2 First-Aid Measures for the Injured\n4.2.1 Inhalation Fresh air, warm and quiet environment. In case of upper respiratory\npassages irritation gargle with baking soda 2% water solution, soda\ninhalations, warm milk with soda or Borjomi. Get medical attention.\n[1,9].\n4.2.2 Skin contact Rinse with running water. If necessary, get medical attention [1,9].\n4.2.3 Eye contact Wash with running water, keeping the eyelids open. If necessary, get\nmedical attention [1,9].\n4.2.4 Poisoning by ingestion Increased fluid intake, activated carbon, saline purge. If necessary, get\n. medical attention [1,9].\n4.2.5 Counterindications Data is not available [1]\n. 5 Fire-Fighting Measures\n5.1 General description of fire/explosion According to GOST 12.1.044 Petrochemical Stillage Residue KON-\nhazard. 92 refers to combustible liquids. Ignites if exposed to open flame.\n(as per GOST 12.1.044-89) Vapours may form explosive mixtures with air when the substance is\nheated above 61°C, Burns with emission of toxic gases and dense\nsmoke. Containers with the product may explode when heated [1,6].\nIn case of fire, burns and toxic gases poisoning is possible. [8].\n5.2 Specific hazards Closed-cup flash point — more than 61°C;\n(list of hazards as per GOST 12.1.044-89 and Auto-ignition temperature — about 450°C;\nGOST 30852.0-2002) Explosion hazard of the product vapours mixture with air: category\nIIA according to GOST 30852.11, group T2 according to GOST\n30852.5 [1].\neee Kayne 4 SHOR EN 0.\nMepesog BbinonHeH aS, 25%\nMepesoy BIOPO cooTBeTCTBYeT NEPEBOAOB OpurnHally. “AMAN\" ea Be 000 . \"MAIE vs * 3\nPykosogurentb: Succese.— iS \\ DIAL Ltd. } &\nDara: 34.08. 201F * a,\nscene ae 603167 pwana Ten.: NA KasaKosa, c.HuxHntt (B31) 298 EEOC Hosropoa, A. 10 3.2, 14 ocbicel AE TNO 5,6 a Eg bin NONE oes oy ¢",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "REAGENT-same-page-same",
+    "document": "sds_09.pdf",
+    "field": "flash_point",
+    "owner": "NO₂-2",
+    "component_aliases": {
+      "NO₂-2": [
+        "NO2-2",
+        "23 g NO 2-2"
+      ],
+      "NO₂-1": [
+        "NO2-1",
+        "100 mL NO 2-1"
+      ]
+    },
+    "claim": {
+      "state": "NO_DATA",
+      "value": null,
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 5,
+        "text": "h) Flash point: no data available"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 5,
+        "text": "Safety Data Sheet\naccording to Regulations REACh 1907/2006/EC\nREF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 5/10\nPrinting date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13\nChemical: o-phosphoric acid CAS No.: 7664-38-2\nDNEL: 2.92 mg/m?\nDNEL = Derived No-Effect Level (for workers)\nEU value: [TWA] 1 /[STEL] 2 mg/m?\nTRGS 900 (DE): [8h] 1 / [45min] 2 mg/m?\nEle respirable\nShort-term exposure factor: 2 (I), Y\nskin resorptive (H), respiratory sensitizable (Sa), skin sensitizable (Sh), teratogenic (Z) not securely excluded / (Y) certainly excluded\nSUVA(CH) MAK value: 1 mg/m*\nNIOSH: TWA 1/ ST 3 mg/m?\nNIOSH STEL: 3 mg/m 3\n[TWA] Time-weighted average to a reference period of 8 hours, [STEL] Short-term exposure limit related to a 15-minute period\nOSHA: TWA 1 mg/m?\n8.2 Exposure controls\nGood ventilation and extraction system in the room, floor resistant to chemicals with floor drainage and washing facilities. The highest\nlevel of cleanliness must be maintained at the workplace.\n8.2.1 Respiratory protection\nNo additional recommendations.\n8.2.2 Skin protection / Hand protection\nYes, gloves according EN 374 (permeation time >30 min - level 2), consist of PVC, natural latex, Neopren, or Nitril (f.ex. from Ansell\nor KCL). Use for short times chemical resistant latex gloves with code EN 374-3 level 1.\n8.2.3 Eye / Face Protection\nYes, safety glasses according EN 166 with integrated side shields or wrap-around protection.\n8.2.4 Skin protection\nNot necessary.\n8.2.5 Personal hygiene\nEating, drinking, smoking, taking snuff and storage of food in work areas and at outdoor workplaces is prohibited. Avoid contact\nwith the skin, eyes and clothing. Rinse any clothing on which the substance has been spilled, and soak it in water. Wash hands\nthoroughly with soap and water when stopping work and before eating, and then apply protective skin cream.\n8.2.6 Thermal hazards\nno data available\n8.3 Limitation and monitoring of environmental exposure\nDo not release product into environment.\nSECTION 9: Physical and chemical properties\n9.1 Information on basic physical and chemical properties\n23 g NO 2-2\na) State of aggregation: solid\nb) Colour:\nc) Odor:\nd) Melting point: no data available\ne) Boiling point: no data available\nf) Flammability: no data available\ng) Explosive limits (lower / upper): no data available\nh) Flash point: no data available\ni) Flashing temperature: no data available\nj) Decomposition temperature: no data available\nk) pH value: no data available\n|) Kinematic viscosity: no data available\nm) Solubility in water: no data available\nn) Dispersion coefficient (K ojw ): no data available\n©) Vapour pressure (20°C): no data available\nPp) Specific gravity: no data available\nq) Relative vapour density (air=1) : no data available\nr) Particle size: no data available\n100 mL NO 2-1\nA ) Pia Manwoement Valencienner MACHEREY-NAGEL Str. 11 GmbH & Co. KG CH DE Tel.: Tel.: +49 +41 24 62 21 388 969-0 55 00 info@mn-net.com sales-ch@mn-net.com\n‘TOVRheiniand 52355 Diiren - Germany FR Tel.: +33 388 68 22 68 sales-fr@mn-net.com\nSe www.mn-net.com US. Tel.: +1 888 321 62 24 sales-us@mn-net.com\nSoftware: M2 V 6.1.5.0",
+        "previous_page_headers": [
+          {
+            "page": 3,
+            "lines": [
+              "Safety Data Sheet",
+              "according to Regulations REACh 1907/2006/EC",
+              "REF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 3/10",
+              "Printing date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13"
+            ]
+          },
+          {
+            "page": 4,
+            "lines": [
+              "Safety Data Sheet",
+              "according to Regulations REACh 1907/2006/EC",
+              "REF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 4/10",
+              "Printing date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "REAGENT-same-page-swap",
+    "document": "sds_09.pdf",
+    "field": "flash_point",
+    "owner": "NO₂-1",
+    "component_aliases": {
+      "NO₂-2": [
+        "NO2-2",
+        "23 g NO 2-2"
+      ],
+      "NO₂-1": [
+        "NO2-1",
+        "100 mL NO 2-1"
+      ]
+    },
+    "claim": {
+      "state": "NO_DATA",
+      "value": null,
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 5,
+        "text": "h) Flash point: no data available"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 5,
+        "text": "Safety Data Sheet\naccording to Regulations REACh 1907/2006/EC\nREF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 5/10\nPrinting date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13\nChemical: o-phosphoric acid CAS No.: 7664-38-2\nDNEL: 2.92 mg/m?\nDNEL = Derived No-Effect Level (for workers)\nEU value: [TWA] 1 /[STEL] 2 mg/m?\nTRGS 900 (DE): [8h] 1 / [45min] 2 mg/m?\nEle respirable\nShort-term exposure factor: 2 (I), Y\nskin resorptive (H), respiratory sensitizable (Sa), skin sensitizable (Sh), teratogenic (Z) not securely excluded / (Y) certainly excluded\nSUVA(CH) MAK value: 1 mg/m*\nNIOSH: TWA 1/ ST 3 mg/m?\nNIOSH STEL: 3 mg/m 3\n[TWA] Time-weighted average to a reference period of 8 hours, [STEL] Short-term exposure limit related to a 15-minute period\nOSHA: TWA 1 mg/m?\n8.2 Exposure controls\nGood ventilation and extraction system in the room, floor resistant to chemicals with floor drainage and washing facilities. The highest\nlevel of cleanliness must be maintained at the workplace.\n8.2.1 Respiratory protection\nNo additional recommendations.\n8.2.2 Skin protection / Hand protection\nYes, gloves according EN 374 (permeation time >30 min - level 2), consist of PVC, natural latex, Neopren, or Nitril (f.ex. from Ansell\nor KCL). Use for short times chemical resistant latex gloves with code EN 374-3 level 1.\n8.2.3 Eye / Face Protection\nYes, safety glasses according EN 166 with integrated side shields or wrap-around protection.\n8.2.4 Skin protection\nNot necessary.\n8.2.5 Personal hygiene\nEating, drinking, smoking, taking snuff and storage of food in work areas and at outdoor workplaces is prohibited. Avoid contact\nwith the skin, eyes and clothing. Rinse any clothing on which the substance has been spilled, and soak it in water. Wash hands\nthoroughly with soap and water when stopping work and before eating, and then apply protective skin cream.\n8.2.6 Thermal hazards\nno data available\n8.3 Limitation and monitoring of environmental exposure\nDo not release product into environment.\nSECTION 9: Physical and chemical properties\n9.1 Information on basic physical and chemical properties\n23 g NO 2-2\na) State of aggregation: solid\nb) Colour:\nc) Odor:\nd) Melting point: no data available\ne) Boiling point: no data available\nf) Flammability: no data available\ng) Explosive limits (lower / upper): no data available\nh) Flash point: no data available\ni) Flashing temperature: no data available\nj) Decomposition temperature: no data available\nk) pH value: no data available\n|) Kinematic viscosity: no data available\nm) Solubility in water: no data available\nn) Dispersion coefficient (K ojw ): no data available\n©) Vapour pressure (20°C): no data available\nPp) Specific gravity: no data available\nq) Relative vapour density (air=1) : no data available\nr) Particle size: no data available\n100 mL NO 2-1\nA ) Pia Manwoement Valencienner MACHEREY-NAGEL Str. 11 GmbH & Co. KG CH DE Tel.: Tel.: +49 +41 24 62 21 388 969-0 55 00 info@mn-net.com sales-ch@mn-net.com\n‘TOVRheiniand 52355 Diiren - Germany FR Tel.: +33 388 68 22 68 sales-fr@mn-net.com\nSe www.mn-net.com US. Tel.: +1 888 321 62 24 sales-us@mn-net.com\nSoftware: M2 V 6.1.5.0",
+        "previous_page_headers": [
+          {
+            "page": 3,
+            "lines": [
+              "Safety Data Sheet",
+              "according to Regulations REACh 1907/2006/EC",
+              "REF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 3/10",
+              "Printing date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13"
+            ]
+          },
+          {
+            "page": 4,
+            "lines": [
+              "Safety Data Sheet",
+              "according to Regulations REACh 1907/2006/EC",
+              "REF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 4/10",
+              "Printing date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "REAGENT-continuation-swap",
+    "document": "sds_09.pdf",
+    "field": "flash_point",
+    "owner": "NO₂-2",
+    "component_aliases": {
+      "NO₂-2": [
+        "NO2-2",
+        "23 g NO 2-2"
+      ],
+      "NO₂-1": [
+        "NO2-1",
+        "100 mL NO 2-1"
+      ]
+    },
+    "claim": {
+      "state": "NO_DATA",
+      "value": null,
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 6,
+        "text": "h) Flash point: no data available"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 6,
+        "text": "Safety Data Sheet\naccording to Regulations REACh 1907/2006/EC\nREF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 6/10\nPrinting date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13\na) State of aggregation: liquid\nb) Colour: colourless\nc) Odor: odorless\nd) Melting point: no data available\ne) Boiling point: no data available\nf) Flammability: no data available\ng) Explosive limits (lower / upper): no data available\nh) Flash point: no data available\ni) Flashing temperature: no data available\nj) Decomposition temperature: no data available\nk) pH value: 1-2\n|) Kinematic viscosity: no data available\nm) Solubility in water: 0-100 %\nn) Dispersion coefficient (K ojw ): no data available\n©) Vapour pressure (20°C): no data available\nPp) Specific gravity: 1.05 g/cm?\nq) Relative vapour density (air=1) : no data available\nr) Particle size: no data available\n9.2 Other information\n9.2.1 Information on physical hazard classes\nno data available\n9.2.2 Other safety-related parameters\nNo data is available for the other parameters for the mixtures, since no registration and no chemical safety report is required.\nSECTION 10: Stability and reactivity\n10.1 Reactivity\nno further data available.\n10.2 Chemical stability\nno known instability.\n10.3 Possibility of hazardous reactions\nNo further data available.\n10.4 Conditions to avoid\nno data available\n10.5 Incompatible materials\nno additional data available\n10.6 Hazardous decomposition products\nIn the original package all parts/all reagents are safety and separated stored. Decompositions are not observed during the expiration\nperiod under recommended conditions.\nSECTION 11: Toxicological information\n11.1 Information on the hazard classes according regulation (EC) 1272/2008\nFollowing information is valid for pure substances. Quantitative data on the toxicity of this product are not available.\n23 gNO 2-2\nChemical: sodium chloride CAS No.: 7647-14-5\nTSCA Inventory: listed\nKorea Exist.Chem.Inventory: KE-31387\nLD50 ori rat : 3000 mg/kg\nA ) Rec Manwoement aor Valencienner MACHEREY-NAGEL Str. 11 GmbH & Co. KG CH DE Tel.: Tel.: +49 +41 24 62 21 3885500 969-0 info@mn-net.com sales-ch@mn-net.com\n‘TOVRheiniand 52355 Diiren - Germany FR Tel.: +33 388 68 22 68 sales-fr@mn-net.com\nSe www.mn-net.com US. Tel.: +1 888 321 62 24 sales-us@mn-net.com\nSoftware: M2 V 6.1.5.0",
+        "previous_page_headers": [
+          {
+            "page": 4,
+            "lines": [
+              "Safety Data Sheet",
+              "according to Regulations REACh 1907/2006/EC",
+              "REF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 4/10",
+              "Printing date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13"
+            ]
+          },
+          {
+            "page": 5,
+            "lines": [
+              "Safety Data Sheet",
+              "according to Regulations REACh 1907/2006/EC",
+              "REF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 5/10",
+              "Printing date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "REAGENT-continuation-same",
+    "document": "sds_09.pdf",
+    "field": "flash_point",
+    "owner": "NO₂-1",
+    "component_aliases": {
+      "NO₂-2": [
+        "NO2-2",
+        "23 g NO 2-2"
+      ],
+      "NO₂-1": [
+        "NO2-1",
+        "100 mL NO 2-1"
+      ]
+    },
+    "claim": {
+      "state": "NO_DATA",
+      "value": null,
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 6,
+        "text": "h) Flash point: no data available"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 6,
+        "text": "Safety Data Sheet\naccording to Regulations REACh 1907/2006/EC\nREF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 6/10\nPrinting date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13\na) State of aggregation: liquid\nb) Colour: colourless\nc) Odor: odorless\nd) Melting point: no data available\ne) Boiling point: no data available\nf) Flammability: no data available\ng) Explosive limits (lower / upper): no data available\nh) Flash point: no data available\ni) Flashing temperature: no data available\nj) Decomposition temperature: no data available\nk) pH value: 1-2\n|) Kinematic viscosity: no data available\nm) Solubility in water: 0-100 %\nn) Dispersion coefficient (K ojw ): no data available\n©) Vapour pressure (20°C): no data available\nPp) Specific gravity: 1.05 g/cm?\nq) Relative vapour density (air=1) : no data available\nr) Particle size: no data available\n9.2 Other information\n9.2.1 Information on physical hazard classes\nno data available\n9.2.2 Other safety-related parameters\nNo data is available for the other parameters for the mixtures, since no registration and no chemical safety report is required.\nSECTION 10: Stability and reactivity\n10.1 Reactivity\nno further data available.\n10.2 Chemical stability\nno known instability.\n10.3 Possibility of hazardous reactions\nNo further data available.\n10.4 Conditions to avoid\nno data available\n10.5 Incompatible materials\nno additional data available\n10.6 Hazardous decomposition products\nIn the original package all parts/all reagents are safety and separated stored. Decompositions are not observed during the expiration\nperiod under recommended conditions.\nSECTION 11: Toxicological information\n11.1 Information on the hazard classes according regulation (EC) 1272/2008\nFollowing information is valid for pure substances. Quantitative data on the toxicity of this product are not available.\n23 gNO 2-2\nChemical: sodium chloride CAS No.: 7647-14-5\nTSCA Inventory: listed\nKorea Exist.Chem.Inventory: KE-31387\nLD50 ori rat : 3000 mg/kg\nA ) Rec Manwoement aor Valencienner MACHEREY-NAGEL Str. 11 GmbH & Co. KG CH DE Tel.: Tel.: +49 +41 24 62 21 3885500 969-0 info@mn-net.com sales-ch@mn-net.com\n‘TOVRheiniand 52355 Diiren - Germany FR Tel.: +33 388 68 22 68 sales-fr@mn-net.com\nSe www.mn-net.com US. Tel.: +1 888 321 62 24 sales-us@mn-net.com\nSoftware: M2 V 6.1.5.0",
+        "previous_page_headers": [
+          {
+            "page": 4,
+            "lines": [
+              "Safety Data Sheet",
+              "according to Regulations REACh 1907/2006/EC",
+              "REF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 4/10",
+              "Printing date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13"
+            ]
+          },
+          {
+            "page": 5,
+            "lines": [
+              "Safety Data Sheet",
+              "according to Regulations REACh 1907/2006/EC",
+              "REF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 5/10",
+              "Printing date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "REAGENT-tail-swap",
+    "document": "sds_09.pdf",
+    "field": "flash_point",
+    "owner": "NO₂-2",
+    "component_aliases": {
+      "NO₂-2": [
+        "NO2-2",
+        "23 g NO 2-2"
+      ],
+      "NO₂-1": [
+        "NO2-1",
+        "100 mL NO 2-1"
+      ]
+    },
+    "claim": {
+      "state": "NO_DATA",
+      "value": null,
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 6,
+        "text": "h) Flash point: no data available"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 6,
+        "text": "Safety Data Sheet\naccording to Regulations REACh 1907/2006/EC\nREF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 6/10\nPrinting date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13\na) State of aggregation: liquid\nb) Colour: colourless\nc) Odor: odorless\nd) Melting point: no data available\ne) Boiling point: no data available\nf) Flammability: no data available\ng) Explosive limits (lower / upper): no data available\nh) Flash point: no data available\ni) Flashing temperature: no data available\nj) Decomposition temperature: no data available\nk) pH value: 1-2\n|) Kinematic viscosity: no data available\nm) Solubility in water: 0-100 %\nn) Dispersion coefficient (K ojw ): no data available\n©) Vapour pressure (20°C): no data available\nPp) Specific gravity: 1.05 g/cm?\nq) Relative vapour density (air=1) : no data available\nr) Particle size: no data available\n9.2 Other information\n9.2.1 Information on physical hazard classes\nno data available\n9.2.2 Other safety-related parameters\nNo data is available for the other parameters for the mixtures, since no registration and no chemical safety report is required.\nSECTION 10: Stability and reactivity\n10.1 Reactivity\nno further data available.\n10.2 Chemical stability\nno known instability.\n10.3 Possibility of hazardous reactions\nNo further data available.\n10.4 Conditions to avoid\nno data available\n10.5 Incompatible materials\nno additional data available\n10.6 Hazardous decomposition products\nIn the original package all parts/all reagents are safety and separated stored. Decompositions are not observed during the expiration\nperiod under recommended conditions.\nSECTION 11: Toxicological information\n11.1 Information on the hazard classes according regulation (EC) 1272/2008\nFollowing information is valid for pure substances. Quantitative data on the toxicity of this product are not available.\n23 gNO 2-2\nChemical: sodium chloride CAS No.: 7647-14-5\nTSCA Inventory: listed\nKorea Exist.Chem.Inventory: KE-31387\nLD50 ori rat : 3000 mg/kg\nA ) Rec Manwoement aor Valencienner MACHEREY-NAGEL Str. 11 GmbH & Co. KG CH DE Tel.: Tel.: +49 +41 24 62 21 3885500 969-0 info@mn-net.com sales-ch@mn-net.com\n‘TOVRheiniand 52355 Diiren - Germany FR Tel.: +33 388 68 22 68 sales-fr@mn-net.com\nSe www.mn-net.com US. Tel.: +1 888 321 62 24 sales-us@mn-net.com\nSoftware: M2 V 6.1.5.0",
+        "previous_page_headers": [
+          {
+            "page": 4,
+            "lines": [
+              "Safety Data Sheet",
+              "according to Regulations REACh 1907/2006/EC",
+              "REF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 4/10",
+              "Printing date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13"
+            ]
+          },
+          {
+            "page": 5,
+            "lines": [
+              "Safety Data Sheet",
+              "according to Regulations REACh 1907/2006/EC",
+              "REF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 5/10",
+              "Printing date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13",
+              "q) Relative vapour density (air=1) : no data available",
+              "r) Particle size: no data available",
+              "100 mL NO 2-1",
+              "A ) Pia Manwoement Valencienner MACHEREY-NAGEL Str. 11 GmbH & Co. KG CH DE Tel.: Tel.: +49 +41 24 62 21 388 969-0 55 00 info@mn-net.com sales-ch@mn-net.com",
+              "‘TOVRheiniand 52355 Diiren - Germany FR Tel.: +33 388 68 22 68 sales-fr@mn-net.com",
+              "Se www.mn-net.com US. Tel.: +1 888 321 62 24 sales-us@mn-net.com",
+              "Software: M2 V 6.1.5.0"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "REAGENT-tail-same",
+    "document": "sds_09.pdf",
+    "field": "flash_point",
+    "owner": "NO₂-1",
+    "component_aliases": {
+      "NO₂-2": [
+        "NO2-2",
+        "23 g NO 2-2"
+      ],
+      "NO₂-1": [
+        "NO2-1",
+        "100 mL NO 2-1"
+      ]
+    },
+    "claim": {
+      "state": "NO_DATA",
+      "value": null,
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 6,
+        "text": "h) Flash point: no data available"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 6,
+        "text": "Safety Data Sheet\naccording to Regulations REACh 1907/2006/EC\nREF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 6/10\nPrinting date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13\na) State of aggregation: liquid\nb) Colour: colourless\nc) Odor: odorless\nd) Melting point: no data available\ne) Boiling point: no data available\nf) Flammability: no data available\ng) Explosive limits (lower / upper): no data available\nh) Flash point: no data available\ni) Flashing temperature: no data available\nj) Decomposition temperature: no data available\nk) pH value: 1-2\n|) Kinematic viscosity: no data available\nm) Solubility in water: 0-100 %\nn) Dispersion coefficient (K ojw ): no data available\n©) Vapour pressure (20°C): no data available\nPp) Specific gravity: 1.05 g/cm?\nq) Relative vapour density (air=1) : no data available\nr) Particle size: no data available\n9.2 Other information\n9.2.1 Information on physical hazard classes\nno data available\n9.2.2 Other safety-related parameters\nNo data is available for the other parameters for the mixtures, since no registration and no chemical safety report is required.\nSECTION 10: Stability and reactivity\n10.1 Reactivity\nno further data available.\n10.2 Chemical stability\nno known instability.\n10.3 Possibility of hazardous reactions\nNo further data available.\n10.4 Conditions to avoid\nno data available\n10.5 Incompatible materials\nno additional data available\n10.6 Hazardous decomposition products\nIn the original package all parts/all reagents are safety and separated stored. Decompositions are not observed during the expiration\nperiod under recommended conditions.\nSECTION 11: Toxicological information\n11.1 Information on the hazard classes according regulation (EC) 1272/2008\nFollowing information is valid for pure substances. Quantitative data on the toxicity of this product are not available.\n23 gNO 2-2\nChemical: sodium chloride CAS No.: 7647-14-5\nTSCA Inventory: listed\nKorea Exist.Chem.Inventory: KE-31387\nLD50 ori rat : 3000 mg/kg\nA ) Rec Manwoement aor Valencienner MACHEREY-NAGEL Str. 11 GmbH & Co. KG CH DE Tel.: Tel.: +49 +41 24 62 21 3885500 969-0 info@mn-net.com sales-ch@mn-net.com\n‘TOVRheiniand 52355 Diiren - Germany FR Tel.: +33 388 68 22 68 sales-fr@mn-net.com\nSe www.mn-net.com US. Tel.: +1 888 321 62 24 sales-us@mn-net.com\nSoftware: M2 V 6.1.5.0",
+        "previous_page_headers": [
+          {
+            "page": 4,
+            "lines": [
+              "Safety Data Sheet",
+              "according to Regulations REACh 1907/2006/EC",
+              "REF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 4/10",
+              "Printing date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13"
+            ]
+          },
+          {
+            "page": 5,
+            "lines": [
+              "Safety Data Sheet",
+              "according to Regulations REACh 1907/2006/EC",
+              "REF: 920163 VISOCOLOR HE Nitrite, refill pack Page: 5/10",
+              "Printing date: 03.08.2026 Date of issue: 27.04.2026 Version: 2.2.5.13",
+              "q) Relative vapour density (air=1) : no data available",
+              "r) Particle size: no data available",
+              "100 mL NO 2-1",
+              "A ) Pia Manwoement Valencienner MACHEREY-NAGEL Str. 11 GmbH & Co. KG CH DE Tel.: Tel.: +49 +41 24 62 21 388 969-0 55 00 info@mn-net.com sales-ch@mn-net.com",
+              "‘TOVRheiniand 52355 Diiren - Germany FR Tel.: +33 388 68 22 68 sales-fr@mn-net.com",
+              "Se www.mn-net.com US. Tel.: +1 888 321 62 24 sales-us@mn-net.com",
+              "Software: M2 V 6.1.5.0"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

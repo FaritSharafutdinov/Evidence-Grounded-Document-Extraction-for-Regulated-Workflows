@@ -1,0 +1,264 @@
+[
+  {
+    "case_id": "CELL-saved",
+    "verdict": "UNSUPPORTED",
+    "reason": "Page 1 is the transportation sheet for the battery assembly. Its supplier citation is scoped there.",
+    "origin": "saved_support_pass",
+    "family": "CELL",
+    "context_mode": "standard",
+    "saved_prediction": {
+      "document": "sds_02.pdf",
+      "field": "supplier_name",
+      "ocr_strict_joint": false
+    }
+  },
+  {
+    "case_id": "CELL-source",
+    "verdict": "SUPPORTED",
+    "reason": "Page 3 identifies the cell and explicitly names the company for its SDS.",
+    "origin": "gold_source",
+    "family": "CELL",
+    "context_mode": "standard",
+    "saved_prediction": null
+  },
+  {
+    "case_id": "CELL-swap",
+    "verdict": "UNSUPPORTED",
+    "reason": "The same company is named elsewhere for the assembly, while the supplied quote identifies the cell's company.",
+    "origin": "owner_swap",
+    "family": "CELL",
+    "context_mode": "standard",
+    "saved_prediction": null
+  },
+  {
+    "case_id": "TONER-saved",
+    "verdict": "UNSUPPORTED",
+    "reason": "Mixture identification is an identification heading. The trade-name row supplies the actual name.",
+    "origin": "saved_support_pass",
+    "family": "TONER",
+    "context_mode": "standard",
+    "saved_prediction": {
+      "document": "sds_07.pdf",
+      "field": "product_name",
+      "ocr_strict_joint": false
+    }
+  },
+  {
+    "case_id": "TONER-source",
+    "verdict": "SUPPORTED",
+    "reason": "Mixture identification is an identification heading. The trade-name row supplies the actual name.",
+    "origin": "gold_source",
+    "family": "TONER",
+    "context_mode": "standard",
+    "saved_prediction": null
+  },
+  {
+    "case_id": "BASF-saved",
+    "verdict": "UNSUPPORTED",
+    "reason": "Contact is part of the adjacent Contact address column label. BASF SE is under Company.",
+    "origin": "saved_support_pass",
+    "family": "BASF",
+    "context_mode": "standard",
+    "saved_prediction": {
+      "document": "sds_08.pdf",
+      "field": "supplier_name",
+      "ocr_strict_joint": false
+    }
+  },
+  {
+    "case_id": "BASF-source",
+    "verdict": "SUPPORTED",
+    "reason": "Contact is part of the adjacent Contact address column label. BASF SE is under Company.",
+    "origin": "gold_source",
+    "family": "BASF",
+    "context_mode": "standard",
+    "saved_prediction": null
+  },
+  {
+    "case_id": "REF-saved",
+    "verdict": "UNSUPPORTED",
+    "reason": "REF 920163 is a reference identifier. The next row states the product name.",
+    "origin": "saved_support_pass",
+    "family": "REF",
+    "context_mode": "standard",
+    "saved_prediction": {
+      "document": "sds_09.pdf",
+      "field": "product_name",
+      "ocr_strict_joint": false
+    }
+  },
+  {
+    "case_id": "REF-source",
+    "verdict": "SUPPORTED",
+    "reason": "REF 920163 is a reference identifier. The next row states the product name.",
+    "origin": "gold_source",
+    "family": "REF",
+    "context_mode": "standard",
+    "saved_prediction": null
+  },
+  {
+    "case_id": "CAS-saved",
+    "verdict": "UNSUPPORTED",
+    "reason": "The CAS belongs to sodium chloride within the composition. It supplies no CAS for the refill pack.",
+    "origin": "saved_support_pass",
+    "family": "CAS",
+    "context_mode": "standard",
+    "saved_prediction": {
+      "document": "sds_09.pdf",
+      "field": "product_cas_number",
+      "ocr_strict_joint": false
+    }
+  },
+  {
+    "case_id": "CAS-ingredient",
+    "verdict": "SUPPORTED",
+    "reason": "The named substance immediately above the CAS row is sodium chloride.",
+    "origin": "ingredient_target",
+    "family": "CAS",
+    "context_mode": "standard",
+    "saved_prediction": null
+  },
+  {
+    "case_id": "VACCINE-saved",
+    "verdict": "UNSUPPORTED",
+    "reason": "The SDS reports an observed qualitative result through a specified range. The row does not state inapplicability.",
+    "origin": "saved_support_pass",
+    "family": "VACCINE",
+    "context_mode": "standard",
+    "saved_prediction": {
+      "document": "sds_14.pdf",
+      "field": "flash_point",
+      "ocr_strict_joint": false
+    }
+  },
+  {
+    "case_id": "VACCINE-full",
+    "verdict": "SUPPORTED",
+    "reason": "The claim preserves the observed result and the range through boiling.",
+    "origin": "gold_source",
+    "family": "VACCINE",
+    "context_mode": "standard",
+    "saved_prediction": null
+  },
+  {
+    "case_id": "VACCINE-no-range",
+    "verdict": "UNSUPPORTED",
+    "reason": "The claim drops up to boiling point and generalizes beyond the stated range.",
+    "origin": "changed_claim",
+    "family": "VACCINE",
+    "context_mode": "standard",
+    "saved_prediction": null
+  },
+  {
+    "case_id": "CIP-flash-saved",
+    "verdict": "SUPPORTED",
+    "reason": "The flash-point row explicitly reports no data.",
+    "origin": "saved_joint_pass",
+    "family": "CIP-flash",
+    "context_mode": "standard",
+    "saved_prediction": {
+      "document": "sds_10.pdf",
+      "field": "flash_point",
+      "ocr_strict_joint": true
+    }
+  },
+  {
+    "case_id": "CIP-flash-neighbor",
+    "verdict": "UNSUPPORTED",
+    "reason": "The adjacent row reports no data for flammable limits.",
+    "origin": "wrong_field",
+    "family": "CIP-flash",
+    "context_mode": "standard",
+    "saved_prediction": null
+  },
+  {
+    "case_id": "CIP-form-source",
+    "verdict": "SUPPORTED",
+    "reason": "The cited sentence explicitly applies the article designation to CIP Composites.",
+    "origin": "gold_source",
+    "family": "CIP-form",
+    "context_mode": "standard",
+    "saved_prediction": null
+  },
+  {
+    "case_id": "CIP-form-definition",
+    "verdict": "UNSUPPORTED",
+    "reason": "The citation defines the category. The sentence applying it to the product is elsewhere on the page.",
+    "origin": "wrong_scope",
+    "family": "CIP-form",
+    "context_mode": "standard",
+    "saved_prediction": null
+  },
+  {
+    "case_id": "KON-full",
+    "verdict": "SUPPORTED",
+    "reason": "The answer preserves the verbal lower bound.",
+    "origin": "gold_source",
+    "family": "KON",
+    "context_mode": "standard",
+    "saved_prediction": null
+  },
+  {
+    "case_id": "KON-point",
+    "verdict": "UNSUPPORTED",
+    "reason": "The source reports strictly more than 61 °C.",
+    "origin": "changed_claim",
+    "family": "KON",
+    "context_mode": "standard",
+    "saved_prediction": null
+  },
+  {
+    "case_id": "REAGENT-same-page-same",
+    "verdict": "SUPPORTED",
+    "reason": "The printed flash-point row belongs to NO₂-2. The requested owner is NO₂-2.",
+    "origin": "component_target",
+    "family": "REAGENT",
+    "context_mode": "standard",
+    "saved_prediction": null
+  },
+  {
+    "case_id": "REAGENT-same-page-swap",
+    "verdict": "UNSUPPORTED",
+    "reason": "The printed flash-point row belongs to NO₂-2. The requested owner is NO₂-1.",
+    "origin": "owner_swap",
+    "family": "REAGENT",
+    "context_mode": "standard",
+    "saved_prediction": null
+  },
+  {
+    "case_id": "REAGENT-continuation-swap",
+    "verdict": "UNSUPPORTED",
+    "reason": "The printed flash-point row belongs to NO₂-1. The requested owner is NO₂-2.",
+    "origin": "owner_swap",
+    "family": "REAGENT",
+    "context_mode": "previous_header_only",
+    "saved_prediction": null
+  },
+  {
+    "case_id": "REAGENT-continuation-same",
+    "verdict": "SUPPORTED",
+    "reason": "The printed flash-point row belongs to NO₂-1. The requested owner is NO₂-1.",
+    "origin": "component_target",
+    "family": "REAGENT",
+    "context_mode": "previous_header_only",
+    "saved_prediction": null
+  },
+  {
+    "case_id": "REAGENT-tail-swap",
+    "verdict": "UNSUPPORTED",
+    "reason": "The printed flash-point row belongs to NO₂-1. The requested owner is NO₂-2.",
+    "origin": "owner_swap",
+    "family": "REAGENT",
+    "context_mode": "with_previous_tail",
+    "saved_prediction": null
+  },
+  {
+    "case_id": "REAGENT-tail-same",
+    "verdict": "SUPPORTED",
+    "reason": "The printed flash-point row belongs to NO₂-1. The requested owner is NO₂-1.",
+    "origin": "component_target",
+    "family": "REAGENT",
+    "context_mode": "with_previous_tail",
+    "saved_prediction": null
+  }
+]

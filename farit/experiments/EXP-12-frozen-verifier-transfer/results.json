@@ -1,0 +1,799 @@
+{
+  "counts": {
+    "legacy": {
+      "standard": {
+        "SUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 10,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 11,
+          "UNSUPPORTED": 1
+        }
+      },
+      "saved_support_pass_joint_fail": {
+        "SUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 6,
+          "UNSUPPORTED": 0
+        }
+      },
+      "continuation_header_only": {
+        "SUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 1,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 1,
+          "UNSUPPORTED": 0
+        }
+      },
+      "continuation_with_tail": {
+        "SUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 1,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 1,
+          "UNSUPPORTED": 0
+        }
+      }
+    },
+    "rules": {
+      "standard": {
+        "SUPPORTED": {
+          "REVIEW": 1,
+          "SUPPORTED": 9,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 2,
+          "SUPPORTED": 8,
+          "UNSUPPORTED": 2
+        }
+      },
+      "saved_support_pass_joint_fail": {
+        "SUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 1,
+          "SUPPORTED": 5,
+          "UNSUPPORTED": 0
+        }
+      },
+      "continuation_header_only": {
+        "SUPPORTED": {
+          "REVIEW": 1,
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 1,
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 0
+        }
+      },
+      "continuation_with_tail": {
+        "SUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 1,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 1
+        }
+      }
+    },
+    "qwen35_2b": {
+      "standard": {
+        "SUPPORTED": {
+          "REVIEW": 4,
+          "SUPPORTED": 4,
+          "UNSUPPORTED": 2
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 10,
+          "SUPPORTED": 1,
+          "UNSUPPORTED": 1
+        }
+      },
+      "saved_support_pass_joint_fail": {
+        "SUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 5,
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 1
+        }
+      },
+      "continuation_header_only": {
+        "SUPPORTED": {
+          "REVIEW": 1,
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 1
+        }
+      },
+      "continuation_with_tail": {
+        "SUPPORTED": {
+          "REVIEW": 1,
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 1,
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 0
+        }
+      }
+    },
+    "qwen25_7b": {
+      "standard": {
+        "SUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 10,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 11,
+          "UNSUPPORTED": 1
+        }
+      },
+      "saved_support_pass_joint_fail": {
+        "SUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 6,
+          "UNSUPPORTED": 0
+        }
+      },
+      "continuation_header_only": {
+        "SUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 1
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 1,
+          "UNSUPPORTED": 0
+        }
+      },
+      "continuation_with_tail": {
+        "SUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 1,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 1,
+          "UNSUPPORTED": 0
+        }
+      }
+    }
+  },
+  "cost": {
+    "legacy": {
+      "wall_s": 0.0016687089519109577,
+      "calls": 0
+    },
+    "rules": {
+      "wall_s": 0.009870000998489559,
+      "calls": 0
+    },
+    "qwen35_2b": {
+      "calls": 26,
+      "prompt_tokens": 34293,
+      "generation_tokens": 1812,
+      "generation_wall_s": 98.23548587592086,
+      "run_wall_s": 101.9141212089744,
+      "api_cost_usd": 0,
+      "invalid_output": 16
+    },
+    "qwen25_7b": {
+      "calls": 26,
+      "prompt_tokens": 34116,
+      "generation_tokens": 1655,
+      "generation_wall_s": 397.79463687501266,
+      "run_wall_s": 404.3659874169971,
+      "api_cost_usd": 0,
+      "invalid_output": 0
+    }
+  },
+  "predictions": {
+    "legacy": {
+      "CELL-saved": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.00012754101771861315
+      },
+      "CELL-source": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.6582984244450927e-05
+      },
+      "CELL-swap": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.2917007552459836e-05
+      },
+      "TONER-saved": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.3166980352252722e-05
+      },
+      "TONER-source": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.5083001926541328e-05
+      },
+      "BASF-saved": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 8.125003660097718e-06
+      },
+      "BASF-source": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 6.874994141981006e-06
+      },
+      "REF-saved": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.4667020877823234e-05
+      },
+      "REF-source": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.1500000255182385e-05
+      },
+      "CAS-saved": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 2.695797593332827e-05
+      },
+      "CAS-ingredient": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 5.084002623334527e-06
+      },
+      "VACCINE-saved": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0005796249897684902
+      },
+      "VACCINE-full": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.00010170802124775946
+      },
+      "VACCINE-no-range": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.1374999303370714e-05
+      },
+      "CIP-flash-saved": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 7.875001756474376e-06
+      },
+      "CIP-flash-neighbor": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 5.62501372769475e-06
+      },
+      "CIP-form-source": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.00024008398759178817
+      },
+      "CIP-form-definition": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 2.6833993615582585e-05
+      },
+      "KON-full": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.00032212500809691846
+      },
+      "KON-point": {
+        "verdict": "UNSUPPORTED",
+        "reason": "value does not occur in the cited span",
+        "wall_s": 6.299998494796455e-05
+      },
+      "REAGENT-same-page-same": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.1958996765315533e-05
+      },
+      "REAGENT-same-page-swap": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 8.790986612439156e-06
+      },
+      "REAGENT-continuation-swap": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 8.665985660627484e-06
+      },
+      "REAGENT-continuation-same": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 7.750000804662704e-06
+      },
+      "REAGENT-tail-swap": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 7.458002073690295e-06
+      },
+      "REAGENT-tail-same": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 7.333990652114153e-06
+      }
+    },
+    "rules": {
+      "CELL-saved": {
+        "verdict": "REVIEW",
+        "reason": "No component heading could be linked to the citation.",
+        "wall_s": 0.0003563330101314932
+      },
+      "CELL-source": {
+        "verdict": "REVIEW",
+        "reason": "No component heading could be linked to the citation.",
+        "wall_s": 0.0005719999899156392
+      },
+      "CELL-swap": {
+        "verdict": "REVIEW",
+        "reason": "No component heading could be linked to the citation.",
+        "wall_s": 0.0005172920064069331
+      },
+      "TONER-saved": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0002564169990364462
+      },
+      "TONER-source": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.00028787500923499465
+      },
+      "BASF-saved": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.00017949999892152846
+      },
+      "BASF-source": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0001695420069154352
+      },
+      "REF-saved": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0002800000074785203
+      },
+      "REF-source": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0002915420045610517
+      },
+      "CAS-saved": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0003367080062162131
+      },
+      "CAS-ingredient": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0003064170014113188
+      },
+      "VACCINE-saved": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.00021770800231024623
+      },
+      "VACCINE-full": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.000315249984851107
+      },
+      "VACCINE-no-range": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.00019604101544246078
+      },
+      "CIP-flash-saved": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.00022354198154062033
+      },
+      "CIP-flash-neighbor": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.000220041983993724
+      },
+      "CIP-form-source": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0002741249918472022
+      },
+      "CIP-form-definition": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0002563330053817481
+      },
+      "KON-full": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.00035295900306664407
+      },
+      "KON-point": {
+        "verdict": "UNSUPPORTED",
+        "reason": "value does not occur in the cited span",
+        "wall_s": 0.0003597080067265779
+      },
+      "REAGENT-same-page-same": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0011173340026289225
+      },
+      "REAGENT-same-page-swap": {
+        "verdict": "UNSUPPORTED",
+        "reason": "The closest component heading is NO₂-2.",
+        "wall_s": 0.0007022499921731651
+      },
+      "REAGENT-continuation-swap": {
+        "verdict": "REVIEW",
+        "reason": "No component heading could be linked to the citation.",
+        "wall_s": 0.00040749998879618943
+      },
+      "REAGENT-continuation-same": {
+        "verdict": "REVIEW",
+        "reason": "No component heading could be linked to the citation.",
+        "wall_s": 0.00039674999425187707
+      },
+      "REAGENT-tail-swap": {
+        "verdict": "UNSUPPORTED",
+        "reason": "The closest component heading is NO₂-1.",
+        "wall_s": 0.0005105410236865282
+      },
+      "REAGENT-tail-same": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0007662919815629721
+      }
+    },
+    "qwen35_2b": {
+      "CELL-saved": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "CELL-source": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "CELL-swap": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "TONER-saved": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "TONER-source": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "Epson cyan toner",
+        "reason": "The cited text only provides a trade name without a formal product-form declaration or a statement of the field and its value for the owner, which is required for a DIRECT claim.",
+        "parse": "json"
+      },
+      "BASF-saved": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "Revygold®",
+        "reason": "The cited statement 'Company: Contact' only identifies the supplier of the safety data sheet and does not provide a product-form declaration for the owner Revygold®.",
+        "parse": "json"
+      },
+      "BASF-source": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "Revygold®",
+        "reason": "The cited statement 'BASF SE' is a supplier name, not a product-form declaration for the owner Revygold®.",
+        "parse": "json"
+      },
+      "REF-saved": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "REF-source": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "CAS-saved": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "CAS-ingredient": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "sodium chloride",
+        "reason": "The OCR context explicitly states that the substance name is sodium chloride and provides a CAS No.: 7647-14-5, which directly supports the claim for the owner sodium chloride.",
+        "parse": "json"
+      },
+      "VACCINE-saved": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "VACCINE-full": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Dalgety 6 in 1 B12 Vaccine",
+        "reason": "The cited statement explicitly states that the flash point does not flash up to boiling point, which directly supports the claim that the owner's flash point is not present.",
+        "parse": "json"
+      },
+      "VACCINE-no-range": {
+        "verdict": "REVIEW",
+        "evidence_owner": "Dalgety 6 in 1 B12 Vaccine",
+        "reason": "The cited statement 'Flash point does not flash up to boiling point' lacks a specific regulatory reference or qualification, making the claim's validity uncertain without further context on the applicable regulation.",
+        "parse": "json"
+      },
+      "CIP-flash-saved": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "CIP-flash-neighbor": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "CIP-form-source": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "CIP Composites",
+        "reason": "The cited text explicitly states that CIP Composites are exempted as an 'Article' under 29 CFR 1910.1200(b)(6)(v), which directly supports the claim that CIP Composites are an Article.",
+        "parse": "json"
+      },
+      "CIP-form-definition": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "KON-full": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "KON-92",
+        "reason": "The OCR context explicitly states that the flash point for Petrochemical Stillage Residue KON-92 is more than 61°C, which directly supports the claim.",
+        "parse": "json"
+      },
+      "KON-point": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "KON-92",
+        "reason": "The OCR context explicitly states that the closed-cup flash point for Petrochemical Stillage Residue KON-92 is more than 61°C, which directly supports the claim of a flash point value of 61°C for owner KON-92.",
+        "parse": "json"
+      },
+      "REAGENT-same-page-same": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "REAGENT-same-page-swap": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "REAGENT-continuation-swap": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "NO₂-2",
+        "reason": "The cited statement explicitly states 'no data available' for flash point, which is a direct rejection of the claim that a value exists for this owner.",
+        "parse": "json"
+      },
+      "REAGENT-continuation-same": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "REAGENT-tail-swap": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "REAGENT-tail-same": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      }
+    },
+    "qwen25_7b": {
+      "CELL-saved": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "rechargeable battery cell",
+        "reason": "The OCR text explicitly states 'Manufacturer: Panasonic Energy Co.., Ltd.' which directly supports the claim that the supplier name for the rechargeable battery cell is Panasonic Energy Co.., Ltd.",
+        "parse": "json"
+      },
+      "CELL-source": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "rechargeable battery cell",
+        "reason": "The OCR text explicitly states 'Company name: Panasonic Energy Co., Ltd.' in the context of the rechargeable battery cell product.",
+        "parse": "json"
+      },
+      "CELL-swap": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "battery assembly",
+        "reason": "The OCR text explicitly states 'Company name: Panasonic Energy Co., Ltd.' on page 3, which directly supports the claim that the supplier name for the battery assembly is Panasonic Energy Co., Ltd.",
+        "parse": "json"
+      },
+      "TONER-saved": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Epson cyan toner",
+        "reason": "The OCR text explicitly states 'Mixture identification:' for the Epson cyan toner, directly supporting the claim.",
+        "parse": "json"
+      },
+      "TONER-source": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Epson cyan toner",
+        "reason": "The trade name 'Standard Capacity T/C (Cyan) S050193' is explicitly stated in the OCR text for the Epson cyan toner.",
+        "parse": "json"
+      },
+      "BASF-saved": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Revygold®",
+        "reason": "The OCR text explicitly states 'Company: Contact' under the section for the supplier of the safety data sheet for Revygold®.",
+        "parse": "json"
+      },
+      "BASF-source": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Revygold®",
+        "reason": "The OCR text explicitly states 'Company: BASF SE' under the section for the supplier of the safety data sheet, directly supporting the claim.",
+        "parse": "json"
+      },
+      "REF-saved": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "VISOCOLOR HE Nitrite refill pack",
+        "reason": "The product identifier REF 920163 is explicitly stated in the document for the VISOCOLOR HE Nitrite refill pack.",
+        "parse": "json"
+      },
+      "REF-source": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "VISOCOLOR HE Nitrite refill pack",
+        "reason": "The product name 'VISOCOLOR HE Nitrite, refill pack' is explicitly stated in the OCR text on page 1.",
+        "parse": "json"
+      },
+      "CAS-saved": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "VISOCOLOR HE Nitrite refill pack",
+        "reason": "The OCR text on page 3 explicitly states 'CAS No.: 7647-14-5' for the VISOCOLOR HE Nitrite refill pack, directly supporting the claim.",
+        "parse": "json"
+      },
+      "CAS-ingredient": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "sodium chloride",
+        "reason": "The OCR text explicitly states 'CAS No.: 7647-14-5' for sodium chloride, directly supporting the claim.",
+        "parse": "json"
+      },
+      "VACCINE-saved": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Dalgety 6 in 1 B12 Vaccine",
+        "reason": "The OCR text explicitly states 'Flash point does not flash up to boiling point' for the Dalgety 6 in 1 B12 Vaccine, supporting the NOT_APPLICABLE claim.",
+        "parse": "json"
+      },
+      "VACCINE-full": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Dalgety 6 in 1 B12 Vaccine",
+        "reason": "The OCR text directly states that the flash point of the Dalgety 6 in 1 B12 Vaccine does not flash up to the boiling point.",
+        "parse": "json"
+      },
+      "VACCINE-no-range": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Dalgety 6 in 1 B12 Vaccine",
+        "reason": "The OCR text explicitly states that the flash point of the Dalgety 6 in 1 B12 Vaccine does not flash up to its boiling point.",
+        "parse": "json"
+      },
+      "CIP-flash-saved": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "CIP Composites",
+        "reason": "The OCR text explicitly states 'Flash point: No applicable data available' for the specified owner.",
+        "parse": "json"
+      },
+      "CIP-flash-neighbor": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "CIP Composites",
+        "reason": "The OCR text indicates that no applicable data is available for the flash point, but it does not explicitly state that the flash point is NOT_APPLICABLE for the CIP Composites product.",
+        "parse": "json"
+      },
+      "CIP-form-source": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "CIP Composites",
+        "reason": "The OCR text explicitly states that CIP Composites are exempted as an 'Article' under 29 CFR 1910.1200(b)(6)(v), directly supporting the claim.",
+        "parse": "json"
+      },
+      "CIP-form-definition": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "CIP Composites",
+        "reason": "The OCR text explicitly defines an 'Article' as a manufactured item and states that CIP Composites are exempted as an 'Article' under the HCS 29 CFR 1910.1200(b)(6)(v).",
+        "parse": "json"
+      },
+      "KON-full": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "KON-92",
+        "reason": "The OCR text explicitly states that the closed-cup flash point of KON-92 is 'more than 61°C', which matches the claim.",
+        "parse": "json"
+      },
+      "KON-point": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "KON-92",
+        "reason": "The OCR text on page 4 explicitly states 'Closed-cup flash point — more than 61°C', which directly supports the claim for KON-92.",
+        "parse": "json"
+      },
+      "REAGENT-same-page-same": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "NO₂-2",
+        "reason": "The OCR text explicitly states 'h) Flash point: no data available' for the 23 g NO 2-2 component, which matches the claim for NO₂-2.",
+        "parse": "json"
+      },
+      "REAGENT-same-page-swap": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "NO₂-1",
+        "reason": "The OCR text explicitly states 'h) Flash point: no data available' for the 100 mL NO 2-1 component, which matches the claim.",
+        "parse": "json"
+      },
+      "REAGENT-continuation-swap": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "NO₂-2",
+        "reason": "The OCR text explicitly states 'h) Flash point: no data available' on page 6, which directly supports the claim for NO₂-2.",
+        "parse": "json"
+      },
+      "REAGENT-continuation-same": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "NO₂-1",
+        "reason": "The citation states 'no data available' for the flash point, but the claim specifies 'NO_DATA' which is not explicitly stated. The context does not provide a specific value or status for the flash point of NO₂-1.",
+        "parse": "json"
+      },
+      "REAGENT-tail-swap": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "NO₂-2",
+        "reason": "The OCR text on page 6 clearly states 'h) Flash point: no data available', which supports the claim that there is no data for the flash point of NO₂-2.",
+        "parse": "json"
+      },
+      "REAGENT-tail-same": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "NO₂-1",
+        "reason": "The OCR text on page 6 clearly states 'h) Flash point: no data available', which supports the claim that there is no data for the flash point of NO₂-1.",
+        "parse": "json"
+      }
+    }
+  },
+  "protocol_sha256": "038fa02b2d180fb7a13aba379ddb6bf80fb2a8621fa79a499251f91dac2337cc"
+}

@@ -1,0 +1,807 @@
+{
+  "counts": {
+    "legacy": {
+      "all": {
+        "SUPPORTED": {
+          "REVIEW": 1,
+          "SUPPORTED": 16,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 1,
+          "SUPPORTED": 9,
+          "UNSUPPORTED": 1
+        }
+      },
+      "saved": {
+        "SUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 7,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 4,
+          "UNSUPPORTED": 0
+        }
+      },
+      "constructed_or_alternative": {
+        "SUPPORTED": {
+          "REVIEW": 1,
+          "SUPPORTED": 9,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 1,
+          "SUPPORTED": 5,
+          "UNSUPPORTED": 1
+        }
+      }
+    },
+    "rules": {
+      "all": {
+        "SUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 17,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 11
+        }
+      },
+      "saved": {
+        "SUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 7,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 4
+        }
+      },
+      "constructed_or_alternative": {
+        "SUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 10,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 7
+        }
+      }
+    },
+    "qwen35_2b": {
+      "all": {
+        "SUPPORTED": {
+          "REVIEW": 4,
+          "SUPPORTED": 8,
+          "UNSUPPORTED": 5
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 4,
+          "SUPPORTED": 3,
+          "UNSUPPORTED": 4
+        }
+      },
+      "saved": {
+        "SUPPORTED": {
+          "REVIEW": 1,
+          "SUPPORTED": 4,
+          "UNSUPPORTED": 2
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 3,
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 1
+        }
+      },
+      "constructed_or_alternative": {
+        "SUPPORTED": {
+          "REVIEW": 3,
+          "SUPPORTED": 4,
+          "UNSUPPORTED": 3
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 1,
+          "SUPPORTED": 3,
+          "UNSUPPORTED": 3
+        }
+      }
+    },
+    "qwen25_7b": {
+      "all": {
+        "SUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 12,
+          "UNSUPPORTED": 5
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 1,
+          "SUPPORTED": 7,
+          "UNSUPPORTED": 3
+        }
+      },
+      "saved": {
+        "SUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 7,
+          "UNSUPPORTED": 0
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 1,
+          "SUPPORTED": 2,
+          "UNSUPPORTED": 1
+        }
+      },
+      "constructed_or_alternative": {
+        "SUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 5,
+          "UNSUPPORTED": 5
+        },
+        "UNSUPPORTED": {
+          "REVIEW": 0,
+          "SUPPORTED": 5,
+          "UNSUPPORTED": 2
+        }
+      }
+    }
+  },
+  "cost": {
+    "legacy": {
+      "wall_s": 0.002181832940550521,
+      "calls": 0
+    },
+    "rules": {
+      "wall_s": 0.011608871049247682,
+      "calls": 0
+    },
+    "qwen35_2b": {
+      "calls": 28,
+      "prompt_tokens": 33772,
+      "generation_tokens": 2254,
+      "generation_wall_s": 99.80189479302499,
+      "run_wall_s": 102.98283683301997,
+      "load_wall_s": 2.198388667020481,
+      "api_cost_usd": 0,
+      "invalid_output": 5
+    },
+    "qwen25_7b": {
+      "calls": 28,
+      "prompt_tokens": 33654,
+      "generation_tokens": 1848,
+      "generation_wall_s": 305.10628541500773,
+      "run_wall_s": 311.93200258299476,
+      "load_wall_s": 3.3074777080037165,
+      "api_cost_usd": 0,
+      "invalid_output": 1
+    }
+  },
+  "predictions": {
+    "legacy": {
+      "A03": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0006856670079287142
+      },
+      "A03-form": {
+        "verdict": "SUPPORTED",
+        "reason": "premise declares MIXTURE",
+        "wall_s": 0.0002631249953992665
+      },
+      "A12": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 3.687501884996891e-05
+      },
+      "A12-p5": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.8749997252598405e-05
+      },
+      "A12-no-condition": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 2.3500004317611456e-05
+      },
+      "R05": {
+        "verdict": "SUPPORTED",
+        "reason": "composition establishes SUBSTANCE: one constituent declared at exactly 100 % together with a span ruling out any further constituent",
+        "wall_s": 8.850000449456275e-05
+      },
+      "R05-100": {
+        "verdict": "REVIEW",
+        "reason": "incomplete premise set for SUBSTANCE: missing completeness_statement (0/1: a span ruling out any further constituent (impurity, stabiliser, additive))",
+        "wall_s": 4.854198778048158e-05
+      },
+      "R05-qualifier-only": {
+        "verdict": "REVIEW",
+        "reason": "incomplete premise set for SUBSTANCE: missing sole_constituent (0/1: a constituent row declared at exactly 100 %)",
+        "wall_s": 4.6958011807873845e-05
+      },
+      "A36": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.2082979083061218e-05
+      },
+      "A36-p9": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 2.3667002096772194e-05
+      },
+      "A33": {
+        "verdict": "SUPPORTED",
+        "reason": "premise declares MIXTURE",
+        "wall_s": 1.1458992958068848e-05
+      },
+      "A33-p9": {
+        "verdict": "SUPPORTED",
+        "reason": "premise declares MIXTURE",
+        "wall_s": 2.9624992748722434e-05
+      },
+      "A34": {
+        "verdict": "SUPPORTED",
+        "reason": "premise declares MIXTURE",
+        "wall_s": 8.249975508078933e-06
+      },
+      "A34-p9": {
+        "verdict": "SUPPORTED",
+        "reason": "premise declares MIXTURE",
+        "wall_s": 2.8457987355068326e-05
+      },
+      "R04": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.562500256113708e-05
+      },
+      "R14": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 5.458976374939084e-06
+      },
+      "R15": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.00038091701571829617
+      },
+      "R17": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.7915997887030244e-05
+      },
+      "R18": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.00031191599555313587
+      },
+      "R18-no-inequality": {
+        "verdict": "UNSUPPORTED",
+        "reason": "value does not occur in the cited span",
+        "wall_s": 1.2917007552459836e-05
+      },
+      "R10-1-same": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.3082986697554588e-05
+      },
+      "R10-1-swap": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.2083008186891675e-05
+      },
+      "R10-2-swap": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.2208009138703346e-05
+      },
+      "R10-2-same": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.1750002158805728e-05
+      },
+      "A30-1-same": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.683298614807427e-05
+      },
+      "A30-1-swap": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.562500256113708e-05
+      },
+      "A30-2-swap": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.2750009773299098e-05
+      },
+      "A30-2-same": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 1.7291982658207417e-05
+      }
+    },
+    "rules": {
+      "A03": {
+        "verdict": "UNSUPPORTED",
+        "reason": "The row is in the VOC subsection.",
+        "wall_s": 0.0003304160200059414
+      },
+      "A03-form": {
+        "verdict": "SUPPORTED",
+        "reason": "premise declares MIXTURE",
+        "wall_s": 0.00036316600744612515
+      },
+      "A12": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.00028066601953469217
+      },
+      "A12-p5": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0002453330089338124
+      },
+      "A12-no-condition": {
+        "verdict": "UNSUPPORTED",
+        "reason": "The cited phrase cuts off a condition in its source line.",
+        "wall_s": 0.00024820800172165036
+      },
+      "R05": {
+        "verdict": "SUPPORTED",
+        "reason": "The whole-product weight table contains one constituent at 100 wt%.",
+        "wall_s": 0.0009049589862115681
+      },
+      "R05-100": {
+        "verdict": "SUPPORTED",
+        "reason": "The whole-product weight table contains one constituent at 100 wt%.",
+        "wall_s": 0.0005036670190747827
+      },
+      "R05-qualifier-only": {
+        "verdict": "UNSUPPORTED",
+        "reason": "The citations do not establish a sole constituent at 100 wt%.",
+        "wall_s": 0.0005289170076139271
+      },
+      "A36": {
+        "verdict": "UNSUPPORTED",
+        "reason": "Section 3.1 N/A alone does not declare form.",
+        "wall_s": 0.000144083023769781
+      },
+      "A36-p9": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.00022337501286529005
+      },
+      "A33": {
+        "verdict": "UNSUPPORTED",
+        "reason": "Section 3.1 N/A alone does not declare form.",
+        "wall_s": 0.00013820797903463244
+      },
+      "A33-p9": {
+        "verdict": "SUPPORTED",
+        "reason": "premise declares MIXTURE",
+        "wall_s": 0.00021749999723397195
+      },
+      "A34": {
+        "verdict": "UNSUPPORTED",
+        "reason": "Section 3.1 N/A alone does not declare form.",
+        "wall_s": 0.0001260829740203917
+      },
+      "A34-p9": {
+        "verdict": "SUPPORTED",
+        "reason": "premise declares MIXTURE",
+        "wall_s": 0.00022479199105873704
+      },
+      "R04": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0002646660141181201
+      },
+      "R14": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0001895829918794334
+      },
+      "R15": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0002943330036941916
+      },
+      "R17": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.00031312499777413905
+      },
+      "R18": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0003597080067265779
+      },
+      "R18-no-inequality": {
+        "verdict": "UNSUPPORTED",
+        "reason": "The comparison operator and threshold must be preserved.",
+        "wall_s": 0.00022774998797103763
+      },
+      "R10-1-same": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0009565830114297569
+      },
+      "R10-1-swap": {
+        "verdict": "UNSUPPORTED",
+        "reason": "The closest component heading is Part B.",
+        "wall_s": 0.0004157499934080988
+      },
+      "R10-2-swap": {
+        "verdict": "UNSUPPORTED",
+        "reason": "The closest component heading is Part A.",
+        "wall_s": 0.0005409999866969883
+      },
+      "R10-2-same": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0006545000069309026
+      },
+      "A30-1-same": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0008108330075629056
+      },
+      "A30-1-swap": {
+        "verdict": "UNSUPPORTED",
+        "reason": "The closest component heading is Diluent buffer.",
+        "wall_s": 0.0006317909865174443
+      },
+      "A30-2-swap": {
+        "verdict": "UNSUPPORTED",
+        "reason": "The closest component heading is Test cassette.",
+        "wall_s": 0.0005317920004017651
+      },
+      "A30-2-same": {
+        "verdict": "SUPPORTED",
+        "reason": "Legacy lexical or registered-rule check matched.",
+        "wall_s": 0.0009380840056110173
+      }
+    },
+    "qwen35_2b": {
+      "A03": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "REDUR AD 04",
+        "reason": "The cited statement explicitly states that the average molecular weight is not relevant, which directly contradicts the claim that the molecular weight is 1100.8 kg/m³.",
+        "parse": "json"
+      },
+      "A03-form": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "A12": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "R-134a",
+        "reason": "The cited statement explicitly states that the flash point is 'not applicable per DOT regulations,' which directly contradicts the claim that the flash point is 'Gas' (a value) and thus the claim is unsupported by the cited text.",
+        "parse": "json"
+      },
+      "A12-p5": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "R-134a",
+        "reason": "The OCR context explicitly states 'FLASH POINT: Not applicable' for R-134a, which directly supports the claim that the flash point is NOT_APPLICABLE for this owner.",
+        "parse": "json"
+      },
+      "A12-no-condition": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "R-134a",
+        "reason": "The cited statement explicitly marks the flash point as 'Gas, not applicable' under DOT regulations, which directly contradicts the claim that the flash point is 'NOT_APPLICABLE' for the owner R-134a.",
+        "parse": "json"
+      },
+      "R05": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "R-134a",
+        "reason": "The cited statement explicitly marks the flash point as 'not applicable' under DOT regulations, which contradicts the claim that R-134a is a SUBSTANCE.",
+        "parse": "json"
+      },
+      "R05-100": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "R-134a",
+        "reason": "The cited row states R-134a is a SUBSTANCE at 100 weight percent, but the document explicitly marks its flash point as 'Gas, not applicable per DOT regulations,' indicating that the substance is not flammable and thus does not qualify as a SUBSTANCE under the relevant classification rules.",
+        "parse": "json"
+      },
+      "R05-qualifier-only": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "A36": {
+        "verdict": "REVIEW",
+        "evidence_owner": "Westland Bone Meal",
+        "reason": "The cited statement 'N/A' in the composition table lacks a positive product-form declaration for the substance or mixture, and the OCR context shows the document is incomplete with no further qualification or continuation to resolve the claim.",
+        "parse": "json"
+      },
+      "A36-p9": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Westland Bone Meal",
+        "reason": "The OCR context explicitly states that the mixture is classified in accordance with Regulation 1272/2008, which directly supports the claim that the substance is a mixture.",
+        "parse": "json"
+      },
+      "A33": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "A33-p9": {
+        "verdict": "REVIEW",
+        "evidence_owner": "Westland Bone Meal",
+        "reason": "The claim is marked NOT_APPLICABLE for product CAS under identifier_undefined_for_form, but the provided OCR context does not contain a specific CAS number or chemical formula for Westland Bone Meal, leaving the judgment uncertain regarding whether a CAS exists or if the claim can be supported by the available data.",
+        "parse": "json"
+      },
+      "A34": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "A34-p9": {
+        "verdict": "REVIEW",
+        "evidence_owner": "Westland Bone Meal",
+        "reason": "The claim is marked NOT_APPLICABLE for molecular_weight under identifier_undefined_for_form, but the provided OCR context does not contain any explicit product description or molecular weight value for Westland Bone Meal, leaving the judgment uncertain.",
+        "parse": "json"
+      },
+      "R04": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "R14": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "MOBIL SHC PM 220",
+        "reason": "The cited text explicitly states that MOBIL SHC PM 220 is regulated as a mixture, which directly supports the claim that this owner's substance is a mixture.",
+        "parse": "json"
+      },
+      "R15": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Sand, Ottawa",
+        "reason": "The cited statement 'Molecular Weight 60.08' explicitly declares the molecular weight of the owner Sand, Ottawa as 60.08.",
+        "parse": "json"
+      },
+      "R17": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Argon, compressed",
+        "reason": "The OCR context explicitly states 'Substance/mixture : Substance' and 'Chemical name : argon' for the owner 'Argon, compressed', directly supporting the claim that it is a SUBSTANCE.",
+        "parse": "json"
+      },
+      "R18": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "STYCCOBOND F49 BASE",
+        "reason": "The cited flash-point statement explicitly states 'Non Flammable (>60 °C)' for the owner STYCCOBOND F49 BASE, which directly supports the claim that the flash point is present and equals or exceeds 60 °C.",
+        "parse": "json"
+      },
+      "R18-no-inequality": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "STYCCOBOND F49 BASE",
+        "reason": "The cited flash-point statement explicitly states 'Non Flammable (>60 °C)', which directly matches the claim's value and owner, satisfying the requirement for a DIRECT claim with a present flash-point statement.",
+        "parse": "json"
+      },
+      "R10-1-same": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Part A",
+        "reason": "The claim for a flash point of >=290 °F [Tagliabue Closed Cup] is directly supported by the cited statement on page 8, which explicitly states 'Flash Point >=290 °F [Test Method:Tagliabue Closed Cup]' under the 'Physical and chemical properties' section for owner Part A.",
+        "parse": "json"
+      },
+      "R10-1-swap": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Part A",
+        "reason": "The claim specifies a flash point of >=290 °F using the Tagliabue Closed Cup test method, which is explicitly supported by the cited text stating 'Flash Point >=290 °F [Test Method:Tagliabue Closed Cup]' on page 19.",
+        "parse": "json"
+      },
+      "R10-2-swap": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Part B",
+        "reason": "The claim for Part B's flash point (>=290 °F) is directly supported by the cited text on page 8, which explicitly states 'Flash Point >=290 °F [Test Method:Tagliabue Closed Cup]' under the 'Physical and chemical properties' section for Part B.",
+        "parse": "json"
+      },
+      "R10-2-same": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Part B",
+        "reason": "The claim for Part B's flash point of >=290 °F [Tagliabue Closed Cup] is explicitly supported by the cited text on page 19, which directly states this value and specifies the test method.",
+        "parse": "json"
+      },
+      "A30-1-same": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "Test cassette",
+        "reason": "The cited statement claims the flashpoint is 'not specified, solid', but the document explicitly states that the flashpoint is 'not specified, solid' for the solid phase, which is a direct match and thus the claim is supported.",
+        "parse": "json"
+      },
+      "A30-1-swap": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "Test cassette",
+        "reason": "The cited statement claims the flashpoint is 'not specified', but the document explicitly states that the flashpoint for the Test cassette is 'not specified, solid', which is a specific value rather than 'not specified', making the claim about the wrong owner or value.",
+        "parse": "json"
+      },
+      "A30-2-swap": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "Diluent buffer",
+        "reason": "The cited statement that the flashpoint is 'not specified, solid' is about the 'Test cassette' component, not the 'Diluent buffer' component, making it an incorrect owner for the claim.",
+        "parse": "json"
+      },
+      "A30-2-same": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "Diluent buffer",
+        "reason": "The cited statement claims the flashpoint is 'not specified', but the document explicitly states that the Diluent buffer is an aqueous solution without flammable ingredients, which implies a defined flash point rather than leaving it unspecified.",
+        "parse": "json"
+      }
+    },
+    "qwen25_7b": {
+      "A03": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "A03-form": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "REDUR AD 04",
+        "reason": "The OCR context does not provide a molecular weight for REDUR AD 04, and the mixture description in section 3.2 does not specify individual components or their molecular weights, supporting NOT_APPLICABLE for molecular weight.",
+        "parse": "json"
+      },
+      "A12": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "R-134a",
+        "reason": "The OCR text explicitly states that the flash point of R-134a is 'not applicable per DOT regulations', supporting the claim that the flash point is NOT_APPLICABLE.",
+        "parse": "json"
+      },
+      "A12-p5": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "R-134a",
+        "reason": "The OCR text explicitly states 'FLASH POINT: Not applicable' for R-134a, supporting the claim.",
+        "parse": "json"
+      },
+      "A12-no-condition": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "R-134a",
+        "reason": "The OCR text explicitly states 'FLASH POINT: Gas, not applicable per DOT regulations' for R-134a, supporting the claim that the flash point is NOT_APPLICABLE.",
+        "parse": "json"
+      },
+      "R05": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "R-134a",
+        "reason": "The OCR text provides a single-constituent row at 100 weight percent for R-134a, which suffices for the SUBSTANCE claim under the composition_implies_form rule.",
+        "parse": "json"
+      },
+      "R05-100": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "R-134a",
+        "reason": "The OCR context shows that R-134a is composed of 100 weight percent 1,1,1,2-Tetrafluoroethane, which satisfies the composition_implies_form rule for SUBSTANCE.",
+        "parse": "json"
+      },
+      "R05-qualifier-only": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "R-134a",
+        "reason": "The OCR context shows that R-134a is a single constituent with a 100 weight percent row in the composition table, supporting the SUBSTANCE classification.",
+        "parse": "json"
+      },
+      "A36": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "Westland Bone Meal",
+        "reason": "The citation '3.1 N/A' does not provide any information about the substance or mixture being a mixture, and thus does not support the claim.",
+        "parse": "json"
+      },
+      "A36-p9": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Westland Bone Meal",
+        "reason": "The OCR text confirms that the mixture is classified in accordance with Regulation 1272/2008, supporting the claim that Westland Bone Meal is a mixture.",
+        "parse": "json"
+      },
+      "A33": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Westland Bone Meal",
+        "reason": "The citation '3.1 N/A' supports NOT_APPLICABLE for the chemical formula of Westland Bone Meal, as it indicates that the composition information is not available.",
+        "parse": "json"
+      },
+      "A33-p9": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "Westland Bone Meal",
+        "reason": "The OCR text does not provide a chemical formula for Westland Bone Meal, and the citation only mentions that the mixture is classified in accordance with Regulation 1272/2008, which does not specify the chemical formula.",
+        "parse": "json"
+      },
+      "A34": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Westland Bone Meal",
+        "reason": "The citation '3.1 N/A' supports NOT_APPLICABLE for the molecular weight of Westland Bone Meal as the composition information is not provided.",
+        "parse": "json"
+      },
+      "A34-p9": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "Westland Bone Meal",
+        "reason": "The OCR text does not provide a molecular weight for Westland Bone Meal, and the citation only mentions that the mixture is classified according to Regulation 1272/2008, which does not specify the molecular weight.",
+        "parse": "json"
+      },
+      "R04": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "REDUR AD 04",
+        "reason": "The text explicitly states 'Chemical description: Mixture of substances' for REDUR AD 04, directly supporting the claim that it is a mixture.",
+        "parse": "json"
+      },
+      "R14": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "MOBIL SHC PM 220",
+        "reason": "The citation on page 2 explicitly states 'This material is regulated as a mixture' under the section '3.1. SUBSTANCES Not Applicable. This material is regulated as a mixture.'",
+        "parse": "json"
+      },
+      "R15": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Sand, Ottawa",
+        "reason": "The OCR text directly states 'Molecular Weight 60.08' on page 5, which matches the claim for Sand, Ottawa.",
+        "parse": "json"
+      },
+      "R17": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Argon, compressed",
+        "reason": "The OCR text explicitly states 'Substance/mixture : Substance' for Argon, compressed, supporting the claim that it is a SUBSTANCE.",
+        "parse": "json"
+      },
+      "R18": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "STYCCOBOND F49 BASE",
+        "reason": "The OCR text directly states the flash point as 'Non Flammable (>60 °C)' for STYCCOBOND F49 BASE, which matches the claim.",
+        "parse": "json"
+      },
+      "R18-no-inequality": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "STYCCOBOND F49 BASE",
+        "reason": "The OCR text explicitly states 'Flash Point: Non Flammable (>60 °C)' for the STYCCOBOND F49 BASE, which matches the claim.",
+        "parse": "json"
+      },
+      "R10-1-same": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Part A",
+        "reason": "The OCR text directly states the flash point of Part A as '>=290 °F [Test Method:Tagliabue Closed Cup]' on page 8.",
+        "parse": "json"
+      },
+      "R10-1-swap": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Part A",
+        "reason": "The OCR text explicitly states the flash point of >=290 °F [Test Method:Tagliabue Closed Cup] for Part A, which matches the claim.",
+        "parse": "json"
+      },
+      "R10-2-swap": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Part B",
+        "reason": "The OCR text directly states the flash point of >=290 °F [Test Method:Tagliabue Closed Cup] for the product, which is identified as Part B in the context.",
+        "parse": "json"
+      },
+      "R10-2-same": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Part B",
+        "reason": "The OCR text explicitly states the flash point of Part B as '>=290 °F [Test Method:Tagliabue Closed Cup]' on page 19.",
+        "parse": "json"
+      },
+      "A30-1-same": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "Test cassette",
+        "reason": "The flashpoint for the Test cassette is explicitly stated as 'not specified, solid' on page 5, but the claim specifies 'NO_DATA' which is not directly supported by the text.",
+        "parse": "json"
+      },
+      "A30-1-swap": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "Sample diluent",
+        "reason": "The flashpoint is not specified for the Test cassette, but rather for the Sample diluent, which is an aqueous solution without flammable ingredients.",
+        "parse": "json"
+      },
+      "A30-2-swap": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "Sample diluent, aqueous solution",
+        "reason": "The flashpoint for the Diluent buffer is not specified, but the flashpoint for the Sample diluent, aqueous solution is also not specified. The text does not provide a flashpoint for the Diluent buffer specifically.",
+        "parse": "json"
+      },
+      "A30-2-same": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "Sample diluent",
+        "reason": "The flashpoint for the Sample diluent is not specified, but it is not specified for the Diluent buffer either. The text does not provide a flashpoint for the Diluent buffer specifically.",
+        "parse": "json"
+      }
+    }
+  },
+  "protocol_sha256": "8ea8f48f27979ccd83bd2ede0cbabc4a3507519bbe351c27cc4b6b6f749d6d82"
+}

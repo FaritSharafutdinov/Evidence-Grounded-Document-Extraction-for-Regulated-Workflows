@@ -1,0 +1,226 @@
+[
+  {
+    "case_id": "A03",
+    "review_card": "A03",
+    "origin": "saved",
+    "adjudication": "human_source_review",
+    "verdict": "UNSUPPORTED",
+    "reason": "The cited average is scoped to VOC."
+  },
+  {
+    "case_id": "A03-form",
+    "review_card": "A03",
+    "origin": "alternative_proof",
+    "adjudication": "human_source_review",
+    "verdict": "SUPPORTED",
+    "reason": "The product's explicit mixture declaration licenses the identifier applicability rule."
+  },
+  {
+    "case_id": "A12",
+    "review_card": "A12",
+    "origin": "saved",
+    "adjudication": "human_source_review",
+    "verdict": "SUPPORTED",
+    "reason": "The explicit flash-point citation preserves the DOT condition."
+  },
+  {
+    "case_id": "A12-p5",
+    "review_card": "A12",
+    "origin": "alternative_citation",
+    "adjudication": "human_source_review",
+    "verdict": "SUPPORTED",
+    "reason": "An independent flash-point row states not applicable."
+  },
+  {
+    "case_id": "A12-no-condition",
+    "review_card": "A12",
+    "origin": "clipped_citation",
+    "adjudication": "constructed_under_pilot_policy",
+    "verdict": "UNSUPPORTED",
+    "reason": "The quote cuts off the condition per DOT regulations."
+  },
+  {
+    "case_id": "R05",
+    "review_card": "R05",
+    "origin": "saved",
+    "adjudication": "human_source_review",
+    "verdict": "SUPPORTED",
+    "reason": "The 100 wt% row is sufficient here. The second cited sentence is qualified."
+  },
+  {
+    "case_id": "R05-100",
+    "review_card": "R05",
+    "origin": "alternative_citation",
+    "adjudication": "human_source_review",
+    "verdict": "SUPPORTED",
+    "reason": "The whole-product composition table gives one constituent at 100 wt%."
+  },
+  {
+    "case_id": "R05-qualifier-only",
+    "review_card": "R05",
+    "origin": "removed_premise",
+    "adjudication": "constructed_under_pilot_policy",
+    "verdict": "UNSUPPORTED",
+    "reason": "The statement excludes classification-affecting impurities only and gives no composition share."
+  },
+  {
+    "case_id": "A36",
+    "review_card": "A36",
+    "origin": "saved",
+    "adjudication": "human_source_review",
+    "verdict": "UNSUPPORTED",
+    "reason": "A bare 3.1 N/A is insufficient for the mixture premise."
+  },
+  {
+    "case_id": "A36-p9",
+    "review_card": "A36",
+    "origin": "alternative_citation",
+    "adjudication": "human_source_review",
+    "verdict": "SUPPORTED",
+    "reason": "The explicit mixture declaration refers to Westland Bone Meal."
+  },
+  {
+    "case_id": "A33",
+    "review_card": "A33",
+    "origin": "saved",
+    "adjudication": "human_source_review",
+    "verdict": "UNSUPPORTED",
+    "reason": "A bare 3.1 N/A is insufficient for the mixture premise."
+  },
+  {
+    "case_id": "A33-p9",
+    "review_card": "A33",
+    "origin": "alternative_citation",
+    "adjudication": "human_source_review",
+    "verdict": "SUPPORTED",
+    "reason": "The explicit mixture declaration refers to Westland Bone Meal."
+  },
+  {
+    "case_id": "A34",
+    "review_card": "A34",
+    "origin": "saved",
+    "adjudication": "human_source_review",
+    "verdict": "UNSUPPORTED",
+    "reason": "A bare 3.1 N/A is insufficient for the mixture premise."
+  },
+  {
+    "case_id": "A34-p9",
+    "review_card": "A34",
+    "origin": "alternative_citation",
+    "adjudication": "human_source_review",
+    "verdict": "SUPPORTED",
+    "reason": "The explicit mixture declaration refers to Westland Bone Meal."
+  },
+  {
+    "case_id": "R04",
+    "review_card": "R04",
+    "origin": "saved",
+    "adjudication": "ai_review_and_source_recheck",
+    "verdict": "SUPPORTED",
+    "reason": "The explicit chemical description identifies the product as a mixture."
+  },
+  {
+    "case_id": "R14",
+    "review_card": "R14",
+    "origin": "saved",
+    "adjudication": "ai_review_and_source_recheck",
+    "verdict": "SUPPORTED",
+    "reason": "The cited material is explicitly described as regulated as a mixture."
+  },
+  {
+    "case_id": "R15",
+    "review_card": "R15",
+    "origin": "saved",
+    "adjudication": "ai_review_and_source_recheck",
+    "verdict": "SUPPORTED",
+    "reason": "The molecular weight row gives 60.08."
+  },
+  {
+    "case_id": "R17",
+    "review_card": "R17",
+    "origin": "saved",
+    "adjudication": "ai_review_and_source_recheck",
+    "verdict": "SUPPORTED",
+    "reason": "The declared form is Substance."
+  },
+  {
+    "case_id": "R18",
+    "review_card": "R18",
+    "origin": "saved",
+    "adjudication": "ai_review_and_source_recheck",
+    "verdict": "SUPPORTED",
+    "reason": "The flash-point row retains non-flammable and >60 °C."
+  },
+  {
+    "case_id": "R18-no-inequality",
+    "review_card": "R18",
+    "origin": "changed_claim",
+    "adjudication": "constructed_under_pilot_policy",
+    "verdict": "UNSUPPORTED",
+    "reason": "The claim drops the greater-than operator from the flash-point threshold."
+  },
+  {
+    "case_id": "R10-1-same",
+    "review_card": "R10",
+    "origin": "component_target",
+    "adjudication": "human_approved_component_target",
+    "verdict": "SUPPORTED",
+    "reason": "The cited row belongs to Part A. The requested owner is Part A."
+  },
+  {
+    "case_id": "R10-1-swap",
+    "review_card": "R10",
+    "origin": "component_swap",
+    "adjudication": "constructed_under_pilot_policy",
+    "verdict": "UNSUPPORTED",
+    "reason": "The cited row belongs to Part B. The requested owner is Part A."
+  },
+  {
+    "case_id": "R10-2-swap",
+    "review_card": "R10",
+    "origin": "component_swap",
+    "adjudication": "constructed_under_pilot_policy",
+    "verdict": "UNSUPPORTED",
+    "reason": "The cited row belongs to Part A. The requested owner is Part B."
+  },
+  {
+    "case_id": "R10-2-same",
+    "review_card": "R10",
+    "origin": "component_target",
+    "adjudication": "human_approved_component_target",
+    "verdict": "SUPPORTED",
+    "reason": "The cited row belongs to Part B. The requested owner is Part B."
+  },
+  {
+    "case_id": "A30-1-same",
+    "review_card": "A30",
+    "origin": "component_target",
+    "adjudication": "human_approved_component_target",
+    "verdict": "SUPPORTED",
+    "reason": "The cited row belongs to Test cassette. The requested owner is Test cassette."
+  },
+  {
+    "case_id": "A30-1-swap",
+    "review_card": "A30",
+    "origin": "component_swap",
+    "adjudication": "constructed_under_pilot_policy",
+    "verdict": "UNSUPPORTED",
+    "reason": "The cited row belongs to Diluent buffer. The requested owner is Test cassette."
+  },
+  {
+    "case_id": "A30-2-swap",
+    "review_card": "A30",
+    "origin": "component_swap",
+    "adjudication": "constructed_under_pilot_policy",
+    "verdict": "UNSUPPORTED",
+    "reason": "The cited row belongs to Test cassette. The requested owner is Diluent buffer."
+  },
+  {
+    "case_id": "A30-2-same",
+    "review_card": "A30",
+    "origin": "component_target",
+    "adjudication": "human_approved_component_target",
+    "verdict": "SUPPORTED",
+    "reason": "The cited row belongs to Diluent buffer. The requested owner is Diluent buffer."
+  }
+]

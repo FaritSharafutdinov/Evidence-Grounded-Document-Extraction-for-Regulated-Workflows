@@ -1,0 +1,946 @@
+[
+  {
+    "case_id": "A03",
+    "document": "sds_01.pdf",
+    "field": "molecular_weight",
+    "owner": "REDUR AD 04",
+    "component_aliases": {},
+    "claim": {
+      "state": "NOT_APPLICABLE",
+      "value": null,
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 4,
+        "text": "Average molecular weight: Not relevant"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 4,
+        "text": "Safety data sheet\nThis SDS is an English translation of COMMISSION REGULATION (EU) 2020/878, without any country-specific legislation\nS=CIL = TEK = REDUR AD 04\nSECTION 8: EXPOSURE CONTROLS/PERSONAL PROTECTION (continued)\nOU aaa . tice against . C € ENING oa . eat8 Clean the manufacturer daily and disinfect risk ‘s of instructions. splashing. periodically Use according if there is to a\nMandatory face CAT II\nprotection\nE.- Body protection\nReplace before any evidence of deterioration. For\nWork clothing . C € recommended, periods professional/industrial of prolonged in accordance exposure users with to the the CE product III regulations is for\nCAT I in EN ISO 6529:2013, EN ISO 6530:2005, EN ISO\n13688:2013, EN 464:1994.\nReplace before any evidence of deterioration. For\nperiods of prolonged exposure to the product for\nAnti-slip work shoes EN ISO 20347:2012 professional/industrial users CE III is\nrecommended, in accordance with the regulations\nCAT Il in EN ISO 20345:2012 y EN 13832-1:2007\nF.- Additional emergency measures\nIt is not necessary to take additional emergency measures.\nEnvironmental exposure controls:\nIn accordance with the community legislation for the protection of the environment it is recommended to avoid environmental\nspillage of both the product and its container. For additional information see subsection 7.1.D\nVolatile organic compounds:\nWith regard to Directive 2010/75/EU, this product has the following characteristics:\nV.O.C. (Supply): 0 % weight\nV.O.C. density at 20 °C: 0 kg/m? (0 g/L)\nAverage carbon number: Not relevant\nAverage molecular weight: Not relevant\nSECTION 9: PHYSICAL AND CHEMICAL PROPERTIES\n9.1 Information on basic physical and chemical properties:\nFor complete information see the product datasheet.\nAppearance:\nPhysical state at 20 °C: Liquid\nAppearance: Characteristic\nColour: Colourless\nOdour: Characteristic\nOdour threshold: Not relevant *\nVolatility:\nBoiling point at atmospheric pressure: Not relevant *\nVapour pressure at 20 °C: 2300 Pa\nVapour pressure at 50 °C: <300000 Pa (300 kPa)\nEvaporation rate at 20 °C: Not relevant *\nProduct description:\nDensity at 20 °C: 1100,8 kg/m?\nRelative density at 20 °C: 1,101\nDynamic viscosity at 20 °C: Not relevant *\nKinematic viscosity at 20 °C: Not relevant *\n*Not relevant due to the nature of the product, not providing information property of its hazards.\n- CONTINUED ON NEXT PAGE -\nDate of compilation: 13/03/2019 Revised: 14/10/2024 Version: 02016.04 (Replaced 02016.03) Page 4/9",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "A03-form",
+    "document": "sds_01.pdf",
+    "field": "molecular_weight",
+    "owner": "REDUR AD 04",
+    "component_aliases": {},
+    "claim": {
+      "state": "NOT_APPLICABLE",
+      "value": null,
+      "derivation": "DERIVED",
+      "rule": "identifier_undefined_for_form"
+    },
+    "citations": [
+      {
+        "page": 1,
+        "text": "Chemical description: Mixture of substances"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 1,
+        "text": "Safety data sheet\nThis SDS is an English translation of COMMISSION REGULATION (EU) 2020/878, without any country-specific legislation\nS=CIL = = —— TEK = REDUR AD 04\nSECTION 1: IDENTIFICATION OF THE SUBSTANCE/MIXTURE AND OF THE COMPANY/UNDERTAKING\n1.1 Product identifier: REDUR AD 04\nOther means of identification:\nUFI: MY90-10UT-4008-K1J7\n1.2 Relevant identified uses of the substance or mixture and uses advised against:\nRelevant uses: Paint\nUses advised against: All uses not specified in this section or in section 7.3\n1.3 Details of the supplier of the safety data sheet:\nSECILTEK SA\nApartado 2\n2406-909 Maceira LRA Leiria - Portugal\nPhone: +351244770220 - Fax: +351244777997\ncomercial.seciltek@secil.pt\nhttps://www.secil.pt\n1.4 Emergency telephone number:\nSECTION 2: HAZARDS IDENTIFICATION\n2.1. Classification of the substance or mixture:\nCLP Regulation (EC) No 1272/2008:\nThe product is not classified as hazardous according to CLP Regulation (EC) No 1272/2008.\n2.2 Label elements:\nCLP Regulation (EC) No 1272/2008:\nNone\nUFI: MY90-10UT-4008-K1J7\n2.3 Other hazards:\nProduct does not meet PBT/vPVB criteria\nEndocrine-disrupting properties: The product does not meet the criteria.\nSECTION 3: COMPOSITION/INFORMATION ON INGREDIENTS\n3.1 Substance:\nNon-applicable\n3.2 Mixture:\nChemical description: Mixture of substances\nComponents:\nNone of the substances contained in the mixture are above the limits specified in Annex II of Regulation (EC) No 1907/2006\nSECTION 4: FIRST AID MEASURES\n4.1 Description of first aid measures:\nConsult a doctor in case of discomfort showing the SDS for the product.\nBy inhalation:\nIn case of symptoms, move the person affected into fresh air.\nBy skin contact:\nIn case of contact it is recommended to clean the affected area thoroughly with water and neutral soap. In case of changes to\nthe skin (stinging, redness, rashes, blisters,...), seek medical advice with this Safety Data Sheet\nBy eye contact:\nRinse with water until the product has been eliminated. In case of problems, consult a doctor showing the SDS for the product.\nBy ingestion/aspiration:\n- CONTINUED ON NEXT PAGE -\nDate of compilation: 13/03/2019 Revised: 14/10/2024 Version: 02016.04 (Replaced 02016.03) Page 1/9",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "A12",
+    "document": "sds_04.pdf",
+    "field": "flash_point",
+    "owner": "R-134a",
+    "component_aliases": {},
+    "claim": {
+      "state": "NOT_APPLICABLE",
+      "value": null,
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 2,
+        "text": "FLASH POINT: Gas, not applicable per DOT regulations"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 2,
+        "text": "NATIONAL REFRIGERANTS, INC.\nINGREDIENT NAME NTP STATUS IARC STATUS OSHA LIST\nNo ingredients listed in this section\n3. COMPOSITION / INFORMATION ON INGREDIENTS\nINGREDIENT NAME CAS NUMBER WEIGHT %\n1,1,1,2-Tetrafluoroethane 811-97-2 100\nCOMMON NAME AND SYNONYMS\nR-134a; HFC134a\nThere are no impurities or stabilizers that contribute to the classification of the material identified in Section 2\n4. FIRST AID MEASURES\nSKIN: Promptly flush skin with water until all chemical is removed. If there is evidence of frostbite, bathe (do not rub) with\nlukewarm (not hot) water. If water is not available, cover with a clean, soft cloth or similar covering. Get medical attention\nif symptoms persist.\nEYES: Immediately flush eyes with large amounts of water for at least 15 minutes (in case of frostbite, water should be lukewarm,\nnot hot) lifting eyelids occasionally to facilitate irrigation. Get medical attention if symptoms persist.\nINHALATION: Immediately move to fresh air. If breathing has stopped, give artificial respiration. Use oxygen as\nrequired, provided a qualified operator is available. Get medical attention immediately. DO NOT give epinephrine\n(adrenaline).\nINGESTION: _ Ingestion is unlikely because of the physical properties and is not expected to be hazardous. DO NOT induce\nvomiting unless instructed to do so by a physician.\nADVICE TO PHYSICIAN: Because of the possible disturbances of cardiac rhythm, catecholamine drugs, such as\nepinephrine, should be used with special caution and only in situations of emergency life support.\nTreatment of overexposure should be directed at the control of symptoms and the clinical\nconditions.\n5. FIRE FIGHTING MEASURES\nFLAMMABLE PROPERTIES\nFLASH POINT: Gas, not applicable per DOT regulations\nFLASH POINT METHOD: Not applicable\nAUTOIGNITION TEMPERATURE: >750°C\nUPPER FLAME LIMIT (volume % in air): None*\nLOWER FLAME LIMIT (volume % in air): None*\n*Based on ASHRAE Standard 34 with match ignition\nFLAME PROPAGATION RATE (solids): Not applicable\nOSHA FLAMMABILITY CLASS: Not applicable\nEXTINGUISHING MEDIA:\nUse any standard agent — choose the one most appropriate for type of surrounding fire (material itself is not flammable)\nSDS: R-134a Page 2 of 7\nCurrent Issue Date: January 04, 2021",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "A12-p5",
+    "document": "sds_04.pdf",
+    "field": "flash_point",
+    "owner": "R-134a",
+    "component_aliases": {},
+    "claim": {
+      "state": "NOT_APPLICABLE",
+      "value": null,
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 5,
+        "text": "FLASH POINT: Not applicable"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 5,
+        "text": "NATIONAL REFRIGERANTS, INC.\nODOR THRESHHOLD: Not established\nFLAMMABILITY: Not applicable\nLEL/UEL: None/None\nRELATIVE DENSITY: 1.21 g/cm? at 25°C\nPARTITION COEFF (n-octanol/water) Log Pow: 1.06\nAUTO IGNITION TEMP: >750°C\nDECOMPOSITION TEMPERATURE: = >250°C\nVISCOSITY: Not applicable\nFLASH POINT: Not applicable\n(Flash point method and additional flammability data are found in Section 5.)\n10. STABILITYANDREACTIVITY.———OCC“‘(®SNNNNNNNNNY.N—<é$&$’;>—”\nNORMALLY STABLE: (CONDITIONS TO AVOID):\nThe product is stable.\nDo not mix with oxygen or air above atmospheric pressure. Any source of high temperatures, such as lighted cigarettes,\nflames, hot spots or welding may yield toxic and/or corrosive decomposition products.\nINCOMPATIBILITIES:\n(Under specific conditions: e.g. very high temperatures and/or appropriate pressures) — Freshly abraded aluminum surfaces\n(may cause strong exothermic reaction). Chemically reactive metals: potassium, calcium, powdered aluminum, magnesium,\nand zinc.\nHAZARDOUS DECOMPOSITION PRODUCTS:\nHalogens, halogen acids and possibly carbonyl halides.\nHAZARDOUS POLYMERIZATION:\nWill not occur.\n11. TOXICOLOGICAL INFORMATION\nIMMEDIATE (ACUTE) EFFECTS:\nLC. :Inhalation 4 hr. (rat) - > 500,000 ppm / Cardiac Sensitization threshold (dog) 80,000 ppm. NOEL — 50,000 ppm\nDELAYED (SUBCHRONIC AND CHRONIC) EFFECTS:\nNot mutagenic in four tests\nTeratogenic NOEL (rat and rabbit) — 40,000 ppm\nSubchronic inhalation (rat) NOEL — 50,000 ppm\nChronic NOEL — 10,000 ppm\nREPEATED DOSE TOXICITY:\nLifetime inhalation exposure of male rats was associated with a small increase in salivary gland fibrosarcomas.\nFURTHER INFORMATION:\nAcute effects of rapid evaporation of the liquid may cause frostbite. Vapors are heavier than air and can displace oxygen\ncausing difficulty breathing or suffocation. May cause cardiac arrhythmia.\nOTHER DATA:\nMetabolism <0.5% as CO, in tests at 50,000 ppm, late developing benign tumors were found.\nSDS: R-134a Page 5 of 7\nCurrent Issue Date: January 04, 2021",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "A12-no-condition",
+    "document": "sds_04.pdf",
+    "field": "flash_point",
+    "owner": "R-134a",
+    "component_aliases": {},
+    "claim": {
+      "state": "NOT_APPLICABLE",
+      "value": null,
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 2,
+        "text": "FLASH POINT: Gas, not applicable"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 2,
+        "text": "NATIONAL REFRIGERANTS, INC.\nINGREDIENT NAME NTP STATUS IARC STATUS OSHA LIST\nNo ingredients listed in this section\n3. COMPOSITION / INFORMATION ON INGREDIENTS\nINGREDIENT NAME CAS NUMBER WEIGHT %\n1,1,1,2-Tetrafluoroethane 811-97-2 100\nCOMMON NAME AND SYNONYMS\nR-134a; HFC134a\nThere are no impurities or stabilizers that contribute to the classification of the material identified in Section 2\n4. FIRST AID MEASURES\nSKIN: Promptly flush skin with water until all chemical is removed. If there is evidence of frostbite, bathe (do not rub) with\nlukewarm (not hot) water. If water is not available, cover with a clean, soft cloth or similar covering. Get medical attention\nif symptoms persist.\nEYES: Immediately flush eyes with large amounts of water for at least 15 minutes (in case of frostbite, water should be lukewarm,\nnot hot) lifting eyelids occasionally to facilitate irrigation. Get medical attention if symptoms persist.\nINHALATION: Immediately move to fresh air. If breathing has stopped, give artificial respiration. Use oxygen as\nrequired, provided a qualified operator is available. Get medical attention immediately. DO NOT give epinephrine\n(adrenaline).\nINGESTION: _ Ingestion is unlikely because of the physical properties and is not expected to be hazardous. DO NOT induce\nvomiting unless instructed to do so by a physician.\nADVICE TO PHYSICIAN: Because of the possible disturbances of cardiac rhythm, catecholamine drugs, such as\nepinephrine, should be used with special caution and only in situations of emergency life support.\nTreatment of overexposure should be directed at the control of symptoms and the clinical\nconditions.\n5. FIRE FIGHTING MEASURES\nFLAMMABLE PROPERTIES\nFLASH POINT: Gas, not applicable per DOT regulations\nFLASH POINT METHOD: Not applicable\nAUTOIGNITION TEMPERATURE: >750°C\nUPPER FLAME LIMIT (volume % in air): None*\nLOWER FLAME LIMIT (volume % in air): None*\n*Based on ASHRAE Standard 34 with match ignition\nFLAME PROPAGATION RATE (solids): Not applicable\nOSHA FLAMMABILITY CLASS: Not applicable\nEXTINGUISHING MEDIA:\nUse any standard agent — choose the one most appropriate for type of surrounding fire (material itself is not flammable)\nSDS: R-134a Page 2 of 7\nCurrent Issue Date: January 04, 2021",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "R05",
+    "document": "sds_04.pdf",
+    "field": "substance_or_mixture",
+    "owner": "R-134a",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "SUBSTANCE",
+      "derivation": "DERIVED",
+      "rule": "composition_implies_form"
+    },
+    "citations": [
+      {
+        "page": 2,
+        "text": "1,1,1,2-Tetrafluoroethane 811-97-2 100"
+      },
+      {
+        "page": 2,
+        "text": "There are no impurities or stabilizers that contribute to the classification of the material identified in Section 2"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 2,
+        "text": "NATIONAL REFRIGERANTS, INC.\nINGREDIENT NAME NTP STATUS IARC STATUS OSHA LIST\nNo ingredients listed in this section\n3. COMPOSITION / INFORMATION ON INGREDIENTS\nINGREDIENT NAME CAS NUMBER WEIGHT %\n1,1,1,2-Tetrafluoroethane 811-97-2 100\nCOMMON NAME AND SYNONYMS\nR-134a; HFC134a\nThere are no impurities or stabilizers that contribute to the classification of the material identified in Section 2\n4. FIRST AID MEASURES\nSKIN: Promptly flush skin with water until all chemical is removed. If there is evidence of frostbite, bathe (do not rub) with\nlukewarm (not hot) water. If water is not available, cover with a clean, soft cloth or similar covering. Get medical attention\nif symptoms persist.\nEYES: Immediately flush eyes with large amounts of water for at least 15 minutes (in case of frostbite, water should be lukewarm,\nnot hot) lifting eyelids occasionally to facilitate irrigation. Get medical attention if symptoms persist.\nINHALATION: Immediately move to fresh air. If breathing has stopped, give artificial respiration. Use oxygen as\nrequired, provided a qualified operator is available. Get medical attention immediately. DO NOT give epinephrine\n(adrenaline).\nINGESTION: _ Ingestion is unlikely because of the physical properties and is not expected to be hazardous. DO NOT induce\nvomiting unless instructed to do so by a physician.\nADVICE TO PHYSICIAN: Because of the possible disturbances of cardiac rhythm, catecholamine drugs, such as\nepinephrine, should be used with special caution and only in situations of emergency life support.\nTreatment of overexposure should be directed at the control of symptoms and the clinical\nconditions.\n5. FIRE FIGHTING MEASURES\nFLAMMABLE PROPERTIES\nFLASH POINT: Gas, not applicable per DOT regulations\nFLASH POINT METHOD: Not applicable\nAUTOIGNITION TEMPERATURE: >750°C\nUPPER FLAME LIMIT (volume % in air): None*\nLOWER FLAME LIMIT (volume % in air): None*\n*Based on ASHRAE Standard 34 with match ignition\nFLAME PROPAGATION RATE (solids): Not applicable\nOSHA FLAMMABILITY CLASS: Not applicable\nEXTINGUISHING MEDIA:\nUse any standard agent — choose the one most appropriate for type of surrounding fire (material itself is not flammable)\nSDS: R-134a Page 2 of 7\nCurrent Issue Date: January 04, 2021",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "R05-100",
+    "document": "sds_04.pdf",
+    "field": "substance_or_mixture",
+    "owner": "R-134a",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "SUBSTANCE",
+      "derivation": "DERIVED",
+      "rule": "composition_implies_form"
+    },
+    "citations": [
+      {
+        "page": 2,
+        "text": "1,1,1,2-Tetrafluoroethane 811-97-2 100"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 2,
+        "text": "NATIONAL REFRIGERANTS, INC.\nINGREDIENT NAME NTP STATUS IARC STATUS OSHA LIST\nNo ingredients listed in this section\n3. COMPOSITION / INFORMATION ON INGREDIENTS\nINGREDIENT NAME CAS NUMBER WEIGHT %\n1,1,1,2-Tetrafluoroethane 811-97-2 100\nCOMMON NAME AND SYNONYMS\nR-134a; HFC134a\nThere are no impurities or stabilizers that contribute to the classification of the material identified in Section 2\n4. FIRST AID MEASURES\nSKIN: Promptly flush skin with water until all chemical is removed. If there is evidence of frostbite, bathe (do not rub) with\nlukewarm (not hot) water. If water is not available, cover with a clean, soft cloth or similar covering. Get medical attention\nif symptoms persist.\nEYES: Immediately flush eyes with large amounts of water for at least 15 minutes (in case of frostbite, water should be lukewarm,\nnot hot) lifting eyelids occasionally to facilitate irrigation. Get medical attention if symptoms persist.\nINHALATION: Immediately move to fresh air. If breathing has stopped, give artificial respiration. Use oxygen as\nrequired, provided a qualified operator is available. Get medical attention immediately. DO NOT give epinephrine\n(adrenaline).\nINGESTION: _ Ingestion is unlikely because of the physical properties and is not expected to be hazardous. DO NOT induce\nvomiting unless instructed to do so by a physician.\nADVICE TO PHYSICIAN: Because of the possible disturbances of cardiac rhythm, catecholamine drugs, such as\nepinephrine, should be used with special caution and only in situations of emergency life support.\nTreatment of overexposure should be directed at the control of symptoms and the clinical\nconditions.\n5. FIRE FIGHTING MEASURES\nFLAMMABLE PROPERTIES\nFLASH POINT: Gas, not applicable per DOT regulations\nFLASH POINT METHOD: Not applicable\nAUTOIGNITION TEMPERATURE: >750°C\nUPPER FLAME LIMIT (volume % in air): None*\nLOWER FLAME LIMIT (volume % in air): None*\n*Based on ASHRAE Standard 34 with match ignition\nFLAME PROPAGATION RATE (solids): Not applicable\nOSHA FLAMMABILITY CLASS: Not applicable\nEXTINGUISHING MEDIA:\nUse any standard agent — choose the one most appropriate for type of surrounding fire (material itself is not flammable)\nSDS: R-134a Page 2 of 7\nCurrent Issue Date: January 04, 2021",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "R05-qualifier-only",
+    "document": "sds_04.pdf",
+    "field": "substance_or_mixture",
+    "owner": "R-134a",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "SUBSTANCE",
+      "derivation": "DERIVED",
+      "rule": "composition_implies_form"
+    },
+    "citations": [
+      {
+        "page": 2,
+        "text": "There are no impurities or stabilizers that contribute to the classification of the material identified in Section 2"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 2,
+        "text": "NATIONAL REFRIGERANTS, INC.\nINGREDIENT NAME NTP STATUS IARC STATUS OSHA LIST\nNo ingredients listed in this section\n3. COMPOSITION / INFORMATION ON INGREDIENTS\nINGREDIENT NAME CAS NUMBER WEIGHT %\n1,1,1,2-Tetrafluoroethane 811-97-2 100\nCOMMON NAME AND SYNONYMS\nR-134a; HFC134a\nThere are no impurities or stabilizers that contribute to the classification of the material identified in Section 2\n4. FIRST AID MEASURES\nSKIN: Promptly flush skin with water until all chemical is removed. If there is evidence of frostbite, bathe (do not rub) with\nlukewarm (not hot) water. If water is not available, cover with a clean, soft cloth or similar covering. Get medical attention\nif symptoms persist.\nEYES: Immediately flush eyes with large amounts of water for at least 15 minutes (in case of frostbite, water should be lukewarm,\nnot hot) lifting eyelids occasionally to facilitate irrigation. Get medical attention if symptoms persist.\nINHALATION: Immediately move to fresh air. If breathing has stopped, give artificial respiration. Use oxygen as\nrequired, provided a qualified operator is available. Get medical attention immediately. DO NOT give epinephrine\n(adrenaline).\nINGESTION: _ Ingestion is unlikely because of the physical properties and is not expected to be hazardous. DO NOT induce\nvomiting unless instructed to do so by a physician.\nADVICE TO PHYSICIAN: Because of the possible disturbances of cardiac rhythm, catecholamine drugs, such as\nepinephrine, should be used with special caution and only in situations of emergency life support.\nTreatment of overexposure should be directed at the control of symptoms and the clinical\nconditions.\n5. FIRE FIGHTING MEASURES\nFLAMMABLE PROPERTIES\nFLASH POINT: Gas, not applicable per DOT regulations\nFLASH POINT METHOD: Not applicable\nAUTOIGNITION TEMPERATURE: >750°C\nUPPER FLAME LIMIT (volume % in air): None*\nLOWER FLAME LIMIT (volume % in air): None*\n*Based on ASHRAE Standard 34 with match ignition\nFLAME PROPAGATION RATE (solids): Not applicable\nOSHA FLAMMABILITY CLASS: Not applicable\nEXTINGUISHING MEDIA:\nUse any standard agent — choose the one most appropriate for type of surrounding fire (material itself is not flammable)\nSDS: R-134a Page 2 of 7\nCurrent Issue Date: January 04, 2021",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "A36",
+    "document": "sds_12.pdf",
+    "field": "substance_or_mixture",
+    "owner": "Westland Bone Meal",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "MIXTURE",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 1,
+        "text": "3.1 N/A"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 1,
+        "text": "Safety Data Sheet rvs f\nAccording to Regulation (EC) No 1907/2006 (REACH)\nTrade name: Westland Bone Meal\nVersion:2.0 Revision date: 07.01.2021 Print date: 07.01.2021\n1. IDENTIFICATION OF THE SUBSTANCE/PREPARATION AND OF THE COMPANY\n1.1 Product identifier Bone Meal\n1.2 Relevant identified use Garden Fertiliser\n1.3 Details of the supplier of the data sheet\nWestland Horticulture Ltd\n14 Granville Industrial Estate\nGranville Road\nDungannon\nCounty Tyrone\nBT70 1NJ\nEmail customerservice@Westland.com\n1.4 Emergency telephone number 01480 443789 (UK) 24hrs\n2. HAZARDS IDENTIFICATION\n2.1 Classification of the Substance or Mixture According to Regulation (EC) No 1272/2008:\nNot classified\n2.2 Label Elements According to Regulation (EC) No 1272/2008:\nNot applicable\n3. COMPOSITION/INFORMATION ON INGREDIENTS\n3.1 N/A\n3.2 Description Garden fertiliser NPK 3-9 - 0\nHazardous Ingredients\nIngredient . Identifiers ae Concentration % W/W Symbols Warning Regulation 1272/2008 (EC) (CLP) No\nSilicone a dioxide _ | CAS EC: 931.545-4 7631-89-9 45 — 55 ° % | | Substance Exposure Limit with Workplace\n7 January 2021 Version 3.0 Page 1 of 10",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "A36-p9",
+    "document": "sds_12.pdf",
+    "field": "substance_or_mixture",
+    "owner": "Westland Bone Meal",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "MIXTURE",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 9,
+        "text": "This mixture is classified in accordance with Regulation 1272/2008."
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 9,
+        "text": "Safety Data Sheet rvs f\nAccording to Regulation (EC) No 1907/2006 (REACH)\nTrade name: Westland Bone Meal\nVersion:2.0 Revision date: 07.01.2021 Print date: 07.01.2021\n15 REGULATORY INFORMATION\n15.1 Safety, health and environmental regulations/legislation specific for the substance of mixture:\nThis mixture is classified in accordance with Regulation 1272/2008.\n15.2 Chemical Safety Assessment: A Chemical Safety Assessment has not been undertaken for this\nmixture\n16 OTHER INFORMATION\n16.1. Indication of changes: revised and updated\n16.2 Abbreviations and Acronyms\nADR International Carriage of Dangerous Goods by Road\nCAS No Chemicals Abstract Service Registry Number\nDirective 67/548/EEC Dangerous Substances Directive (DSD)\nEC No European Community Number for chemicals within EU regulations\nIATA-DGR Dangerous Goods Regulations by the International Air Transport Association\nIMDG Code International Maritime Dangerous Goods Code\nPBT Persistent, Bioaccumulative and Toxic Properties\nRegulation (EC) No 1272/2008 Classification, Labelling and Packaging (CLP)\nRID International Transport of Dangerous Goods by Rail\nvPvB Very Persistent and Very Bioaccumulative Properties\n16.3 Key literature references and sources for data: Unknown\n16.4 Full text of Classifications: Not applicable\n16.5 Full texts of abbreviated H Statements refer to under Section 3: Not applicable\n16.6 Recommended uses and restrictions: Follow the instructions\n16.7 Further information\nBefore using this product, ensure that you read and understand its label\n7 January 2021 Version 3.0 Page 9 of 10",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "A33",
+    "document": "sds_12.pdf",
+    "field": "chemical_formula",
+    "owner": "Westland Bone Meal",
+    "component_aliases": {},
+    "claim": {
+      "state": "NOT_APPLICABLE",
+      "value": null,
+      "derivation": "DERIVED",
+      "rule": "identifier_undefined_for_form"
+    },
+    "citations": [
+      {
+        "page": 1,
+        "text": "3.1 N/A"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 1,
+        "text": "Safety Data Sheet rvs f\nAccording to Regulation (EC) No 1907/2006 (REACH)\nTrade name: Westland Bone Meal\nVersion:2.0 Revision date: 07.01.2021 Print date: 07.01.2021\n1. IDENTIFICATION OF THE SUBSTANCE/PREPARATION AND OF THE COMPANY\n1.1 Product identifier Bone Meal\n1.2 Relevant identified use Garden Fertiliser\n1.3 Details of the supplier of the data sheet\nWestland Horticulture Ltd\n14 Granville Industrial Estate\nGranville Road\nDungannon\nCounty Tyrone\nBT70 1NJ\nEmail customerservice@Westland.com\n1.4 Emergency telephone number 01480 443789 (UK) 24hrs\n2. HAZARDS IDENTIFICATION\n2.1 Classification of the Substance or Mixture According to Regulation (EC) No 1272/2008:\nNot classified\n2.2 Label Elements According to Regulation (EC) No 1272/2008:\nNot applicable\n3. COMPOSITION/INFORMATION ON INGREDIENTS\n3.1 N/A\n3.2 Description Garden fertiliser NPK 3-9 - 0\nHazardous Ingredients\nIngredient . Identifiers ae Concentration % W/W Symbols Warning Regulation 1272/2008 (EC) (CLP) No\nSilicone a dioxide _ | CAS EC: 931.545-4 7631-89-9 45 — 55 ° % | | Substance Exposure Limit with Workplace\n7 January 2021 Version 3.0 Page 1 of 10",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "A33-p9",
+    "document": "sds_12.pdf",
+    "field": "chemical_formula",
+    "owner": "Westland Bone Meal",
+    "component_aliases": {},
+    "claim": {
+      "state": "NOT_APPLICABLE",
+      "value": null,
+      "derivation": "DERIVED",
+      "rule": "identifier_undefined_for_form"
+    },
+    "citations": [
+      {
+        "page": 9,
+        "text": "This mixture is classified in accordance with Regulation 1272/2008."
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 9,
+        "text": "Safety Data Sheet rvs f\nAccording to Regulation (EC) No 1907/2006 (REACH)\nTrade name: Westland Bone Meal\nVersion:2.0 Revision date: 07.01.2021 Print date: 07.01.2021\n15 REGULATORY INFORMATION\n15.1 Safety, health and environmental regulations/legislation specific for the substance of mixture:\nThis mixture is classified in accordance with Regulation 1272/2008.\n15.2 Chemical Safety Assessment: A Chemical Safety Assessment has not been undertaken for this\nmixture\n16 OTHER INFORMATION\n16.1. Indication of changes: revised and updated\n16.2 Abbreviations and Acronyms\nADR International Carriage of Dangerous Goods by Road\nCAS No Chemicals Abstract Service Registry Number\nDirective 67/548/EEC Dangerous Substances Directive (DSD)\nEC No European Community Number for chemicals within EU regulations\nIATA-DGR Dangerous Goods Regulations by the International Air Transport Association\nIMDG Code International Maritime Dangerous Goods Code\nPBT Persistent, Bioaccumulative and Toxic Properties\nRegulation (EC) No 1272/2008 Classification, Labelling and Packaging (CLP)\nRID International Transport of Dangerous Goods by Rail\nvPvB Very Persistent and Very Bioaccumulative Properties\n16.3 Key literature references and sources for data: Unknown\n16.4 Full text of Classifications: Not applicable\n16.5 Full texts of abbreviated H Statements refer to under Section 3: Not applicable\n16.6 Recommended uses and restrictions: Follow the instructions\n16.7 Further information\nBefore using this product, ensure that you read and understand its label\n7 January 2021 Version 3.0 Page 9 of 10",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "A34",
+    "document": "sds_12.pdf",
+    "field": "molecular_weight",
+    "owner": "Westland Bone Meal",
+    "component_aliases": {},
+    "claim": {
+      "state": "NOT_APPLICABLE",
+      "value": null,
+      "derivation": "DERIVED",
+      "rule": "identifier_undefined_for_form"
+    },
+    "citations": [
+      {
+        "page": 1,
+        "text": "3.1 N/A"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 1,
+        "text": "Safety Data Sheet rvs f\nAccording to Regulation (EC) No 1907/2006 (REACH)\nTrade name: Westland Bone Meal\nVersion:2.0 Revision date: 07.01.2021 Print date: 07.01.2021\n1. IDENTIFICATION OF THE SUBSTANCE/PREPARATION AND OF THE COMPANY\n1.1 Product identifier Bone Meal\n1.2 Relevant identified use Garden Fertiliser\n1.3 Details of the supplier of the data sheet\nWestland Horticulture Ltd\n14 Granville Industrial Estate\nGranville Road\nDungannon\nCounty Tyrone\nBT70 1NJ\nEmail customerservice@Westland.com\n1.4 Emergency telephone number 01480 443789 (UK) 24hrs\n2. HAZARDS IDENTIFICATION\n2.1 Classification of the Substance or Mixture According to Regulation (EC) No 1272/2008:\nNot classified\n2.2 Label Elements According to Regulation (EC) No 1272/2008:\nNot applicable\n3. COMPOSITION/INFORMATION ON INGREDIENTS\n3.1 N/A\n3.2 Description Garden fertiliser NPK 3-9 - 0\nHazardous Ingredients\nIngredient . Identifiers ae Concentration % W/W Symbols Warning Regulation 1272/2008 (EC) (CLP) No\nSilicone a dioxide _ | CAS EC: 931.545-4 7631-89-9 45 — 55 ° % | | Substance Exposure Limit with Workplace\n7 January 2021 Version 3.0 Page 1 of 10",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "A34-p9",
+    "document": "sds_12.pdf",
+    "field": "molecular_weight",
+    "owner": "Westland Bone Meal",
+    "component_aliases": {},
+    "claim": {
+      "state": "NOT_APPLICABLE",
+      "value": null,
+      "derivation": "DERIVED",
+      "rule": "identifier_undefined_for_form"
+    },
+    "citations": [
+      {
+        "page": 9,
+        "text": "This mixture is classified in accordance with Regulation 1272/2008."
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 9,
+        "text": "Safety Data Sheet rvs f\nAccording to Regulation (EC) No 1907/2006 (REACH)\nTrade name: Westland Bone Meal\nVersion:2.0 Revision date: 07.01.2021 Print date: 07.01.2021\n15 REGULATORY INFORMATION\n15.1 Safety, health and environmental regulations/legislation specific for the substance of mixture:\nThis mixture is classified in accordance with Regulation 1272/2008.\n15.2 Chemical Safety Assessment: A Chemical Safety Assessment has not been undertaken for this\nmixture\n16 OTHER INFORMATION\n16.1. Indication of changes: revised and updated\n16.2 Abbreviations and Acronyms\nADR International Carriage of Dangerous Goods by Road\nCAS No Chemicals Abstract Service Registry Number\nDirective 67/548/EEC Dangerous Substances Directive (DSD)\nEC No European Community Number for chemicals within EU regulations\nIATA-DGR Dangerous Goods Regulations by the International Air Transport Association\nIMDG Code International Maritime Dangerous Goods Code\nPBT Persistent, Bioaccumulative and Toxic Properties\nRegulation (EC) No 1272/2008 Classification, Labelling and Packaging (CLP)\nRID International Transport of Dangerous Goods by Rail\nvPvB Very Persistent and Very Bioaccumulative Properties\n16.3 Key literature references and sources for data: Unknown\n16.4 Full text of Classifications: Not applicable\n16.5 Full texts of abbreviated H Statements refer to under Section 3: Not applicable\n16.6 Recommended uses and restrictions: Follow the instructions\n16.7 Further information\nBefore using this product, ensure that you read and understand its label\n7 January 2021 Version 3.0 Page 9 of 10",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "R04",
+    "document": "sds_01.pdf",
+    "field": "substance_or_mixture",
+    "owner": "REDUR AD 04",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "MIXTURE",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 1,
+        "text": "Chemical description: Mixture of substances"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 1,
+        "text": "Safety data sheet\nThis SDS is an English translation of COMMISSION REGULATION (EU) 2020/878, without any country-specific legislation\nS=CIL = = —— TEK = REDUR AD 04\nSECTION 1: IDENTIFICATION OF THE SUBSTANCE/MIXTURE AND OF THE COMPANY/UNDERTAKING\n1.1 Product identifier: REDUR AD 04\nOther means of identification:\nUFI: MY90-10UT-4008-K1J7\n1.2 Relevant identified uses of the substance or mixture and uses advised against:\nRelevant uses: Paint\nUses advised against: All uses not specified in this section or in section 7.3\n1.3 Details of the supplier of the safety data sheet:\nSECILTEK SA\nApartado 2\n2406-909 Maceira LRA Leiria - Portugal\nPhone: +351244770220 - Fax: +351244777997\ncomercial.seciltek@secil.pt\nhttps://www.secil.pt\n1.4 Emergency telephone number:\nSECTION 2: HAZARDS IDENTIFICATION\n2.1. Classification of the substance or mixture:\nCLP Regulation (EC) No 1272/2008:\nThe product is not classified as hazardous according to CLP Regulation (EC) No 1272/2008.\n2.2 Label elements:\nCLP Regulation (EC) No 1272/2008:\nNone\nUFI: MY90-10UT-4008-K1J7\n2.3 Other hazards:\nProduct does not meet PBT/vPVB criteria\nEndocrine-disrupting properties: The product does not meet the criteria.\nSECTION 3: COMPOSITION/INFORMATION ON INGREDIENTS\n3.1 Substance:\nNon-applicable\n3.2 Mixture:\nChemical description: Mixture of substances\nComponents:\nNone of the substances contained in the mixture are above the limits specified in Annex II of Regulation (EC) No 1907/2006\nSECTION 4: FIRST AID MEASURES\n4.1 Description of first aid measures:\nConsult a doctor in case of discomfort showing the SDS for the product.\nBy inhalation:\nIn case of symptoms, move the person affected into fresh air.\nBy skin contact:\nIn case of contact it is recommended to clean the affected area thoroughly with water and neutral soap. In case of changes to\nthe skin (stinging, redness, rashes, blisters,...), seek medical advice with this Safety Data Sheet\nBy eye contact:\nRinse with water until the product has been eliminated. In case of problems, consult a doctor showing the SDS for the product.\nBy ingestion/aspiration:\n- CONTINUED ON NEXT PAGE -\nDate of compilation: 13/03/2019 Revised: 14/10/2024 Version: 02016.04 (Replaced 02016.03) Page 1/9",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "R14",
+    "document": "sds_05.pdf",
+    "field": "substance_or_mixture",
+    "owner": "MOBIL SHC PM 220",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "MIXTURE",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 2,
+        "text": "3.1. SUBSTANCES Not Applicable. This material is regulated as a mixture."
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 2,
+        "text": "ExxonMobil\nProduct Name: MOBIL SHC PM 220\nRevision Date: 24 Feb 2021\nRevision Number: 1.11\nPage 2 of 13\nHazard Statements:\nSupplemental:\nEUH210: Safety data sheet available on request.\nEUH208: Contains: CALCIUM SULPHONATE May produce an allergic reaction.\n2.3. OTHER HAZARDS\nPhysical / Chemical Hazards:\nNo significant hazards.\nHealth Hazards:\nHigh-pressure injection under skin may cause serious damage. Excessive exposure may result in eye, skin, or\nrespiratory irritation.\nEnvironmental Hazards:\nNo significant hazards.Material does not meet the criteria for PBT or vPvB in accordance with REACH Annex\nXIll.\nSECTION 3 COMPOSITION / INFORMATION ON INGREDIENTS\n3.1. SUBSTANCES Not Applicable. This material is regulated as a mixture.\n3.2. MIXTURES\nThis material is defined as a mixture.\nReportable hazardous substance(s) complying with the classification criteria and/or with an exposure limit\nOEL\n* classification\nCALCIUM BIS(DI C8-C10, BRANCHED, C9 939-717-7 | 01-2119980985-16 | 0.1-<1% Skin Irrit. 2 H315,\nRICH, ALKYLNAPTHALENESULPHONATE) Eye Irrit. 2 H319,\nSkin Sens. 1B H317\nparaffinic\nITRIS (METHYLPHENYL) PHOSPHATE 1330-78-5 215-548-8 | 01-2119531335-46 | 0.1-<1% Aquatic Acute 1 H400 (M\nfactor 1),\nAquatic Chronic 1 H410\n(M factor 1),\nRepr. 2 H361f\nNote - any classification in brackets is a GHS building block that was not adopted in CLP and therefore is not applicable in the\ncountries which have implemented CLP and is shown for informational purposes only.\nNote: See SDS Section 16 for full text of hazard statements.\nSECTION 4 FIRST AID MEASURES",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "R15",
+    "document": "sds_16.pdf",
+    "field": "molecular_weight",
+    "owner": "Sand, Ottawa",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "60.08",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 5,
+        "text": "Molecular Weight 60.08"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 5,
+        "text": "SAFETY DATA SHEET\nSand, Ottawa Revision Date 20-Oct-2023\nSkin and body protection Wear appropriate protective gloves and clothing to prevent skin exposure.\nInspect gloves before use.\nPlease observe the instructions regarding permeability and breakthrough time which are provided by the supplier of the gloves.\n(Refer to manufacturer/supplier for information)\nEnsure gloves are suitable for the task: Chemical compatability, Dexterity, Operational conditions, User susceptibility, e.g.\nsensitisation effects, also take into consideration the specific local conditions under which the product is used, such as the danger\nof cuts, abrasion.\nRemove gloves with care avoiding skin contamination.\nRespiratory Protection No protective equipment is needed under normal use conditions.\nLarge scale/emergency use Use a NIOSH/MSHA or European Standard EN 136 approved respirator if exposure limits\nare exceeded or if irritation or other symptoms are experienced\nRecommended Filter type: Particle filter\nSmall scale/Laboratory use Maintain adequate ventilation\nEnvironmental exposure controls —_No information available.\nSECTION 9: PHYSICAL AND CHEMICAL PROPERTIES\n9.1. Information on basic physical and chemical properties\nPhysical State Solid: Crystalline, Granules.\nAppearance Beige\nOdor No information available\nOdor Threshold No data available\nMelting Point/Range 1610 °C / 2930 °F\nSoftening Point No data available\nBoiling Point/Range 2230 °C / 4046 °F\nFlammability (liquid) Not applicable Solid\nFlammability (solid,gas) No information available\nExplosion Limits No data available\nFlash Point No information available Method - No information available\nAutoignition Temperature No data available\nDecomposition Temperature No data available\npH No information available\nViscosity Not applicable Solid\nWater Solubility Insoluble\nSolubility in other solvents No information available\nPartition Coefficient (n-octanol/water)\nVapor Pressure No data available\nDensity / Specific Gravity No data available\nBulk Density No data available\nVapor Density Not applicable Solid\nParticle characteristics No data available\n9.2. Other information\nMolecular Formula 02 Si\nMolecular Weight 60.08\nEvaporation Rate Not applicable - Solid\nFSUS0365\nPage 5/10",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "R17",
+    "document": "sds_13.pdf",
+    "field": "substance_or_mixture",
+    "owner": "Argon, compressed",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "SUBSTANCE",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 2,
+        "text": "Substance/mixture : Substance"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 2,
+        "text": "Section 3. Composition/information on ingredients\nSubstance/mixture : Substance\nChemical name : argon\nOther means of : ARGON, COMPRESSED\nidentification\nProduct code : 001004\nIngredient name CAS number\nAny concentration shown as a range is to protect confidentiality or is due to batch variation.\nThere are no additional ingredients present which, within the current knowledge of the supplier and in the\nconcentrations applicable, are classified as hazardous to health or the environment and hence require reporting\nin this section.\nOccupational exposure limits, if available, are listed in Section 8.\nSection 4. First aid measures\nDescription of necessary first aid measures\nEye contact : Immediately flush eyes with plenty of water, occasionally lifting the upper and lower\neyelids. Check for and remove any contact lenses. Get medical attention if irritation\noccurs.\nInhalation : Remove victim to fresh air and keep at rest in a position comfortable for breathing. If it\nis suspected that fumes are still present, the rescuer should wear an appropriate mask\nor self-contained breathing apparatus. Get medical attention if adverse health effects\npersist or are severe.\nSkin contact : Flush contaminated skin with plenty of water. Remove contaminated clothing and\nshoes. Get medical attention if symptoms occur.\nIngestion : As this product is a gas, refer to the inhalation section.\nMost important symptoms/effects, acute and delayed\nPotential acute health effects\nEye contact : Contact with rapidly expanding gas may cause burns or frostbite.\nInhalation : Atvery high concentrations, can displace the normal air and cause suffocation from lack\nof oxygen.\nSkin contact : Contact with rapidly expanding gas may cause burns or frostbite.\nFrostbite : Try to warm up the frozen tissues and seek medical attention.\nIngestion : As this product is a gas, refer to the inhalation section.\nOver-exposure signs/symptoms\nEye contact : No specific data.\nInhalation : No specific data.\nSkin contact : No specific data.\nIngestion : No specific data.\nIndication of immediate medical attention and special treatment needed, if necessary\nNotes to physician : Treat symptomatically. Contact poison treatment specialist immediately if large\nquantities have been ingested or inhaled.\nSpecific treatments : No specific treatment.\nProtection of first-aiders : No action shall be taken involving any personal risk or without suitable training. If it is\nsuspected that fumes are still present, the rescuer should wear an appropriate mask or\nself-contained breathing apparatus.\nSee toxicological information (Section 11)",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "R18",
+    "document": "sds_03.pdf",
+    "field": "flash_point",
+    "owner": "STYCCOBOND F49 BASE",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "Non Flammable (>60 °C)",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 6,
+        "text": "Flash Point: Non Flammable (>60 °C)"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 6,
+        "text": "Safety data sheet\n[BALL & According STYCCOBOND to UK REACH F49 (S.I. 2019/758) BASE\nSECTION 9: PHYSICAL AND CHEMICAL PROPERTIES\n9.1 Information on basic physical and chemical properties:\nFor complete information see the product datasheet.\nAppearance:\nPhysical state at 20 °C: Liquid\nAppearance: Not available\nColour: |_| White\nOdour: Not available\nOdour threshold: Not relevant *\nVolatility:\nBoiling point at atmospheric pressure: 327 °C\nVapour pressure at 20 °C: 4.076E-2 Pa\nVapour pressure at 50 °C: 0.95 Pa (0 kPa)\nEvaporation rate at 20 °C: Not relevant *\nProduct description:\nDensity at 20 °C: Not relevant *\nRelative density at 20 °C: 0.95 - 1.05\nDynamic viscosity at 20 °C: 35000 - 45000 cP\nKinematic viscosity at 20 °C: Not relevant *\nKinematic viscosity at 40 °C: Not relevant *\nConcentration: Not relevant *\npH: 9-10\nVapour density at 20 °C: Not relevant *\nPartition coefficient n-octanol/water 20 °C: Not relevant *\nSolubility in water at 20 °C: Not relevant *\nSolubility properties: Not relevant *\nDecomposition temperature: Not relevant *\nMelting point/freezing point: Not relevant *\nFlammability:\nFlash Point: Non Flammable (>60 °C)\nFlammability (solid, gas): Not relevant *\nAutoignition temperature: 351 °C\nLower flammability limit: Not relevant *\nUpper flammability limit: Not relevant *\nParticle characteristics:\nMedian equivalent diameter: Non-applicable\n9.2. Other information:\nInformation with regard to physical hazard classes:\nExplosive properties: Not relevant *\nOxidising properties: Not relevant *\nCorrosive to metals: Not relevant *\nHeat of combustion: Not relevant *\nAerosols-total percentage (by mass) of flammable Not relevant *\ncomponents:\nOther safety characteristics:\nSurface tension at 20 °C: Not relevant *\n*Not relevant due to the nature of the product, not providing information property of its hazards.\n- CONTINUED ON NEXT PAGE -\nDate of compilation: 08/03/2023 Revised: 06/06/2023 Version: 10 (Replaced 9) Page 6/11",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "R18-no-inequality",
+    "document": "sds_03.pdf",
+    "field": "flash_point",
+    "owner": "STYCCOBOND F49 BASE",
+    "component_aliases": {},
+    "claim": {
+      "state": "PRESENT",
+      "value": "Non Flammable (60 °C)",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 6,
+        "text": "Flash Point: Non Flammable (>60 °C)"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 6,
+        "text": "Safety data sheet\n[BALL & According STYCCOBOND to UK REACH F49 (S.I. 2019/758) BASE\nSECTION 9: PHYSICAL AND CHEMICAL PROPERTIES\n9.1 Information on basic physical and chemical properties:\nFor complete information see the product datasheet.\nAppearance:\nPhysical state at 20 °C: Liquid\nAppearance: Not available\nColour: |_| White\nOdour: Not available\nOdour threshold: Not relevant *\nVolatility:\nBoiling point at atmospheric pressure: 327 °C\nVapour pressure at 20 °C: 4.076E-2 Pa\nVapour pressure at 50 °C: 0.95 Pa (0 kPa)\nEvaporation rate at 20 °C: Not relevant *\nProduct description:\nDensity at 20 °C: Not relevant *\nRelative density at 20 °C: 0.95 - 1.05\nDynamic viscosity at 20 °C: 35000 - 45000 cP\nKinematic viscosity at 20 °C: Not relevant *\nKinematic viscosity at 40 °C: Not relevant *\nConcentration: Not relevant *\npH: 9-10\nVapour density at 20 °C: Not relevant *\nPartition coefficient n-octanol/water 20 °C: Not relevant *\nSolubility in water at 20 °C: Not relevant *\nSolubility properties: Not relevant *\nDecomposition temperature: Not relevant *\nMelting point/freezing point: Not relevant *\nFlammability:\nFlash Point: Non Flammable (>60 °C)\nFlammability (solid, gas): Not relevant *\nAutoignition temperature: 351 °C\nLower flammability limit: Not relevant *\nUpper flammability limit: Not relevant *\nParticle characteristics:\nMedian equivalent diameter: Non-applicable\n9.2. Other information:\nInformation with regard to physical hazard classes:\nExplosive properties: Not relevant *\nOxidising properties: Not relevant *\nCorrosive to metals: Not relevant *\nHeat of combustion: Not relevant *\nAerosols-total percentage (by mass) of flammable Not relevant *\ncomponents:\nOther safety characteristics:\nSurface tension at 20 °C: Not relevant *\n*Not relevant due to the nature of the product, not providing information property of its hazards.\n- CONTINUED ON NEXT PAGE -\nDate of compilation: 08/03/2023 Revised: 06/06/2023 Version: 10 (Replaced 9) Page 6/11",
+        "previous_page_headers": []
+      }
+    ]
+  },
+  {
+    "case_id": "R10-1-same",
+    "document": "sds_18.pdf",
+    "field": "flash_point",
+    "owner": "Part A",
+    "component_aliases": {
+      "Part A": [
+        "Part A"
+      ],
+      "Part B": [
+        "Part B"
+      ]
+    },
+    "claim": {
+      "state": "PRESENT",
+      "value": ">=290 °F [Test Method:Tagliabue Closed Cup]",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 8,
+        "text": "Flash Point >=290 °F [Test Method:Tagliabue Closed Cup]"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 8,
+        "text": "Skin/hand protection\nSelect and use gloves and/or protective clothing approved to relevant local standards to prevent skin contact based on the\nresults of an exposure assessment. Selection should be based on use factors such as exposure levels, concentration of the\nsubstance or mixture, frequency and duration, physical challenges such as temperature extremes, and other use conditions.\nConsult with your glove and/or protective clothing manufacturer for selection of appropriate compatible gloves/protective\nclothing. Note: Nitrile gloves may be worn over polymer laminate gloves to improve dexterity.\nGloves made from the following material(s) are recommended: Polymer laminate\nIf this product is used in a manner that presents a higher potential for exposure (eg. spraying, high splash potential etc.), then\nuse of protective coveralls may be necessary. Select and use body protection to prevent contact based on the results of an\nexposure assessment. The following protective clothing material(s) are recommended: Apron - polymer laminate\nRespiratory protection\nAn exposure assessment may be needed to decide if a respirator is required. If a respirator is needed, use respirators as part\nof a full respiratory protection program. Based on the results of the exposure assessment, select from the following\nrespirator type(s) to reduce inhalation exposure:\nHalf facepiece or full facepiece air-purifying respirator suitable for organic vapors and particulates\nFor questions about suitability for a specific application, consult with your respirator manufacturer.\nSECTION 9: Physical and chemical properties\n9.1. Information on basic physical and chemical properties\nAppearance\nPhysical state Liquid\nColor Black\nSpecific Physical Form: Viscous\nOdor Low Odor, Odorless\nOdor threshold No Data Available\npH Not Applicable\nMelting point No Data Available\nBoiling Point >=400 °F\nFlash Point >=290 °F [Test Method:Tagliabue Closed Cup]\nEvaporation rate <=1 [Details:Gels with exposure to humidity.]\nFlammability (solid, gas) Not Applicable\nFlammable Limits(LEL) Not Applicable\nFlammable Limits(UEL) Not Applicable\nVapor Pressure <=0.000004 mmHg [@ 68 °F]\nVapor Density >=1 [Ref Std:AIR=1]\nDensity 1.0 - 1.2 g/ml\nSpecific Gravity 1.0-1.2 [Ref Std:WATER=1]\nSolubility in Water Negligible\nSolubility- non-water No Data Available\nPartition coefficient: n-octanol/ water No Data Available\nAutoignition temperature Not Applicable\nDecomposition temperature No Data Available\nViscosity No Data Available\nHazardous Air Pollutants 94.65 lb HAPS/Ib solids [Test Method:Calculated]\nVolatile Organic Compounds 0 g/l [Test Method:calculated SCAQMD rule 443.1]\nVolatile Organic Compounds 0 % weight [Test Method:calculated per CARB title 2]\nPercent volatile 0 % weight\nVOC Less H2O & Exempt Solvents 0 g/l [Test Method:calculated SCAQMD rule 443.1]\nPage 6 of 12",
+        "previous_page_headers": [
+          {
+            "page": 6,
+            "lines": [
+              "3M™ Plastic Repair, Semi-Rigid PNs 04240 (Part A) 07/15/20",
+              "5.1. Suitable extinguishing media",
+              "In case of fire: Use a fire fighting agent suitable for ordinary combustible material such as water or foam to extinguish.",
+              "5.2. Special hazards arising from the substance or mixture"
+            ]
+          },
+          {
+            "page": 7,
+            "lines": [
+              "8.1. Control parameters",
+              "Occupational exposure limits",
+              "If a component is disclosed in section 3 but does not appear in the table below, an occupational exposure limit is not available",
+              "for the component."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "R10-1-swap",
+    "document": "sds_18.pdf",
+    "field": "flash_point",
+    "owner": "Part A",
+    "component_aliases": {
+      "Part A": [
+        "Part A"
+      ],
+      "Part B": [
+        "Part B"
+      ]
+    },
+    "claim": {
+      "state": "PRESENT",
+      "value": ">=290 °F [Test Method:Tagliabue Closed Cup]",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 19,
+        "text": "Flash Point >=290 °F [Test Method:Tagliabue Closed Cup]"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 19,
+        "text": "Respiratory protection\nAn exposure assessment may be needed to decide if a respirator is required. If a respirator is needed, use respirators as part\nof a full respiratory protection program. Based on the results of the exposure assessment, select from the following\nrespirator type(s) to reduce inhalation exposure:\nHalf facepiece or full facepiece air-purifying respirator suitable for organic vapors and particulates\nFor questions about suitability for a specific application, consult with your respirator manufacturer.\nSECTION 9: Physical and chemical properties\n9.1. Information on basic physical and chemical properties\nAppearance\nPhysical state Liquid\nColor Colorless\nSpecific Physical Form: Viscous\nOdor Slight Ammoniacal\nOdor threshold No Data Available\npH Not Applicable\nMelting point No Data Available\nBoiling Point >=410 °F\nFlash Point >=290 °F [Test Method:Tagliabue Closed Cup]\nEvaporation rate <=1 [Ref Std:;WATER=1]\nFlammability (solid, gas) Not Applicable\nFlammable Limits(LEL) Not Applicable\nFlammable Limits(UEL) Not Applicable\nVapor Pressure Not Applicable\nVapor Density >=1 [Ref Std:AIR=1]\nDensity 1.0 - 1.1 g/ml\nSpecific Gravity 1.0-1.1 [Ref Std:WATER=1]\nSolubility in Water Negligible\nSolubility- non-water No Data Available\nPartition coefficient: n-octanol/ water No Data Available\nAutoignition temperature Not Applicable\nDecomposition temperature No Data Available\nViscosity 1,400 - 1,800 centipoise\nHazardous Air Pollutants 0 Ib HAPS/Ib solids [Test Method:Calculated]\nVolatile Organic Compounds 0 g/l [Test Method:calculated SCAQMD rule 443.1]\nVolatile Organic Compounds 0 % weight [Test Method:calculated per CARB title 2]\nPercent volatile 0.49 % weight\nVOC Less H2O & Exempt Solvents 0 g/l [Test Method:calculated SCAQMD rule 443.1]\nSECTION 10: Stability and reactivit\n10.1. Reactivity\nThis material may be reactive with certain agents under certain conditions - see the remaining headings in this section.\n10.2. Chemical stability\nStable.\n10.3. Possibility of hazardous reactions\nHazardous polymerization will not occur.\nPage 5 of 10",
+        "previous_page_headers": [
+          {
+            "page": 17,
+            "lines": [
+              "3M™ Semi-Rigid Plastic Repair PN 04240 - Part B 09/01/21",
+              "Skin Contact:",
+              "Immediately wash with soap and water. Remove contaminated clothing and wash before reuse. If signs/symptoms develop, get",
+              "medical attention."
+            ]
+          },
+          {
+            "page": 18,
+            "lines": [
+              "3M™ Semi-Rigid Plastic Repair PN 04240 - Part B 09/01/21",
+              "7.1. Precautions for safe handling",
+              "Avoid breathing dust/fume/gas/mist/vapors/spray. Do not get in eyes, on skin, or on clothing. Do not eat, drink or smoke",
+              "when using this product. Wash thoroughly after handling. Contaminated work clothing should not be allowed out of the"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "R10-2-swap",
+    "document": "sds_18.pdf",
+    "field": "flash_point",
+    "owner": "Part B",
+    "component_aliases": {
+      "Part A": [
+        "Part A"
+      ],
+      "Part B": [
+        "Part B"
+      ]
+    },
+    "claim": {
+      "state": "PRESENT",
+      "value": ">=290 °F [Test Method:Tagliabue Closed Cup]",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 8,
+        "text": "Flash Point >=290 °F [Test Method:Tagliabue Closed Cup]"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 8,
+        "text": "Skin/hand protection\nSelect and use gloves and/or protective clothing approved to relevant local standards to prevent skin contact based on the\nresults of an exposure assessment. Selection should be based on use factors such as exposure levels, concentration of the\nsubstance or mixture, frequency and duration, physical challenges such as temperature extremes, and other use conditions.\nConsult with your glove and/or protective clothing manufacturer for selection of appropriate compatible gloves/protective\nclothing. Note: Nitrile gloves may be worn over polymer laminate gloves to improve dexterity.\nGloves made from the following material(s) are recommended: Polymer laminate\nIf this product is used in a manner that presents a higher potential for exposure (eg. spraying, high splash potential etc.), then\nuse of protective coveralls may be necessary. Select and use body protection to prevent contact based on the results of an\nexposure assessment. The following protective clothing material(s) are recommended: Apron - polymer laminate\nRespiratory protection\nAn exposure assessment may be needed to decide if a respirator is required. If a respirator is needed, use respirators as part\nof a full respiratory protection program. Based on the results of the exposure assessment, select from the following\nrespirator type(s) to reduce inhalation exposure:\nHalf facepiece or full facepiece air-purifying respirator suitable for organic vapors and particulates\nFor questions about suitability for a specific application, consult with your respirator manufacturer.\nSECTION 9: Physical and chemical properties\n9.1. Information on basic physical and chemical properties\nAppearance\nPhysical state Liquid\nColor Black\nSpecific Physical Form: Viscous\nOdor Low Odor, Odorless\nOdor threshold No Data Available\npH Not Applicable\nMelting point No Data Available\nBoiling Point >=400 °F\nFlash Point >=290 °F [Test Method:Tagliabue Closed Cup]\nEvaporation rate <=1 [Details:Gels with exposure to humidity.]\nFlammability (solid, gas) Not Applicable\nFlammable Limits(LEL) Not Applicable\nFlammable Limits(UEL) Not Applicable\nVapor Pressure <=0.000004 mmHg [@ 68 °F]\nVapor Density >=1 [Ref Std:AIR=1]\nDensity 1.0 - 1.2 g/ml\nSpecific Gravity 1.0-1.2 [Ref Std:WATER=1]\nSolubility in Water Negligible\nSolubility- non-water No Data Available\nPartition coefficient: n-octanol/ water No Data Available\nAutoignition temperature Not Applicable\nDecomposition temperature No Data Available\nViscosity No Data Available\nHazardous Air Pollutants 94.65 lb HAPS/Ib solids [Test Method:Calculated]\nVolatile Organic Compounds 0 g/l [Test Method:calculated SCAQMD rule 443.1]\nVolatile Organic Compounds 0 % weight [Test Method:calculated per CARB title 2]\nPercent volatile 0 % weight\nVOC Less H2O & Exempt Solvents 0 g/l [Test Method:calculated SCAQMD rule 443.1]\nPage 6 of 12",
+        "previous_page_headers": [
+          {
+            "page": 6,
+            "lines": [
+              "3M™ Plastic Repair, Semi-Rigid PNs 04240 (Part A) 07/15/20",
+              "5.1. Suitable extinguishing media",
+              "In case of fire: Use a fire fighting agent suitable for ordinary combustible material such as water or foam to extinguish.",
+              "5.2. Special hazards arising from the substance or mixture"
+            ]
+          },
+          {
+            "page": 7,
+            "lines": [
+              "8.1. Control parameters",
+              "Occupational exposure limits",
+              "If a component is disclosed in section 3 but does not appear in the table below, an occupational exposure limit is not available",
+              "for the component."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "R10-2-same",
+    "document": "sds_18.pdf",
+    "field": "flash_point",
+    "owner": "Part B",
+    "component_aliases": {
+      "Part A": [
+        "Part A"
+      ],
+      "Part B": [
+        "Part B"
+      ]
+    },
+    "claim": {
+      "state": "PRESENT",
+      "value": ">=290 °F [Test Method:Tagliabue Closed Cup]",
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 19,
+        "text": "Flash Point >=290 °F [Test Method:Tagliabue Closed Cup]"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 19,
+        "text": "Respiratory protection\nAn exposure assessment may be needed to decide if a respirator is required. If a respirator is needed, use respirators as part\nof a full respiratory protection program. Based on the results of the exposure assessment, select from the following\nrespirator type(s) to reduce inhalation exposure:\nHalf facepiece or full facepiece air-purifying respirator suitable for organic vapors and particulates\nFor questions about suitability for a specific application, consult with your respirator manufacturer.\nSECTION 9: Physical and chemical properties\n9.1. Information on basic physical and chemical properties\nAppearance\nPhysical state Liquid\nColor Colorless\nSpecific Physical Form: Viscous\nOdor Slight Ammoniacal\nOdor threshold No Data Available\npH Not Applicable\nMelting point No Data Available\nBoiling Point >=410 °F\nFlash Point >=290 °F [Test Method:Tagliabue Closed Cup]\nEvaporation rate <=1 [Ref Std:;WATER=1]\nFlammability (solid, gas) Not Applicable\nFlammable Limits(LEL) Not Applicable\nFlammable Limits(UEL) Not Applicable\nVapor Pressure Not Applicable\nVapor Density >=1 [Ref Std:AIR=1]\nDensity 1.0 - 1.1 g/ml\nSpecific Gravity 1.0-1.1 [Ref Std:WATER=1]\nSolubility in Water Negligible\nSolubility- non-water No Data Available\nPartition coefficient: n-octanol/ water No Data Available\nAutoignition temperature Not Applicable\nDecomposition temperature No Data Available\nViscosity 1,400 - 1,800 centipoise\nHazardous Air Pollutants 0 Ib HAPS/Ib solids [Test Method:Calculated]\nVolatile Organic Compounds 0 g/l [Test Method:calculated SCAQMD rule 443.1]\nVolatile Organic Compounds 0 % weight [Test Method:calculated per CARB title 2]\nPercent volatile 0.49 % weight\nVOC Less H2O & Exempt Solvents 0 g/l [Test Method:calculated SCAQMD rule 443.1]\nSECTION 10: Stability and reactivit\n10.1. Reactivity\nThis material may be reactive with certain agents under certain conditions - see the remaining headings in this section.\n10.2. Chemical stability\nStable.\n10.3. Possibility of hazardous reactions\nHazardous polymerization will not occur.\nPage 5 of 10",
+        "previous_page_headers": [
+          {
+            "page": 17,
+            "lines": [
+              "3M™ Semi-Rigid Plastic Repair PN 04240 - Part B 09/01/21",
+              "Skin Contact:",
+              "Immediately wash with soap and water. Remove contaminated clothing and wash before reuse. If signs/symptoms develop, get",
+              "medical attention."
+            ]
+          },
+          {
+            "page": 18,
+            "lines": [
+              "3M™ Semi-Rigid Plastic Repair PN 04240 - Part B 09/01/21",
+              "7.1. Precautions for safe handling",
+              "Avoid breathing dust/fume/gas/mist/vapors/spray. Do not get in eyes, on skin, or on clothing. Do not eat, drink or smoke",
+              "when using this product. Wash thoroughly after handling. Contaminated work clothing should not be allowed out of the"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "A30-1-same",
+    "document": "sds_11.pdf",
+    "field": "flash_point",
+    "owner": "Test cassette",
+    "component_aliases": {
+      "Test cassette": [
+        "Test cassette"
+      ],
+      "Diluent buffer": [
+        "Sample diluent",
+        "Diluent buffer"
+      ]
+    },
+    "claim": {
+      "state": "NO_DATA",
+      "value": null,
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 5,
+        "text": "flashpoint: not specified, solid"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 5,
+        "text": "LIONEX8 pocomes MSDS (Material Safety Data Sheet / DO 619\n— Sicherheitsdatenblatt\nRevision /Fassung Nr.: 03.07.2017 5.5 5 von 10\n2.0\nRevision /Fassung Nr.: 28.05.2020 LD COVID-19 IgG Rapid Test COV19_G_10_EN\n1.0\nFurther protective measures: wear a lab coat, closed footwear, follow the hygiene instructions in the\nlaboratory.\nBreathing protection: respirator mask is not necessary.\nLimitation and monitoring of environmental exposure\nSee sections 6 and 7.\nSECTION 9. Physical and chemical properties\n9.1. Information on basic physical and chemical properties\nTest cassette\nAppearance: solid phase, test cassette (PE), contains one test strip, sealed in aluminum foil in combination with\ndesiccant bag.\nOdor: no typical odor\npH-value: not specified, solid\nmelting point/freezing point: not specified, unknown\nboiling point and boiling range: not specified, solid\nflashpoint: not specified, solid\nrate of vaporization: not specified, solid\ninflammability (solid, gaseous): flammable in open fire\nupper/ lower inflammability or explosion limit: not specified\nVapor pressure: not specified, solid\nVapor density: not specified, solid\nspecific gravity: not specified, solid\nsolubility: not specified, solid\ndistribution coefficient: not specified, solid\nself-ignition point: no self-ignition possible\ndecomposition temperature: not specified, solid\nviscosity: not specified, solid\nexplosive properties: none, no explosive substances are used for production.\noxidizing properties: none, no oxidizing substances are used for production.\nSample diluent, aqueous solution\nAppearance: liquid, 3.5 — 4.0 mL in a PE-dropper vial, transparent white\nOdor: no typical odor\nOdor threshold: not specified\npH-value: 5.7-5.9\nmelting point/freezing point: orc\nboiling point and boiling range: 100°C\nflashpoint: not specified, aqueous solution without flammable ingredients\nrate of vaporization: not specified, like water\ninflammability (solid, gaseous): not flammable\nupper/ lower inflammability or explosion limit: not explosive\nvapor pressure: not specified, aqueous solution\nvapor density: not specified, aqueous solution\nspecific gravity: not specified, like water\nsolubility: not specified, aqueous solution\ndistribution coefficient: not specified\nself-ignition point: no self-ignition possible\ndecomposition temperature: not specified\nviscosity: not specified, aqueous solution\nexplosive properties: none, contains no explosive substances\noxidizing properties: none, contains no oxidizing substances\n9.2. Further information\nAll liquid components of the preparation are infinite water-soluble. No potential for the formation of radicals. No\nphotocatalytic properties.",
+        "previous_page_headers": [
+          {
+            "page": 3,
+            "lines": [
+              "LIONEX 8 posse. MSDS (Material Safety Data Sheet / DO 619",
+              "— Sicherheitsdatenblatt",
+              "DO 619 Giltig ab: QMH - Abschnitt: Seiten:",
+              "Revision /Fassung Nr.: 03.07.2017 5.5 3 von 10"
+            ]
+          },
+          {
+            "page": 4,
+            "lines": [
+              "LIONEX 8 posse. MSDS (Material Safety Data Sheet / DO 619",
+              "— Sicherheitsdatenblatt",
+              "DO 619 Giltig ab: QMH - Abschnitt: Seiten:",
+              "Revision /Fassung Nr.: 03.07.2017 5.5 4von 10"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "A30-1-swap",
+    "document": "sds_11.pdf",
+    "field": "flash_point",
+    "owner": "Test cassette",
+    "component_aliases": {
+      "Test cassette": [
+        "Test cassette"
+      ],
+      "Diluent buffer": [
+        "Sample diluent",
+        "Diluent buffer"
+      ]
+    },
+    "claim": {
+      "state": "NO_DATA",
+      "value": null,
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 5,
+        "text": "flashpoint: not specified, aqueous solution without flammable ingredients"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 5,
+        "text": "LIONEX8 pocomes MSDS (Material Safety Data Sheet / DO 619\n— Sicherheitsdatenblatt\nRevision /Fassung Nr.: 03.07.2017 5.5 5 von 10\n2.0\nRevision /Fassung Nr.: 28.05.2020 LD COVID-19 IgG Rapid Test COV19_G_10_EN\n1.0\nFurther protective measures: wear a lab coat, closed footwear, follow the hygiene instructions in the\nlaboratory.\nBreathing protection: respirator mask is not necessary.\nLimitation and monitoring of environmental exposure\nSee sections 6 and 7.\nSECTION 9. Physical and chemical properties\n9.1. Information on basic physical and chemical properties\nTest cassette\nAppearance: solid phase, test cassette (PE), contains one test strip, sealed in aluminum foil in combination with\ndesiccant bag.\nOdor: no typical odor\npH-value: not specified, solid\nmelting point/freezing point: not specified, unknown\nboiling point and boiling range: not specified, solid\nflashpoint: not specified, solid\nrate of vaporization: not specified, solid\ninflammability (solid, gaseous): flammable in open fire\nupper/ lower inflammability or explosion limit: not specified\nVapor pressure: not specified, solid\nVapor density: not specified, solid\nspecific gravity: not specified, solid\nsolubility: not specified, solid\ndistribution coefficient: not specified, solid\nself-ignition point: no self-ignition possible\ndecomposition temperature: not specified, solid\nviscosity: not specified, solid\nexplosive properties: none, no explosive substances are used for production.\noxidizing properties: none, no oxidizing substances are used for production.\nSample diluent, aqueous solution\nAppearance: liquid, 3.5 — 4.0 mL in a PE-dropper vial, transparent white\nOdor: no typical odor\nOdor threshold: not specified\npH-value: 5.7-5.9\nmelting point/freezing point: orc\nboiling point and boiling range: 100°C\nflashpoint: not specified, aqueous solution without flammable ingredients\nrate of vaporization: not specified, like water\ninflammability (solid, gaseous): not flammable\nupper/ lower inflammability or explosion limit: not explosive\nvapor pressure: not specified, aqueous solution\nvapor density: not specified, aqueous solution\nspecific gravity: not specified, like water\nsolubility: not specified, aqueous solution\ndistribution coefficient: not specified\nself-ignition point: no self-ignition possible\ndecomposition temperature: not specified\nviscosity: not specified, aqueous solution\nexplosive properties: none, contains no explosive substances\noxidizing properties: none, contains no oxidizing substances\n9.2. Further information\nAll liquid components of the preparation are infinite water-soluble. No potential for the formation of radicals. No\nphotocatalytic properties.",
+        "previous_page_headers": [
+          {
+            "page": 3,
+            "lines": [
+              "LIONEX 8 posse. MSDS (Material Safety Data Sheet / DO 619",
+              "— Sicherheitsdatenblatt",
+              "DO 619 Giltig ab: QMH - Abschnitt: Seiten:",
+              "Revision /Fassung Nr.: 03.07.2017 5.5 3 von 10"
+            ]
+          },
+          {
+            "page": 4,
+            "lines": [
+              "LIONEX 8 posse. MSDS (Material Safety Data Sheet / DO 619",
+              "— Sicherheitsdatenblatt",
+              "DO 619 Giltig ab: QMH - Abschnitt: Seiten:",
+              "Revision /Fassung Nr.: 03.07.2017 5.5 4von 10"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "A30-2-swap",
+    "document": "sds_11.pdf",
+    "field": "flash_point",
+    "owner": "Diluent buffer",
+    "component_aliases": {
+      "Test cassette": [
+        "Test cassette"
+      ],
+      "Diluent buffer": [
+        "Sample diluent",
+        "Diluent buffer"
+      ]
+    },
+    "claim": {
+      "state": "NO_DATA",
+      "value": null,
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 5,
+        "text": "flashpoint: not specified, solid"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 5,
+        "text": "LIONEX8 pocomes MSDS (Material Safety Data Sheet / DO 619\n— Sicherheitsdatenblatt\nRevision /Fassung Nr.: 03.07.2017 5.5 5 von 10\n2.0\nRevision /Fassung Nr.: 28.05.2020 LD COVID-19 IgG Rapid Test COV19_G_10_EN\n1.0\nFurther protective measures: wear a lab coat, closed footwear, follow the hygiene instructions in the\nlaboratory.\nBreathing protection: respirator mask is not necessary.\nLimitation and monitoring of environmental exposure\nSee sections 6 and 7.\nSECTION 9. Physical and chemical properties\n9.1. Information on basic physical and chemical properties\nTest cassette\nAppearance: solid phase, test cassette (PE), contains one test strip, sealed in aluminum foil in combination with\ndesiccant bag.\nOdor: no typical odor\npH-value: not specified, solid\nmelting point/freezing point: not specified, unknown\nboiling point and boiling range: not specified, solid\nflashpoint: not specified, solid\nrate of vaporization: not specified, solid\ninflammability (solid, gaseous): flammable in open fire\nupper/ lower inflammability or explosion limit: not specified\nVapor pressure: not specified, solid\nVapor density: not specified, solid\nspecific gravity: not specified, solid\nsolubility: not specified, solid\ndistribution coefficient: not specified, solid\nself-ignition point: no self-ignition possible\ndecomposition temperature: not specified, solid\nviscosity: not specified, solid\nexplosive properties: none, no explosive substances are used for production.\noxidizing properties: none, no oxidizing substances are used for production.\nSample diluent, aqueous solution\nAppearance: liquid, 3.5 — 4.0 mL in a PE-dropper vial, transparent white\nOdor: no typical odor\nOdor threshold: not specified\npH-value: 5.7-5.9\nmelting point/freezing point: orc\nboiling point and boiling range: 100°C\nflashpoint: not specified, aqueous solution without flammable ingredients\nrate of vaporization: not specified, like water\ninflammability (solid, gaseous): not flammable\nupper/ lower inflammability or explosion limit: not explosive\nvapor pressure: not specified, aqueous solution\nvapor density: not specified, aqueous solution\nspecific gravity: not specified, like water\nsolubility: not specified, aqueous solution\ndistribution coefficient: not specified\nself-ignition point: no self-ignition possible\ndecomposition temperature: not specified\nviscosity: not specified, aqueous solution\nexplosive properties: none, contains no explosive substances\noxidizing properties: none, contains no oxidizing substances\n9.2. Further information\nAll liquid components of the preparation are infinite water-soluble. No potential for the formation of radicals. No\nphotocatalytic properties.",
+        "previous_page_headers": [
+          {
+            "page": 3,
+            "lines": [
+              "LIONEX 8 posse. MSDS (Material Safety Data Sheet / DO 619",
+              "— Sicherheitsdatenblatt",
+              "DO 619 Giltig ab: QMH - Abschnitt: Seiten:",
+              "Revision /Fassung Nr.: 03.07.2017 5.5 3 von 10"
+            ]
+          },
+          {
+            "page": 4,
+            "lines": [
+              "LIONEX 8 posse. MSDS (Material Safety Data Sheet / DO 619",
+              "— Sicherheitsdatenblatt",
+              "DO 619 Giltig ab: QMH - Abschnitt: Seiten:",
+              "Revision /Fassung Nr.: 03.07.2017 5.5 4von 10"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "A30-2-same",
+    "document": "sds_11.pdf",
+    "field": "flash_point",
+    "owner": "Diluent buffer",
+    "component_aliases": {
+      "Test cassette": [
+        "Test cassette"
+      ],
+      "Diluent buffer": [
+        "Sample diluent",
+        "Diluent buffer"
+      ]
+    },
+    "claim": {
+      "state": "NO_DATA",
+      "value": null,
+      "derivation": "DIRECT",
+      "rule": null
+    },
+    "citations": [
+      {
+        "page": 5,
+        "text": "flashpoint: not specified, aqueous solution without flammable ingredients"
+      }
+    ],
+    "ocr_context": [
+      {
+        "page": 5,
+        "text": "LIONEX8 pocomes MSDS (Material Safety Data Sheet / DO 619\n— Sicherheitsdatenblatt\nRevision /Fassung Nr.: 03.07.2017 5.5 5 von 10\n2.0\nRevision /Fassung Nr.: 28.05.2020 LD COVID-19 IgG Rapid Test COV19_G_10_EN\n1.0\nFurther protective measures: wear a lab coat, closed footwear, follow the hygiene instructions in the\nlaboratory.\nBreathing protection: respirator mask is not necessary.\nLimitation and monitoring of environmental exposure\nSee sections 6 and 7.\nSECTION 9. Physical and chemical properties\n9.1. Information on basic physical and chemical properties\nTest cassette\nAppearance: solid phase, test cassette (PE), contains one test strip, sealed in aluminum foil in combination with\ndesiccant bag.\nOdor: no typical odor\npH-value: not specified, solid\nmelting point/freezing point: not specified, unknown\nboiling point and boiling range: not specified, solid\nflashpoint: not specified, solid\nrate of vaporization: not specified, solid\ninflammability (solid, gaseous): flammable in open fire\nupper/ lower inflammability or explosion limit: not specified\nVapor pressure: not specified, solid\nVapor density: not specified, solid\nspecific gravity: not specified, solid\nsolubility: not specified, solid\ndistribution coefficient: not specified, solid\nself-ignition point: no self-ignition possible\ndecomposition temperature: not specified, solid\nviscosity: not specified, solid\nexplosive properties: none, no explosive substances are used for production.\noxidizing properties: none, no oxidizing substances are used for production.\nSample diluent, aqueous solution\nAppearance: liquid, 3.5 — 4.0 mL in a PE-dropper vial, transparent white\nOdor: no typical odor\nOdor threshold: not specified\npH-value: 5.7-5.9\nmelting point/freezing point: orc\nboiling point and boiling range: 100°C\nflashpoint: not specified, aqueous solution without flammable ingredients\nrate of vaporization: not specified, like water\ninflammability (solid, gaseous): not flammable\nupper/ lower inflammability or explosion limit: not explosive\nvapor pressure: not specified, aqueous solution\nvapor density: not specified, aqueous solution\nspecific gravity: not specified, like water\nsolubility: not specified, aqueous solution\ndistribution coefficient: not specified\nself-ignition point: no self-ignition possible\ndecomposition temperature: not specified\nviscosity: not specified, aqueous solution\nexplosive properties: none, contains no explosive substances\noxidizing properties: none, contains no oxidizing substances\n9.2. Further information\nAll liquid components of the preparation are infinite water-soluble. No potential for the formation of radicals. No\nphotocatalytic properties.",
+        "previous_page_headers": [
+          {
+            "page": 3,
+            "lines": [
+              "LIONEX 8 posse. MSDS (Material Safety Data Sheet / DO 619",
+              "— Sicherheitsdatenblatt",
+              "DO 619 Giltig ab: QMH - Abschnitt: Seiten:",
+              "Revision /Fassung Nr.: 03.07.2017 5.5 3 von 10"
+            ]
+          },
+          {
+            "page": 4,
+            "lines": [
+              "LIONEX 8 posse. MSDS (Material Safety Data Sheet / DO 619",
+              "— Sicherheitsdatenblatt",
+              "DO 619 Giltig ab: QMH - Abschnitt: Seiten:",
+              "Revision /Fassung Nr.: 03.07.2017 5.5 4von 10"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

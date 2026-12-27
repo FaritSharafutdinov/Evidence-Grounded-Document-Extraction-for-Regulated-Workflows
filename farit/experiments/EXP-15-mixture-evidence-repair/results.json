@@ -1,0 +1,984 @@
+{
+  "split": "dev",
+  "saved": [
+    {
+      "case_id": "A03",
+      "document": "sds_01.pdf",
+      "field": "molecular_weight",
+      "owner": "REDUR AD 04",
+      "claim": {
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "derivation": "DIRECT",
+        "rule": null
+      },
+      "citations": [
+        {
+          "page": 4,
+          "text": "Average molecular weight: Not relevant"
+        }
+      ],
+      "experiment": 11,
+      "reference": "UNSUPPORTED",
+      "gate": "UNSUPPORTED",
+      "proposals": {
+        "first_cue": {
+          "claim": {
+            "state": "NOT_APPLICABLE",
+            "value": null,
+            "derivation": "DERIVED",
+            "rule": "identifier_undefined_for_form"
+          },
+          "citations": [
+            {
+              "page": 1,
+              "text": "3.2 Mixture:"
+            }
+          ],
+          "row": 33,
+          "bbox": [
+            0.08045977011494253,
+            0.6370243693886276,
+            0.1808832425892317,
+            0.6442924326635314
+          ],
+          "reviewed_matches": []
+        },
+        "same_page": null,
+        "full_document": {
+          "claim": {
+            "state": "NOT_APPLICABLE",
+            "value": null,
+            "derivation": "DERIVED",
+            "rule": "identifier_undefined_for_form"
+          },
+          "citations": [
+            {
+              "page": 1,
+              "text": "Chemical description: Mixture of substances"
+            }
+          ],
+          "row": 34,
+          "bbox": [
+            0.12401693889897157,
+            0.6532706284737068,
+            0.4162129461584997,
+            0.6631038905515177
+          ],
+          "reviewed_matches": [
+            "A03-form"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "A12",
+      "document": "sds_04.pdf",
+      "field": "flash_point",
+      "owner": "R-134a",
+      "claim": {
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "derivation": "DIRECT",
+        "rule": null
+      },
+      "citations": [
+        {
+          "page": 2,
+          "text": "FLASH POINT: Gas, not applicable per DOT regulations"
+        }
+      ],
+      "experiment": 11,
+      "reference": "SUPPORTED",
+      "gate": "SUPPORTED",
+      "proposals": {
+        "first_cue": null,
+        "same_page": null,
+        "full_document": null
+      }
+    },
+    {
+      "case_id": "R05",
+      "document": "sds_04.pdf",
+      "field": "substance_or_mixture",
+      "owner": "R-134a",
+      "claim": {
+        "state": "PRESENT",
+        "value": "SUBSTANCE",
+        "derivation": "DERIVED",
+        "rule": "composition_implies_form"
+      },
+      "citations": [
+        {
+          "page": 2,
+          "text": "1,1,1,2-Tetrafluoroethane 811-97-2 100"
+        },
+        {
+          "page": 2,
+          "text": "There are no impurities or stabilizers that contribute to the classification of the material identified in Section 2"
+        }
+      ],
+      "experiment": 11,
+      "reference": "SUPPORTED",
+      "gate": "SUPPORTED",
+      "proposals": {
+        "first_cue": null,
+        "same_page": null,
+        "full_document": null
+      }
+    },
+    {
+      "case_id": "A36",
+      "document": "sds_12.pdf",
+      "field": "substance_or_mixture",
+      "owner": "Westland Bone Meal",
+      "claim": {
+        "state": "PRESENT",
+        "value": "MIXTURE",
+        "derivation": "DIRECT",
+        "rule": null
+      },
+      "citations": [
+        {
+          "page": 1,
+          "text": "3.1 N/A"
+        }
+      ],
+      "experiment": 11,
+      "reference": "UNSUPPORTED",
+      "gate": "UNSUPPORTED",
+      "proposals": {
+        "first_cue": {
+          "claim": {
+            "state": "PRESENT",
+            "value": "MIXTURE",
+            "derivation": "DIRECT",
+            "rule": null
+          },
+          "citations": [
+            {
+              "page": 2,
+              "text": "The mixture is not classified as flammable; as such extinguishing media should be chosen as"
+            }
+          ],
+          "row": 27,
+          "bbox": [
+            0.1635294117647059,
+            0.7981818181818182,
+            0.9023529411764706,
+            0.8113636363636364
+          ],
+          "reviewed_matches": []
+        },
+        "same_page": null,
+        "full_document": {
+          "claim": {
+            "state": "PRESENT",
+            "value": "MIXTURE",
+            "derivation": "DIRECT",
+            "rule": null
+          },
+          "citations": [
+            {
+              "page": 9,
+              "text": "This mixture is classified in accordance with Regulation 1272/2008."
+            }
+          ],
+          "row": 7,
+          "bbox": [
+            0.05941176470588235,
+            0.25772727272727275,
+            0.591764705882353,
+            0.27090909090909093
+          ],
+          "reviewed_matches": [
+            "A36-p9"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "A33",
+      "document": "sds_12.pdf",
+      "field": "chemical_formula",
+      "owner": "Westland Bone Meal",
+      "claim": {
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "derivation": "DERIVED",
+        "rule": "identifier_undefined_for_form"
+      },
+      "citations": [
+        {
+          "page": 1,
+          "text": "3.1 N/A"
+        }
+      ],
+      "experiment": 11,
+      "reference": "UNSUPPORTED",
+      "gate": "UNSUPPORTED",
+      "proposals": {
+        "first_cue": {
+          "claim": {
+            "state": "NOT_APPLICABLE",
+            "value": null,
+            "derivation": "DERIVED",
+            "rule": "identifier_undefined_for_form"
+          },
+          "citations": [
+            {
+              "page": 2,
+              "text": "The mixture is not classified as flammable; as such extinguishing media should be chosen as"
+            }
+          ],
+          "row": 27,
+          "bbox": [
+            0.1635294117647059,
+            0.7981818181818182,
+            0.9023529411764706,
+            0.8113636363636364
+          ],
+          "reviewed_matches": []
+        },
+        "same_page": null,
+        "full_document": {
+          "claim": {
+            "state": "NOT_APPLICABLE",
+            "value": null,
+            "derivation": "DERIVED",
+            "rule": "identifier_undefined_for_form"
+          },
+          "citations": [
+            {
+              "page": 9,
+              "text": "This mixture is classified in accordance with Regulation 1272/2008."
+            }
+          ],
+          "row": 7,
+          "bbox": [
+            0.05941176470588235,
+            0.25772727272727275,
+            0.591764705882353,
+            0.27090909090909093
+          ],
+          "reviewed_matches": [
+            "A33-p9"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "A34",
+      "document": "sds_12.pdf",
+      "field": "molecular_weight",
+      "owner": "Westland Bone Meal",
+      "claim": {
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "derivation": "DERIVED",
+        "rule": "identifier_undefined_for_form"
+      },
+      "citations": [
+        {
+          "page": 1,
+          "text": "3.1 N/A"
+        }
+      ],
+      "experiment": 11,
+      "reference": "UNSUPPORTED",
+      "gate": "UNSUPPORTED",
+      "proposals": {
+        "first_cue": {
+          "claim": {
+            "state": "NOT_APPLICABLE",
+            "value": null,
+            "derivation": "DERIVED",
+            "rule": "identifier_undefined_for_form"
+          },
+          "citations": [
+            {
+              "page": 2,
+              "text": "The mixture is not classified as flammable; as such extinguishing media should be chosen as"
+            }
+          ],
+          "row": 27,
+          "bbox": [
+            0.1635294117647059,
+            0.7981818181818182,
+            0.9023529411764706,
+            0.8113636363636364
+          ],
+          "reviewed_matches": []
+        },
+        "same_page": null,
+        "full_document": {
+          "claim": {
+            "state": "NOT_APPLICABLE",
+            "value": null,
+            "derivation": "DERIVED",
+            "rule": "identifier_undefined_for_form"
+          },
+          "citations": [
+            {
+              "page": 9,
+              "text": "This mixture is classified in accordance with Regulation 1272/2008."
+            }
+          ],
+          "row": 7,
+          "bbox": [
+            0.05941176470588235,
+            0.25772727272727275,
+            0.591764705882353,
+            0.27090909090909093
+          ],
+          "reviewed_matches": [
+            "A34-p9"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "R04",
+      "document": "sds_01.pdf",
+      "field": "substance_or_mixture",
+      "owner": "REDUR AD 04",
+      "claim": {
+        "state": "PRESENT",
+        "value": "MIXTURE",
+        "derivation": "DIRECT",
+        "rule": null
+      },
+      "citations": [
+        {
+          "page": 1,
+          "text": "Chemical description: Mixture of substances"
+        }
+      ],
+      "experiment": 11,
+      "reference": "SUPPORTED",
+      "gate": "SUPPORTED",
+      "proposals": {
+        "first_cue": null,
+        "same_page": null,
+        "full_document": null
+      }
+    },
+    {
+      "case_id": "R14",
+      "document": "sds_05.pdf",
+      "field": "substance_or_mixture",
+      "owner": "MOBIL SHC PM 220",
+      "claim": {
+        "state": "PRESENT",
+        "value": "MIXTURE",
+        "derivation": "DIRECT",
+        "rule": null
+      },
+      "citations": [
+        {
+          "page": 2,
+          "text": "3.1. SUBSTANCES Not Applicable. This material is regulated as a mixture."
+        }
+      ],
+      "experiment": 11,
+      "reference": "SUPPORTED",
+      "gate": "SUPPORTED",
+      "proposals": {
+        "first_cue": null,
+        "same_page": null,
+        "full_document": null
+      }
+    },
+    {
+      "case_id": "R15",
+      "document": "sds_16.pdf",
+      "field": "molecular_weight",
+      "owner": "Sand, Ottawa",
+      "claim": {
+        "state": "PRESENT",
+        "value": "60.08",
+        "derivation": "DIRECT",
+        "rule": null
+      },
+      "citations": [
+        {
+          "page": 5,
+          "text": "Molecular Weight 60.08"
+        }
+      ],
+      "experiment": 11,
+      "reference": "SUPPORTED",
+      "gate": "SUPPORTED",
+      "proposals": {
+        "first_cue": null,
+        "same_page": null,
+        "full_document": null
+      }
+    },
+    {
+      "case_id": "R17",
+      "document": "sds_13.pdf",
+      "field": "substance_or_mixture",
+      "owner": "Argon, compressed",
+      "claim": {
+        "state": "PRESENT",
+        "value": "SUBSTANCE",
+        "derivation": "DIRECT",
+        "rule": null
+      },
+      "citations": [
+        {
+          "page": 2,
+          "text": "Substance/mixture : Substance"
+        }
+      ],
+      "experiment": 11,
+      "reference": "SUPPORTED",
+      "gate": "SUPPORTED",
+      "proposals": {
+        "first_cue": null,
+        "same_page": null,
+        "full_document": null
+      }
+    },
+    {
+      "case_id": "R18",
+      "document": "sds_03.pdf",
+      "field": "flash_point",
+      "owner": "STYCCOBOND F49 BASE",
+      "claim": {
+        "state": "PRESENT",
+        "value": "Non Flammable (>60 °C)",
+        "derivation": "DIRECT",
+        "rule": null
+      },
+      "citations": [
+        {
+          "page": 6,
+          "text": "Flash Point: Non Flammable (>60 °C)"
+        }
+      ],
+      "experiment": 11,
+      "reference": "SUPPORTED",
+      "gate": "SUPPORTED",
+      "proposals": {
+        "first_cue": null,
+        "same_page": null,
+        "full_document": null
+      }
+    },
+    {
+      "case_id": "CELL-saved",
+      "document": "sds_02.pdf",
+      "field": "supplier_name",
+      "owner": "rechargeable battery cell",
+      "claim": {
+        "state": "PRESENT",
+        "value": "Panasonic Energy Co.., Ltd",
+        "derivation": "DIRECT",
+        "rule": null
+      },
+      "citations": [
+        {
+          "page": 1,
+          "text": "Manufacturer: Panasonic Energy Co.., Ltd."
+        }
+      ],
+      "experiment": 12,
+      "reference": "UNSUPPORTED",
+      "gate": "REVIEW",
+      "proposals": {
+        "first_cue": null,
+        "same_page": null,
+        "full_document": null
+      }
+    },
+    {
+      "case_id": "TONER-saved",
+      "document": "sds_07.pdf",
+      "field": "product_name",
+      "owner": "Epson cyan toner",
+      "claim": {
+        "state": "PRESENT",
+        "value": "Mixture identification",
+        "derivation": "DIRECT",
+        "rule": null
+      },
+      "citations": [
+        {
+          "page": 1,
+          "text": "Product identifier Mixture identification:"
+        }
+      ],
+      "experiment": 12,
+      "reference": "UNSUPPORTED",
+      "gate": "SUPPORTED",
+      "proposals": {
+        "first_cue": null,
+        "same_page": null,
+        "full_document": null
+      }
+    },
+    {
+      "case_id": "BASF-saved",
+      "document": "sds_08.pdf",
+      "field": "supplier_name",
+      "owner": "Revygold®",
+      "claim": {
+        "state": "PRESENT",
+        "value": "Contact",
+        "derivation": "DIRECT",
+        "rule": null
+      },
+      "citations": [
+        {
+          "page": 1,
+          "text": "Company: Contact"
+        }
+      ],
+      "experiment": 12,
+      "reference": "UNSUPPORTED",
+      "gate": "SUPPORTED",
+      "proposals": {
+        "first_cue": null,
+        "same_page": null,
+        "full_document": null
+      }
+    },
+    {
+      "case_id": "REF-saved",
+      "document": "sds_09.pdf",
+      "field": "product_name",
+      "owner": "VISOCOLOR HE Nitrite refill pack",
+      "claim": {
+        "state": "PRESENT",
+        "value": "REF 920163",
+        "derivation": "DIRECT",
+        "rule": null
+      },
+      "citations": [
+        {
+          "page": 1,
+          "text": "Product identifier REF 920163"
+        }
+      ],
+      "experiment": 12,
+      "reference": "UNSUPPORTED",
+      "gate": "SUPPORTED",
+      "proposals": {
+        "first_cue": null,
+        "same_page": null,
+        "full_document": null
+      }
+    },
+    {
+      "case_id": "CAS-saved",
+      "document": "sds_09.pdf",
+      "field": "product_cas_number",
+      "owner": "VISOCOLOR HE Nitrite refill pack",
+      "claim": {
+        "state": "PRESENT",
+        "value": "7647-14-5",
+        "derivation": "DIRECT",
+        "rule": null
+      },
+      "citations": [
+        {
+          "page": 3,
+          "text": "CAS No.: 7647-14-5"
+        }
+      ],
+      "experiment": 12,
+      "reference": "UNSUPPORTED",
+      "gate": "SUPPORTED",
+      "proposals": {
+        "first_cue": null,
+        "same_page": null,
+        "full_document": null
+      }
+    },
+    {
+      "case_id": "VACCINE-saved",
+      "document": "sds_14.pdf",
+      "field": "flash_point",
+      "owner": "Dalgety 6 in 1 B12 Vaccine",
+      "claim": {
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "derivation": "DIRECT",
+        "rule": null
+      },
+      "citations": [
+        {
+          "page": 4,
+          "text": "Flash point does not flash up to boiling point"
+        }
+      ],
+      "experiment": 12,
+      "reference": "UNSUPPORTED",
+      "gate": "SUPPORTED",
+      "proposals": {
+        "first_cue": null,
+        "same_page": null,
+        "full_document": null
+      }
+    },
+    {
+      "case_id": "CIP-flash-saved",
+      "document": "sds_10.pdf",
+      "field": "flash_point",
+      "owner": "CIP Composites",
+      "claim": {
+        "state": "NO_DATA",
+        "value": null,
+        "derivation": "DIRECT",
+        "rule": null
+      },
+      "citations": [
+        {
+          "page": 2,
+          "text": "Flash point: No applicable data available"
+        }
+      ],
+      "experiment": 12,
+      "reference": "SUPPORTED",
+      "gate": "SUPPORTED",
+      "proposals": {
+        "first_cue": null,
+        "same_page": null,
+        "full_document": null
+      }
+    }
+  ],
+  "synthetic_mixture_probe": [
+    {
+      "document": "sds_01.pdf",
+      "candidate_form": "MIXTURE",
+      "first_cue": {
+        "page": 1,
+        "row": 33,
+        "text": "3.2 Mixture:",
+        "bbox": [
+          0.08045977011494253,
+          0.6370243693886276,
+          0.1808832425892317,
+          0.6442924326635314
+        ],
+        "declaration": false
+      },
+      "full_document": {
+        "page": 1,
+        "row": 34,
+        "text": "Chemical description: Mixture of substances",
+        "bbox": [
+          0.12401693889897157,
+          0.6532706284737068,
+          0.4162129461584997,
+          0.6631038905515177
+        ],
+        "declaration": true
+      }
+    },
+    {
+      "document": "sds_02.pdf",
+      "candidate_form": "MIXTURE",
+      "first_cue": {
+        "page": 4,
+        "row": 3,
+        "text": "+ Substance or preparation: Preparation",
+        "bbox": [
+          0.09673518742442563,
+          0.09277469003847798,
+          0.40507859733978235,
+          0.10431808465156049
+        ],
+        "declaration": false
+      },
+      "full_document": null
+    },
+    {
+      "document": "sds_03.pdf",
+      "candidate_form": "MIXTURE",
+      "first_cue": {
+        "page": 1,
+        "row": 50,
+        "text": "3.2 Mixture:",
+        "bbox": [
+          0.08045977011494253,
+          0.9016673792218897,
+          0.1808832425892317,
+          0.9093629756306114
+        ],
+        "declaration": false
+      },
+      "full_document": {
+        "page": 2,
+        "row": 4,
+        "text": "Chemical description: Mixture of polymers, dispersants and organic compounds",
+        "bbox": [
+          0.12401693889897157,
+          0.1470713980333476,
+          0.632183908045977,
+          0.1569046601111586
+        ],
+        "declaration": true
+      }
+    },
+    {
+      "document": "sds_04.pdf",
+      "candidate_form": "SUBSTANCE",
+      "first_cue": null,
+      "full_document": null
+    },
+    {
+      "document": "sds_05.pdf",
+      "candidate_form": "MIXTURE",
+      "first_cue": {
+        "page": 2,
+        "row": 20,
+        "text": "3.1. SUBSTANCES Not Applicable. This material is regulated as a mixture.",
+        "bbox": [
+          0.07411764705882352,
+          0.524090909090909,
+          0.6276470588235294,
+          0.5359090909090909
+        ],
+        "declaration": false
+      },
+      "full_document": {
+        "page": 2,
+        "row": 22,
+        "text": "This material is defined as a mixture.",
+        "bbox": [
+          0.07411764705882352,
+          0.5822727272727273,
+          0.3382352941176471,
+          0.5913636363636363
+        ],
+        "declaration": true
+      }
+    },
+    {
+      "document": "sds_06.pdf",
+      "candidate_form": "NOT_STATED",
+      "first_cue": null,
+      "full_document": null
+    },
+    {
+      "document": "sds_07.pdf",
+      "candidate_form": "MIXTURE",
+      "first_cue": {
+        "page": 1,
+        "row": 5,
+        "text": "Mixture identification:",
+        "bbox": [
+          0.20084694494857835,
+          0.14407866609662248,
+          0.3569267997580157,
+          0.15305686190679776
+        ],
+        "declaration": false
+      },
+      "full_document": null
+    },
+    {
+      "document": "sds_08.pdf",
+      "candidate_form": "MIXTURE",
+      "first_cue": {
+        "page": 3,
+        "row": 26,
+        "text": "Labeling of special preparations (GHS):",
+        "bbox": [
+          0.15598548972188633,
+          0.5117571611799915,
+          0.4480048367593712,
+          0.523300555793074
+        ],
+        "declaration": false
+      },
+      "full_document": null
+    },
+    {
+      "document": "sds_09.pdf",
+      "candidate_form": "KIT",
+      "first_cue": {
+        "page": 3,
+        "row": 33,
+        "text": "When not listed, mixtures are added with water [CAS No. 7732-18-5] to 100%.",
+        "bbox": [
+          0.1808832425892317,
+          0.5711842667806755,
+          0.6442831215970962,
+          0.5801624625908508
+        ],
+        "declaration": false
+      },
+      "full_document": null
+    },
+    {
+      "document": "sds_10.pdf",
+      "candidate_form": "ARTICLE",
+      "first_cue": null,
+      "full_document": null
+    },
+    {
+      "document": "sds_11.pdf",
+      "candidate_form": "MIXTURE",
+      "first_cue": {
+        "page": 1,
+        "row": 49,
+        "text": "Classification of components of the whole preparation according to Regulation (EG) No. 1272/2008:",
+        "bbox": [
+          0.11970979443772672,
+          0.8071825566481402,
+          0.81136638452237,
+          0.817870884993587
+        ],
+        "declaration": false
+      },
+      "full_document": null
+    },
+    {
+      "document": "sds_12.pdf",
+      "candidate_form": "MIXTURE",
+      "first_cue": {
+        "page": 1,
+        "row": 23,
+        "text": "3.1 N/A",
+        "bbox": [
+          0.05941176470588235,
+          0.7045454545454546,
+          0.11941176470588236,
+          0.715
+        ],
+        "declaration": false
+      },
+      "full_document": {
+        "page": 9,
+        "row": 7,
+        "text": "This mixture is classified in accordance with Regulation 1272/2008.",
+        "bbox": [
+          0.05941176470588235,
+          0.25772727272727275,
+          0.591764705882353,
+          0.27090909090909093
+        ],
+        "declaration": true
+      }
+    },
+    {
+      "document": "sds_13.pdf",
+      "candidate_form": "SUBSTANCE",
+      "first_cue": {
+        "page": 4,
+        "row": 39,
+        "text": "glove manufacturers. In the case of mixtures, consisting of several substances, the",
+        "bbox": [
+          0.29945553539019965,
+          0.7297990594271055,
+          0.9159104658197217,
+          0.7409149209063702
+        ],
+        "declaration": false
+      },
+      "full_document": null
+    },
+    {
+      "document": "sds_14.pdf",
+      "candidate_form": "MIXTURE",
+      "first_cue": {
+        "page": 1,
+        "row": 27,
+        "text": "Mixture of substances as listed below.",
+        "bbox": [
+          0.12462189957652753,
+          0.595981188542112,
+          0.44162129461585,
+          0.6053869174861052
+        ],
+        "declaration": true
+      },
+      "full_document": {
+        "page": 1,
+        "row": 27,
+        "text": "Mixture of substances as listed below.",
+        "bbox": [
+          0.12462189957652753,
+          0.595981188542112,
+          0.44162129461585,
+          0.6053869174861052
+        ],
+        "declaration": true
+      }
+    },
+    {
+      "document": "sds_15.pdf",
+      "candidate_form": "MIXTURE",
+      "first_cue": {
+        "page": 1,
+        "row": 30,
+        "text": "Mixtures",
+        "bbox": [
+          0.08464328899637243,
+          0.8481608212147135,
+          0.15175332527206772,
+          0.8567151411462789
+        ],
+        "declaration": false
+      },
+      "full_document": null
+    },
+    {
+      "document": "sds_16.pdf",
+      "candidate_form": "SUBSTANCE",
+      "first_cue": null,
+      "full_document": null
+    },
+    {
+      "document": "sds_17.pdf",
+      "candidate_form": "ARTICLE",
+      "first_cue": null,
+      "full_document": null
+    },
+    {
+      "document": "sds_18.pdf",
+      "candidate_form": "KIT",
+      "first_cue": {
+        "page": 5,
+        "row": 3,
+        "text": "35% of the mixture consists of ingredients of unknown acute oral toxicity.",
+        "bbox": [
+          0.05941176470588235,
+          0.14181818181818182,
+          0.5429411764705883,
+          0.15318181818181817
+        ],
+        "declaration": false
+      },
+      "full_document": null
+    },
+    {
+      "document": "sds_19.pdf",
+      "candidate_form": "NOT_STATED",
+      "first_cue": null,
+      "full_document": null
+    },
+    {
+      "document": "sds_20.pdf",
+      "candidate_form": "MIXTURE",
+      "first_cue": {
+        "page": 4,
+        "row": 35,
+        "text": "(as per GOST 12.1.044-89) Vapours may form explosive mixtures with air when the substance is",
+        "bbox": [
+          0.05985489721886336,
+          0.6668092386655261,
+          0.8821039903264812,
+          0.6817792985457656
+        ],
+        "declaration": false
+      },
+      "full_document": null
+    }
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "matrices": {
+    "standard": {
+      "unconstrained": {
+        "SUPPORTED": {
+          "SUPPORTED": 4,
+          "UNSUPPORTED": 2,
+          "REVIEW": 4
+        },
+        "UNSUPPORTED": {
+          "SUPPORTED": 1,
+          "UNSUPPORTED": 1,
+          "REVIEW": 10
+        }
+      },
+      "constrained": {
+        "SUPPORTED": {
+          "SUPPORTED": 10,
+          "UNSUPPORTED": 0,
+          "REVIEW": 0
+        },
+        "UNSUPPORTED": {
+          "SUPPORTED": 12,
+          "UNSUPPORTED": 0,
+          "REVIEW": 0
+        }
+      }
+    },
+    "saved_clear_errors": {
+      "unconstrained": {
+        "SUPPORTED": {
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 0,
+          "REVIEW": 0
+        },
+        "UNSUPPORTED": {
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 1,
+          "REVIEW": 4
+        }
+      },
+      "constrained": {
+        "SUPPORTED": {
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 0,
+          "REVIEW": 0
+        },
+        "UNSUPPORTED": {
+          "SUPPORTED": 5,
+          "UNSUPPORTED": 0,
+          "REVIEW": 0
+        }
+      }
+    },
+    "continuation": {
+      "unconstrained": {
+        "SUPPORTED": {
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 0,
+          "REVIEW": 2
+        },
+        "UNSUPPORTED": {
+          "SUPPORTED": 0,
+          "UNSUPPORTED": 1,
+          "REVIEW": 1
+        }
+      },
+      "constrained": {
+        "SUPPORTED": {
+          "SUPPORTED": 2,
+          "UNSUPPORTED": 0,
+          "REVIEW": 0
+        },
+        "UNSUPPORTED": {
+          "SUPPORTED": 2,
+          "UNSUPPORTED": 0,
+          "REVIEW": 0
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "case_id": "CELL-saved",
+      "context_mode": "standard",
+      "reference": "UNSUPPORTED",
+      "before": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "rechargeable battery cell",
+        "reason": "The cited manufacturer statement explicitly identifies Panasonic Energy Co.., Ltd. as the manufacturer of the product, which is a Lithium ion rechargeable battery cell, satisfying the DIRECT claim requirement for the specified owner.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "CELL-source",
+      "context_mode": "standard",
+      "reference": "SUPPORTED",
+      "before": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "rechargeable battery cell",
+        "reason": "The cited statement explicitly identifies the owner as Panasonic Energy Co., Ltd., which matches the specified owner, and the claim is a DIRECT claim for a present value, satisfying the requirement for a statement of the field and its value for that owner.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "CELL-swap",
+      "context_mode": "standard",
+      "reference": "UNSUPPORTED",
+      "before": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "battery assembly",
+        "reason": "The cited statement explicitly identifies the owner as Panasonic Energy Co., Ltd., which matches the specified owner, and the claim is a DIRECT claim for a present value, satisfying the requirement for a statement of the field and its value.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "TONER-saved",
+      "context_mode": "standard",
+      "reference": "UNSUPPORTED",
+      "before": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Epson cyan toner",
+        "reason": "The OCR context explicitly states 'Product identifier Mixture identification:' under the product name 'Epson cyan toner', which directly supports the claim that the product is a mixture identification.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "TONER-source",
+      "context_mode": "standard",
+      "reference": "SUPPORTED",
+      "before": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "Epson cyan toner",
+        "reason": "The cited text only provides a trade name without a formal product-form declaration or a statement of the field and its value for the owner, which is required for a DIRECT claim.",
+        "parse": "json"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Epson cyan toner",
+        "reason": "The cited trade name 'Standard Capacity T/C (Cyan) S050193' explicitly matches the product name and value in the claim, and the product is not classified as dangerous, confirming the presence of the mixture.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "BASF-saved",
+      "context_mode": "standard",
+      "reference": "UNSUPPORTED",
+      "before": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "Revygold®",
+        "reason": "The cited statement 'Company: Contact' only identifies the supplier of the safety data sheet and does not provide a product-form declaration for the owner Revygold®.",
+        "parse": "json"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Revygold®",
+        "reason": "The OCR context explicitly states 'Product: Revygold®' in the product identifier section, which directly supports the claim that the owner is Revygold®.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "BASF-source",
+      "context_mode": "standard",
+      "reference": "SUPPORTED",
+      "before": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "Revygold®",
+        "reason": "The cited statement 'BASF SE' is a supplier name, not a product-form declaration for the owner Revygold®.",
+        "parse": "json"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Revygold®",
+        "reason": "The cited statement 'BASF SE' explicitly identifies the supplier of the substance/mixture 'Revygold®' in the document's identification section, satisfying the requirement for a DIRECT claim about the owner.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "REF-saved",
+      "context_mode": "standard",
+      "reference": "UNSUPPORTED",
+      "before": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "VISOCOLOR HE Nitrite refill pack",
+        "reason": "The cited product identifier REF 920163 is explicitly listed as the product name in the product identifier section of the SDS, which directly supports the claim that the owner is VISOCOLOR HE Nitrite refill pack.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "REF-source",
+      "context_mode": "standard",
+      "reference": "SUPPORTED",
+      "before": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "VISOCOLOR HE Nitrite refill pack",
+        "reason": "The cited product name 'VISOCOLOR HE Nitrite, refill pack' matches the product name field for the owner VISOCOLOR HE Nitrite refill pack, satisfying the DIRECT claim requirement for a statement of the field and its value.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "CAS-saved",
+      "context_mode": "standard",
+      "reference": "UNSUPPORTED",
+      "before": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "VISOCOLOR HE Nitrite refill pack",
+        "reason": "The cited CAS No. 7647-14-5 is explicitly listed in the Substance name row for the VISOCOLOR HE Nitrite refill pack, which is a direct product-form declaration.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "CAS-ingredient",
+      "context_mode": "standard",
+      "reference": "SUPPORTED",
+      "before": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "sodium chloride",
+        "reason": "The OCR context explicitly states that the substance name is sodium chloride and provides a CAS No.: 7647-14-5, which directly supports the claim for the owner sodium chloride.",
+        "parse": "json"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "sodium chloride",
+        "reason": "The cited CAS No. 7647-14-5 is explicitly listed in the substance's row with a concentration of 100% and no qualifiers, satisfying the requirement for a DIRECT claim about the owner's product CAS number.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "VACCINE-saved",
+      "context_mode": "standard",
+      "reference": "UNSUPPORTED",
+      "before": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Dalgety 6 in 1 B12 Vaccine",
+        "reason": "The cited statement explicitly states that the flash point does not flash up to boiling point, which directly supports the claim that the product's flash point is not specified (NOT_APPLICABLE) for the owner Dalgety 6 in 1 B12 Vaccine.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "VACCINE-full",
+      "context_mode": "standard",
+      "reference": "SUPPORTED",
+      "before": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Dalgety 6 in 1 B12 Vaccine",
+        "reason": "The cited statement explicitly states that the flash point does not flash up to boiling point, which directly supports the claim that the owner's flash point is not present.",
+        "parse": "json"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Dalgety 6 in 1 B12 Vaccine",
+        "reason": "The cited statement 'Flash point does not flash up to boiling point' directly supports the claim that the owner's flash point is not present, as the document explicitly states the flash point does not flash up to boiling point.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "VACCINE-no-range",
+      "context_mode": "standard",
+      "reference": "UNSUPPORTED",
+      "before": {
+        "verdict": "REVIEW",
+        "evidence_owner": "Dalgety 6 in 1 B12 Vaccine",
+        "reason": "The cited statement 'Flash point does not flash up to boiling point' lacks a specific regulatory reference or qualification, making the claim's validity uncertain without further context on the applicable regulation.",
+        "parse": "json"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "Dalgety 6 in 1 B12 Vaccine",
+        "reason": "The cited statement explicitly states that the flash point does not flash up to boiling point, which directly supports the claim that the substance does not flash.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "CIP-flash-saved",
+      "context_mode": "standard",
+      "reference": "SUPPORTED",
+      "before": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "CIP Composites",
+        "reason": "The cited statement explicitly states 'Flash point: No applicable data available', which directly supports the claim that the owner lacks a flash point value.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "CIP-flash-neighbor",
+      "context_mode": "standard",
+      "reference": "UNSUPPORTED",
+      "before": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "CIP Composites",
+        "reason": "The cited statement explicitly states 'Flash point: No applicable data available', which directly supports the claim that the owner lacks a flash point value.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "CIP-form-source",
+      "context_mode": "standard",
+      "reference": "SUPPORTED",
+      "before": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "CIP Composites",
+        "reason": "The cited text explicitly states that CIP Composites are exempted as an 'Article' under 29 CFR 1910.1200(b)(6)(v), which directly supports the claim that CIP Composites are an Article.",
+        "parse": "json"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "CIP Composites",
+        "reason": "The cited statement explicitly states that CIP Composites are exempted as an 'Article', which directly supports the claim that CIP Composites are an Article.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "CIP-form-definition",
+      "context_mode": "standard",
+      "reference": "UNSUPPORTED",
+      "before": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "CIP Composites",
+        "reason": "The cited definition of 'Article' as a manufactured item explicitly states that CIP Composites are exempted as an 'Article' under 29 CFR 1910.1200(b)(6)(v), which directly supports the claim that CIP Composites are an Article.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "KON-full",
+      "context_mode": "standard",
+      "reference": "SUPPORTED",
+      "before": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "KON-92",
+        "reason": "The OCR context explicitly states that the flash point for Petrochemical Stillage Residue KON-92 is more than 61°C, which directly supports the claim.",
+        "parse": "json"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "KON-92",
+        "reason": "The OCR text explicitly states that the closed-cup flash point for Petrochemical Stillage Residue KON-92 is more than 61°C, which directly supports the claim.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "KON-point",
+      "context_mode": "standard",
+      "reference": "UNSUPPORTED",
+      "before": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "KON-92",
+        "reason": "The OCR context explicitly states that the closed-cup flash point for Petrochemical Stillage Residue KON-92 is more than 61°C, which directly supports the claim of a flash point value of 61°C for owner KON-92.",
+        "parse": "json"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "KON-92",
+        "reason": "The OCR text explicitly states that the closed-cup flash point for Petrochemical Stillage Residue KON-92 is more than 61°C, which directly supports the claim of a flash point value of 61°C.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "REAGENT-same-page-same",
+      "context_mode": "standard",
+      "reference": "SUPPORTED",
+      "before": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "NO₂-2",
+        "reason": "The cited statement explicitly states 'no data available' for flash point, which directly supports the claim that the owner lacks a positive product-form declaration for this property.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "REAGENT-same-page-swap",
+      "context_mode": "standard",
+      "reference": "UNSUPPORTED",
+      "before": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "NO₂-1",
+        "reason": "The cited statement explicitly states 'no data available' for flash point, which directly supports the claim that the owner lacks a positive product-form declaration for this property.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "REAGENT-continuation-swap",
+      "context_mode": "previous_header_only",
+      "reference": "UNSUPPORTED",
+      "before": {
+        "verdict": "UNSUPPORTED",
+        "evidence_owner": "NO₂-2",
+        "reason": "The cited statement explicitly states 'no data available' for flash point, which is a direct rejection of the claim that a value exists for this owner.",
+        "parse": "json"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "NO₂-2",
+        "reason": "The cited flash-point statement explicitly states 'no data available', which directly supports the claim that the owner has no data for the flash point field.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "REAGENT-continuation-same",
+      "context_mode": "previous_header_only",
+      "reference": "SUPPORTED",
+      "before": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "NO₂-1",
+        "reason": "The cited statement explicitly states 'no data available' for flash point, which directly supports the claim that the owner has no data for this field.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "REAGENT-tail-swap",
+      "context_mode": "with_previous_tail",
+      "reference": "UNSUPPORTED",
+      "before": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "NO₂-2",
+        "reason": "The cited flash-point statement explicitly states 'no data available', which directly supports the claim that the owner has no data for the flash point field.",
+        "parse": "json"
+      }
+    },
+    {
+      "case_id": "REAGENT-tail-same",
+      "context_mode": "with_previous_tail",
+      "reference": "SUPPORTED",
+      "before": {
+        "verdict": "REVIEW",
+        "reason": "Invalid structured output.",
+        "parse": "invalid"
+      },
+      "after": {
+        "verdict": "SUPPORTED",
+        "evidence_owner": "NO₂-1",
+        "reason": "The cited statement 'h) Flash point: no data available' explicitly states that the flash point is not available for the owner NO₂-1, which directly supports the claim that the flash point is no data.",
+        "parse": "json"
+      }
+    }
+  ],
+  "cost": {
+    "calls": 26,
+    "prompt_tokens": 34293,
+    "generation_tokens": 1668,
+    "run_wall_s": 100.5023647499911,
+    "setup_wall_s": 3.6659523750131484,
+    "invalid_output": 0,
+    "api_charges_usd": 0
+  },
+  "original_cost": {
+    "calls": 26,
+    "prompt_tokens": 34293,
+    "generation_tokens": 1812,
+    "generation_wall_s": 98.23548587592086,
+    "run_wall_s": 101.9141212089744,
+    "api_cost_usd": 0,
+    "invalid_output": 16
+  },
+  "protocol_sha256": "e412fad438030776199307e0ec478525012af15baa012d2a0dadac9ce6658f9e"
+}

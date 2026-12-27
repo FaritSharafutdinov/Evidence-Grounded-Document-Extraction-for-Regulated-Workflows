@@ -29,6 +29,10 @@ Farit is the human owner; judgement calls belong to him. Visibility into subagen
 
 ## Governance artifacts (committed)
 
+### Explorer · публичная библиотека
+
+При обновлении библиотеки Explorer добавляйте в `farit/src/research_explorer/knowledge/public_papers.json` только публичные названия и краткие описания публикаций, год и URL. Из корня запустите `~/ds_env/bin/python -B farit/src/research_explorer/build.py --sync-library`, затем сборку с `--check`. Индексатор использует только `opencode/deepseek-v4.1-flash-free`; при сбое не переключайте провайдера. Для сборки без внешних вызовов есть `--offline`. Материалы исследования, переписку и данные SDS в эту очередь не помещайте. Результаты библиографа — навигационные подсказки, научные решения остаются за исследователем.
+
 - `ROADMAP.md` — long-term plan; updated after supervisor meetings.
 - `SPRINT.md` — current week; items trace to steering action items; resolved decisions get struck through, not deleted.
 - `steering/YYYY-MM-DD-note.md` — supervisor notes: verbatim + our reading + action items table.
@@ -58,3 +62,11 @@ Rationale (2026-10-26): the gate caught stale derived artifacts (S5 on old predi
 ## Reporting
 
 - Week report to supervisor = steering action items with evidence links (experiments, logs, commits). Assembled per `SPRINT.md`, verified numbers only, and it must clear the **Pre-send gate** above (claims_audit green + critic pass).
+
+## Git checkpoint for research changes
+
+For a research task that writes artifacts, run `~/ds_env/bin/python -B farit/src/analysis/git_checkpoint.py --start TASK-ID` from the root with a unique run ID. At each logical milestone record the question, decision, alternatives considered, evidence paths, limitations and next open test in the experiment or decision record. Link the record from the research index in farit/README.md. Preserve earlier decisions when superseded.
+
+Before closing, run the same command with `--since TASK-ID`. Review the diff, staged paths and tests. Commit the task's reviewed publishable changes together on farit_dev with the EXP/TASK identifier when authorized. Never bulk-stage the workspace. Keep correspondence, private Explorer feeds, chat recovery, unpublished drafts, raw caches, credentials and handoff bundles out of public commits. Report intentional local exclusions separately. This check compares pending content and new commits, not ignored data, and does not back up files.
+
+With explicit publication authorization, push the reviewed commits to origin/farit_dev without force. Verify with `--remote`. Otherwise identify local commits awaiting publication. Report the commit, remote status and open questions to Farit. A local commit alone does not update the supervisor's view.

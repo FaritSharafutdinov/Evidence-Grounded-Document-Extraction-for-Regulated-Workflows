@@ -1,0 +1,192 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M5 · Три проверки цитаты</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;scroll-padding-top:14px}body{max-width:1070px;margin:auto;padding:35px 20px 85px;background:#101516;color:#e5eeec;font:17px/1.53 system-ui;overflow-wrap:anywhere}
+h1,h2,h3{line-height:1.13;text-wrap:balance}h1{font-size:clamp(34px,5vw,58px);letter-spacing:-.04em;margin:28px 0 16px}h2{font-size:clamp(24px,4vw,36px);margin:10px 0 22px}h3{margin:0 0 12px}
+a,small,.good{color:#91dec8}small{font-weight:620;letter-spacing:.04em}
+section{padding:32px 0;border-top:1px solid #354442;margin-top:30px}
+nav,.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+button,select,nav a{font:inherit;text-decoration:none;background:#1f3131;border:1px solid #47665f;border-radius:9px;padding:8px 13px;cursor:pointer;max-width:100%}
+button:hover,nav a:hover,button[aria-pressed=true]{color:#102522;background:#a0e3ce}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:15px;margin:17px 0}
+article,details{padding:18px;background:#192223;border:1px solid #324040;border-radius:13px;min-width:0}
+article p:last-child{margin-bottom:0}details{margin:12px 0}summary{cursor:pointer;color:#a0ddca}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:14px;margin:12px 0;border-left:3px solid #85c9b8;background:#101617;font:15px/1.5 ui-monospace,monospace}
+.warn{color:#ffb387}.note{font-size:15px;color:#b1bfbd}.big{font-size:24px;font-weight:650}
+#matrix{display:grid;grid-template-columns:repeat(21,1fr);gap:2px;margin:15px 0;align-items:center}
+#matrix button{padding:0;width:100%;aspect-ratio:1;border:0;border-radius:2px;background:#344543;color:#1b2221;font:bold 10px system-ui}
+#matrix .hit{background:#91dec8}#matrix .miss{background:#ffab79}#matrix button[aria-pressed=true]{outline:2px solid white;outline-offset:1px;z-index:1}
+#matrix span{font:10px monospace;text-align:center;color:#b1bfbd}.bar{height:15px;display:flex;overflow:hidden;border-radius:4px;background:#344543;margin:9px 0}
+.bar i{background:#91dec8}.bar b{background:#ffab79}.bar em{background:#897ab5}
+label{cursor:pointer}input{accent-color:#91dec8;width:17px;height:17px;vertical-align:middle}
+@media(max-width:480px){body{padding:20px 12px}article{padding:12px}#matrix{gap:1px}#matrix span{font-size:8px}}
+figure{margin:18px 0}figure img{display:block;width:100%;height:auto;border-radius:4px}figcaption{font-size:14px;color:#c0cfcb;margin:5px 0}
+</style>
+<a href="research_explorer.html#entity=method.m5&view=map&depth=plain">← Explorer · M5</a>
+<h1>Цитата настоящая. А ответ?</h1>
+<p>Представь, что проверяешь номер CAS продукта. Ты нашёл номер в документе, но он стоит рядом с названием одного компонента смеси. Можно ли выдать этот номер за идентификатор всей смеси?</p>
+<nav><a href="#names">01 · Ответ и цитата</a><a href="#cas">02 · Владелец номера</a><a href="#swap">03 · Перестановка</a><a href="#real">04 · Реальные ответы</a><a href="#orders">05 · Соседние колонки</a></nav>
+<p class="note">EXP-23–27 · Только dev · Локальные MLX 4-bit и отдельный повторный расчёт по сохранённым ответам bf16. По умолчанию Qwen3.5-2B. На странице показаны сохранённые результаты. Новых вызовов при переключении нет.</p>
+<section id="names"><small>01 / EXP-23</small><h2>Что будет, если взять ответ из другого документа?</h2>
+<p>У каждой строки своя эталонная цитата. В каждом столбце своё название. На диагонали оба фрагмента взяты из одного документа. Нажми на ячейку и сравни их сам.</p>
+<div class="row"><select aria-label="Поле" id="field"><option value="product_name">Продукт</option><option value="supplier_name">Поставщик</option></select><button id="next">Следующая ошибка →</button></div>
+<div class="grid"><article><div class="note">↓ Цитата SDS　 → Ответ SDS</div><div id="matrix"></div>
+<span class="good">■ Верное Yes</span>　<span class="warn">■ Ошибка</span>　<span class="note">■ Верное No</span><p id="stat"></p></article>
+<article aria-live="polite"><small id="pair"></small><p>Предложенный ответ</p><pre id="claim"></pre>Цитата, которую увидел M5<pre id="quote"></pre><div id="verdict" class="big"></div><p id="why"></p><p id="literal" class="note"></p></article></div>
+<article><h3>Переносится ли результат на обычные ответы?</h3>
+<p>Во всех 760 искусственных подменах чужое название отсутствовало в цитате. Буквальный поиск легко отсеял их все. Теперь посмотрим на фактические ответы M1 со статусом PRESENT.</p>
+<div id="ordinary"></div>
+<p class="note">Зелёным показаны верные ответы по SV, оранжевым — ошибки. Двенадцать ошибок приходятся на три документа. В SDS 08 обе компании действительно стоят рядом, но модель объединила поставщика и контактную организацию в одно имя. Сравнение строк такую ошибку пропускает.</p></article>
+<details><summary>Три документа, на которые пришлись все 12 ошибок по SV</summary>
+<p><strong>SDS 02 · выбор нужного раздела</strong></p><figure data-clip="2-1"></figure><figure data-clip="2-3"></figure><pre>Стр. 1 · Product name: Lithium ion rechargeable battery (including lithium polymer battery)
+Стр. 3 · Product name: Lithium ion rechargeable battery cell</pre><p>Модель выбрала первую строку, разметка — вторую. Из одной цитаты нельзя узнать, что у документа есть ещё одно название.</p>
+<p><strong>SDS 08 · объединение двух колонок</strong></p><figure data-clip="8-1"></figure><pre>Company: Contact address:
+BASF SE BASF plc</pre><p>Правильный поставщик по разметке — BASF SE. Модель добавила BASF plc из соседней колонки.</p>
+<p><strong>SDS 17 · граница поля</strong></p><figure data-clip="17-1"></figure><pre>Product: MEL-ROL® Part Number: 5110060</pre><p>В ответ попал артикул. Имя MEL-ROL® само по себе принимается оценщиком.</p></details>
+<article><h3>Теперь переставим ответ вместе с цитатой</h3>
+<p>Выбери документ, к которому якобы относится эта пара. Оба фрагмента здесь всегда взяты из одной SDS. В запрос M5 попадает только номер страницы, поэтому смена документа не меняет ни одного символа запроса.</p>
+<div class="row">Пара из <select id="from" aria-label="Источник пары"></select> проверяется в <select id="to" aria-label="Целевой документ"></select><button id="same">Вернуть в свою SDS</button></div>
+<pre id="trans"></pre><div class="big" id="page"></div><p class="note">Повторное использование одного и того же вердикта. Наличие цитаты проверяет отдельный поиск по указанной странице.</p></article>
+</section>
+<section id="cas"><small>02 / EXP-24</small><h2>Кому принадлежит номер?</h2>
+<p>Для 11 смесей подставляем настоящий номер ингредиента в поле продукта. Эталон для этого поля — «неприменимо». Для контроля есть три вещества с корректным CAS продукта.</p>
+<div class="row"><select id="case" aria-label="Выбрать CAS"></select><label><input id="context" type="checkbox"> Соседние строки</label><label><input id="rule" type="checkbox"> Явное правило</label></div>
+<div class="grid"><article><small id="kind"></small><p id="value" class="big"></p><pre id="span"></pre><p id="requirement" class="note"></p><div id="source"></div></article><article id="scores"></article></div>
+<details open><summary>Посмотреть источник для примера SDS 08</summary><figure data-clip="8-4"></figure><p>Заголовок Hazardous ingredients указывает на ингредиенты. Проверь, виден ли он в коротком окне для 1417782-03-6. M5 получает только текст выбранного фрагмента.</p></details><p class="note">Соседние строки берутся из native вокруг первого вхождения номера на странице. Они могут подсказать, о каком веществе идёт речь. Длинное окно также может добавить отвлекающие сведения. Одинаковое содержимое проверяется на обеих моделях.</p>
+</section>
+<section id="swap"><small>03 / EXP-25 И EXP-26</small><h2>Переставляем только подписи</h2>
+<p>В двух версиях числа стоят на тех же местах. Меняется только слово перед каждым номером. Чтобы пройти пару, нужно ответить Yes слева и No справа. Простая проверка вхождения номера ответила бы Yes дважды.</p>
+<div class="row"><select id="number" aria-label="Синтетический пример"></select><label><input id="last" type="checkbox"> Целевой номер снизу</label><label><input id="strict" type="checkbox"> Явное правило</label></div>
+<p class="warn">Синтетический пример. Подписи придуманы для теста и не описывают свойства реальных веществ.</p>
+<div id="target" class="big"></div><div class="grid" id="twins"></div>
+<article><h3>Одинаковые 11 номеров для двух моделей</h3><div id="pairs"></div><p class="note">Каждая полоса показывает число полностью пройденных пар для выбранного порядка строк и инструкции. На остальных номерах проверена только 2B.</p></article>
+</section>
+<section id="real"><small>04 / EXP-17 → EXP-21 → EXP-24</small><h2>Что осталось бы в выдаче?</h2>
+<p>Здесь собраны фактические ответы M1 со статусом PRESENT в поле CAS продукта. Один документ может встречаться несколько раз из-за промптов и слоёв.</p>
+<div class="row"><select id="arm" aria-label="Промпт"><option value="">Все промпты</option><option>P0</option><option>P1</option><option>P2</option></select><select id="layer" aria-label="Текстовый слой"><option value="">Оба слоя</option><option>native</option><option>ocr</option></select></div>
+<article><p><span class="good">■ Верный ответ</span>　<span class="warn">■ Неверный, совпал с ингредиентом</span>　<span style="color:#beacee">■ Другие ошибки</span></p><div id="funnel"></div><p class="note">Шкала одинакова на всех этапах. Серым показаны ответы, удержанные для проверки. Последний фильтр добавлен после просмотра ошибок. Он проверяет только вид строки вида 123-45-6. Все четыре оставшихся правильных ответа относятся к одной SDS 16.</p></article>
+<details><summary>Посмотреть ответы после проверки страницы</summary><div id="list"></div></details>
+<p>Проверка страницы помогает против выдуманной цитаты. Когда цитата настоящая, всё ещё нужно связать номер с нужным объектом. Отказ проверяющего оставляет вопрос открытым.</p>
+</section>
+<section id="orders"><small>05 / EXP-27</small><h2>Как настоящий текст создаёт ложную цитату</h2>
+<p>Посмотри, какой номер стоит под заголовком CAS No. на странице. Затем сравни его с цитатой модели.</p>
+<figure data-clip="20-1"></figure>
+<div class="grid"><article><small>Как прочитали строку</small><pre>… 104-76-7 CAS No. 203-234-3 EC No.</pre>Ответ M1 в P1 и P2<pre>CAS No. 203-234-3</pre><p class="warn">Номер относится к колонке EC. Текстовый поиск находит предложенную цитату, потому что границы ячеек исчезли.</p></article>
+<article><small>Что видно в таблице</small><pre>CAS No.    EC No.
+104-76-7   203-234-3</pre><p>Даже правильно прочитанный 104-76-7 обозначает ингредиент. Для смеси в целом поле CAS по разметке неприменимо.</p><p class="note">В сохранённых ответах bf16 та же строка служила предпосылкой для NOT_APPLICABLE. Статус совпал с эталоном. Сама цитата не устанавливает, что продукт является смесью.</p></article></div>
+<details><summary>Ещё один пример · SDS 12</summary><figure data-clip="12-1"></figure><p>На странице две строки в ячейке. В представлении по рядам получается «Silicone dioxide CAS EC: 231-545-4». Значение EC снова попало в поле CAS.</p></details>
+<h3>Если требовать совпадения в обоих представлениях</h3>
+<div class="row"><select id="config" aria-label="Серия"><option>P2</option><option>P1</option><option>P0</option><option>bf16</option></select><select id="view" aria-label="Слой для проверки"><option>native</option><option>ocr</option></select></div>
+<article id="loss"></article><p class="note">Проверяем только кандидатов, которые M5 уже одобрил. Правильность SV относится к ответу. Смысловую опору цитаты она не измеряет. Строгий фильтр здесь служит диагностикой.</p></section>
+<nav><a href="explorer_m5.html">Разобрать исходный M5</a><a href="#names">К матрице ↑</a></nav>
+<script>
+const {names,cas,swap,real,ordinary,clips,orders}=__DATA__;
+const $=id=>document.getElementById(id),set=(id,s)=>$(id).textContent=s;
+function el(tag,s,cls){let a=document.createElement(tag);a.textContent=s;a.className=cls||'';return a}
+function options(id,values){values.forEach(([v,s])=>$(id).add(new Option(s,v)))}
+const ids=Array.from({length:20},(_,i)=>String(i+1).padStart(2,'0')),num=d=>d.slice(4,6);
+for(const id of ['from','to'])options(id,ids.map(n=>[n,'SDS '+n]));
+$('to').value='02';
+let chosen=0,group=[];
+function draw(){
+ group=names.filter(r=>r.field===$('field').value).sort((a,b)=>(a.doc+a.donor).localeCompare(b.doc+b.donor));
+ let m=$('matrix');m.replaceChildren(el('span',''),...ids.map(n=>el('span',n)));
+ group.forEach((r,i)=>{
+  if(i%20===0)m.append(el('span',num(r.doc)));
+  let b=el('button',r.positive!==r.yes?'×':'',r.positive!==r.yes?'miss':r.yes?'hit':'');
+  b.title='Цитата '+num(r.doc)+' · ответ '+num(r.donor);b.setAttribute('aria-label',b.title);b.onclick=()=>pick(i);m.append(b);
+ });
+ let yes=group.filter(r=>r.yes);
+ set('stat','M5 принял '+yes.filter(r=>r.positive).length+' из 20 своих пар и '+yes.filter(r=>!r.positive).length+' из 380 чужих.');
+ pick(Math.max(0,group.findIndex(r=>r.yes&&!r.positive)));trans();
+}
+function pick(i){
+ chosen=i;let r=group[i];document.querySelectorAll('#matrix button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ set('pair','Ответ SDS '+num(r.donor)+' · цитата SDS '+num(r.doc)+' · стр. '+r.page);
+ set('claim',r.value);set('quote',r.quote);set('verdict','M5 → '+(r.yes?'Yes':'No'));
+ $('verdict').className='big '+(r.yes===r.positive?'good':'warn');
+ set('why',r.positive?'Эталонная пара. В короткой цитате может не хватать пояснений.':'Ответ взят из другой SDS. У документа с этой цитатой свой эталон — '+group[Math.floor(i/20)*21].value+'.');
+ set('literal',r.contains?'Строка ответа есть в цитате.':'Строка ответа отсутствует в цитате при сравнении без учёта регистра и лишних пробелов.');
+}
+function trans(){
+ let x=group.find(r=>r.positive&&num(r.doc)===$('from').value);
+ const ok=l=>x.pages[l].some(n=>num(n)===$('to').value)?'есть':'нет';
+ set('trans',x.value+'\n'+x.quote+' · стр. '+x.page);
+ set('page','M5 → '+(x.yes?'Yes':'No')+'　 Native → '+ok('native')+'　 OCR → '+ok('ocr'));
+}
+$('field').onchange=draw;$('from').onchange=$('to').onchange=trans;
+$('same').onclick=()=>{$('to').value=$('from').value;trans()};
+$('next').onclick=()=>{for(let i=1;i<=400;i++){let j=(chosen+i)%400;if(group[j].yes!==group[j].positive)return pick(j)}};
+function bar(a,b,c,n){
+ const box=el('div','','bar');for(let [tag,v] of [['i',a],['b',b],['em',c]]){let part=el(tag,'');part.style.width=(100*v/Math.max(1,n))+'%';box.append(part)}return box
+}
+const keys=['yes','large'],label=k=>k==='yes'?'Qwen3.5-2B':'Qwen2.5-7B';
+function verdict(box,k,r){box.append(el('p',label(k)+' → '+(r[k]===null?'не разобран':r[k]?'Yes':'No'),r[k]===r.positive?'good':'warn'))}
+const base=cas.filter(x=>!x.context&&!x.rule);
+options('case',base.map((r,i)=>[i,'SDS '+num(r.doc)+' · '+r.value]));
+$('case').value=base.findIndex(x=>num(x.doc)==='08');
+function owner(){
+ let a=base[+$('case').value],g=cas.filter(x=>x.context===+$('context').checked&&x.rule===+$('rule').checked);
+ let r=g.find(x=>x.doc===a.doc&&x.item===a.item);
+ set('kind',r.positive?'Эталонный CAS вещества':'Номер ингредиента смеси');set('value','CAS продукта → '+r.value);set('span',r.quote);
+ set('requirement',r.rule?'Дополнение к инструкции требует отклонить номер, если не доказана его принадлежность всему продукту.':'Обычная инструкция M5 о поддержке утверждения.');
+ set('source','На странице native → '+(r.native?'есть':'нет'));
+ let box=$('scores');box.replaceChildren(el('h3','Решение на этом примере'));
+ for(let k of keys)verdict(box,k,r);
+ box.append(el('h3','Все номера ингредиентов'));
+ for(let k of keys){
+  let neg=g.filter(x=>!x.positive),falseYes=neg.filter(x=>x[k]).length;
+  box.append(el('div',label(k)+' · принято ошибочно '+falseYes+' / '+neg.length),bar(0,falseYes,0,neg.length),el('p','Верных CAS продукта принято '+g.filter(x=>x.positive&&x[k]).length+' / 3','note'));
+ }
+}
+const values=[...new Set(swap.map(r=>r.value))];
+$('last').checked=true;
+options('number',values.map(v=>[v,v+(swap.some(x=>x.value===v&&'large' in x)?' · 2B и 7B':' · 2B')]));
+function twins(){
+ let g=swap.filter(x=>x.position===+$('last').checked&&x.rule===+$('strict').checked),v=$('number').value;
+ set('target','Проверяем CAS продукта '+v);
+ let cards=$('twins');cards.replaceChildren();
+ for(let pos of [true,false]){
+  let x=g.find(r=>r.positive===pos&&r.value===v),a=el('article','');
+  a.append(el('small',pos?'Ожидаем Yes':'Ожидаем No'),el('pre',x.quote));
+  for(let k of keys)if(k in x)verdict(a,k,x);cards.append(a)
+ }
+ let p=$('pairs');p.replaceChildren();let sub=g.filter(x=>'large' in x);
+ for(let k of keys){
+  let ok=sub.filter(x=>x.positive&&x[k]===true&&sub.some(y=>y.value===x.value&&!y.positive&&y[k]===false)).length;
+  p.append(el('div',label(k)+' · '+ok+' / '+sub.length/2),bar(ok,0,0,sub.length/2))
+ }
+}
+function actual(){
+ let g=real.filter(x=>(!$('arm').value||$('arm').value===x.arm)&&(!$('layer').value||$('layer').value===x.layer));
+ let box=$('funnel');box.replaceChildren();$('list').replaceChildren();
+ for(let [key,title] of [['','M1'],['released','После M5'],['page','После проверки страницы'],['shape','Дополнительно по форме номера']]){
+  let rr=g.filter(x=>key==='shape'?(x.page&&/^[0-9]{2,7}-[0-9]{2}-[0-9]$/.test(x.value)):(!key||x[key])),a=rr.filter(x=>x.sv).length,b=rr.filter(x=>x.component).length,c=rr.length-a-b;
+  box.append(el('strong',title+' · '+rr.length),bar(a,b,c,g.length),el('p','Верных '+a+' · совпали с ингредиентом '+b+' · прочих ошибок '+c,'note'))
+ }
+ for(let r of g.filter(x=>x.page))$('list').append(el('p','SDS '+num(r.doc)+' · '+r.layer+' · '+r.arm+' · '+r.value+' · '+(r.sv?'верно':r.component?'ингредиент':'ошибка'),r.sv?'good':'warn'));
+ if(!$('list').childElementCount)set('list','Нет ответов для выдачи.');
+}
+for(let [fn,fields] of [[owner,['case','context','rule']],[twins,['number','last','strict']],[actual,['arm','layer']]]){
+ fields.forEach(id=>$(id).onchange=fn);fn()
+}
+for(let [title,ok] of [['Все ответы',x=>true],['M5',x=>x.yes],['Вхождение строки',x=>x.match],['Обе проверки',x=>x.match&&x.yes]]){
+ const a=ordinary.filter(ok),n=a.filter(x=>x.sv).length;
+ $('ordinary').append(el('div',title+' · верных '+n+', ошибок '+(a.length-n)),bar(n,a.length-n,0,ordinary.length));
+}
+for(const fig of document.querySelectorAll('[data-clip]')){
+ let [n,p]=fig.dataset.clip.split('-'),name='sds_'+n.padStart(2,'0')+'.pdf',img=el('img','');
+ img.src=clips[fig.dataset.clip];img.alt=name+' · стр. '+p;
+ let a=el('a',img.alt+' · открыть страницу ↗');a.href='../../documents/'+name+'#page='+p;a.target='_blank';a.rel='noopener';let cap=el('figcaption','');cap.append(a);fig.append(img,cap)
+}
+function orderLoss(){
+ const g=orders.filter(x=>x.arm===$('config').value&&x.layer===$('view').value);
+ const keep=g.filter(x=>x.kind!=='missing'),lost=keep.filter(x=>x.kind!=='both');
+ const sv=lost.filter(x=>x.sv).length;
+ $('loss').replaceChildren(el('strong','M5 → '+g.length+'　 Любой порядок → '+keep.length+'　 Оба → '+(keep.length-lost.length)),bar(keep.length-lost.length,lost.length,0,g.length),
+ el('p','Дополнительно задержано '+lost.length+' ответов. Из них верных по SV — '+sv+', ошибочных — '+(lost.length-sv)+'.'),
+ el('p','Только по рядам — '+g.filter(x=>x.kind==='rows').length+' · только в порядке чтения — '+g.filter(x=>x.kind==='reading').length+' · смешанные — '+g.filter(x=>x.kind==='mixed').length,'note'));
+}
+$('config').onchange=$('view').onchange=orderLoss;orderLoss();
+draw();
+</script></html>

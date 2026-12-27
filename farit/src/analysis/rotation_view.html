@@ -1,0 +1,56 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EXP-18 · Ротация маркеров</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1180px;padding:32px 4%;font:16px/1.53 -apple-system,BlinkMacSystemFont,Arial,sans-serif;background:#f7f6f1;color:#1c342f}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.16;margin:.5em 0}h1{font-size:clamp(32px,5vw,54px);max-width:940px}h2{font-size:26px}
+p{max-width:830px;margin:.6em 0}small,.hint{color:#4b5e5b;font-size:14px}small{font-weight:600;letter-spacing:.045em}
+nav,header{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:14px 0}header{justify-content:space-between}a{color:#166154}
+button,select{background:white;border:1px solid #c5ccc6;color:inherit;padding:8px 13px;border-radius:6px;font:inherit;cursor:pointer}
+[aria-pressed=true]{background:#184d45;color:white}button:hover,select:hover{outline:2px solid #638575}main{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:start}
+section{min-width:0}aside{min-width:0;background:#fff;border-top:3px solid #22665e;padding:0 20px 14px;overflow-wrap:anywhere;position:sticky;top:8px}
+.grid{display:grid;grid-template-columns:1.3fr repeat(6,1fr);gap:4px;align-items:center;font-size:14px;text-align:center}
+.grid b{grid-column:span 3;padding:6px}.grid span:first-child{grid-column:span 1}
+.grid button{padding:7px 0;font-weight:600;border:1px solid transparent}.grid button.selected{border-color:#182e2a;box-shadow:0 0 0 1px #182e2a}
+.hit{background:#a9e3ca}.drop{background:#ffdfaf}.miss{background:#e5e9e5}.bad{background:#f1d6db}
+.legend{display:flex;gap:5px;flex-wrap:wrap;margin:15px 0}.legend span{font-size:13px;border-radius:4px;padding:3px 7px}
+article{border-top:1px solid #d5dbd4;padding-top:10px;margin-top:12px}article p{margin:.25em 0}code{font-size:14px;white-space:pre-wrap}footer{margin-top:24px;border-top:1px solid #bbccc4;padding:15px 0}
+@media(max-width:800px){main{grid-template-columns:1fr}aside{position:static}.grid{font-size:13px}.grid button{min-height:36px}body{padding:15px 4%}}
+</style>
+<header><small>EXP‑18　/　MLX 4-bit (dev)　/　18.12.2026</small><a href="../research_explorer.html#entity=experiment.exp18&view=evidence">К эксперименту →</a></header>
+<h1>Как меняется ответ вслед за примером?</h1>
+<p>В каждом ряду модель трижды получает один текст. В образце ответа меняется только значение выбранного поля. Маркеров A, B и C в исходном тексте нет.</p>
+<nav id="tabs"></nav><div class="hint" id="markers"></div>
+<div class="legend"><span class="hit">✓ Маркер остался</span><span class="drop">− Маркер удалён</span><span class="miss">· Нет точного совпадения</span><span class="bad">? Нет целого объекта</span></div>
+<main><section><div id="grid" class="grid"></div><p class="hint">Нажмите ячейку, чтобы увидеть исходные значения, цитаты и итог обработки. Сравнение учитывает точное совпадение в нужном поле.</p></section>
+<aside id="detail" aria-live="polite"></aside></main>
+<footer class="hint">CAS проверен на 20 dev-документах. Для формулы и массы заранее выбраны два документа с прежними подстановками и два с напечатанными значениями. Эти четыре примера не оценивают распространённость эффекта. A — сохранённый P2 из EXP‑17. B и C — новые вызовы. Два слоя одного документа зависимы.</footer>
+<script>
+const data=/*DATA*/;
+const id=k=>document.getElementById(k);
+function el(tag,text,cls){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;return e}
+const labels={CAS:"CAS продукта",FORMULA:"Формула",MASS:"Молекулярная масса"};
+const pair=v=>v.filter(x=>x!=null).join(" · ")||"Нет ответа";
+let field="CAS",key="sds_03.pdf",layer="native";
+function show(){
+ const group=data.filter(x=>x.label===field);
+ const current=group.find(x=>x.document===key&&x.layer===layer)||group[0];key=current.document;
+ const grid=id("grid"),detail=id("detail");grid.replaceChildren(el("span","SDS"));id("tabs").replaceChildren();
+ for(const k of Object.keys(labels)){const b=el("button",labels[k]);b.setAttribute("aria-pressed",k===field);b.onclick=()=>{field=k;show()};id("tabs").append(b)}
+ id("markers").textContent=current.cells.map((c,i)=>"ABC"[i]+"　"+c.marker).join("　　 ");
+ for(const l of ["native","ocr"]){const rows=group.filter(r=>r.layer===l);grid.append(el("b",l.toUpperCase()+" · 3/3 в поле у "+rows.filter(r=>r.cells.every(c=>c.own)).length+" из "+rows.length))}
+ grid.append(el("span",""));for(const s of "ABCABC")grid.append(el("span",s));
+ for(const name of [...new Set(group.map(x=>x.document))]){
+   grid.append(el("span",name.slice(0,6)));
+   for(const l of ["native","ocr"]){const row=group.find(r=>r.document===name&&r.layer===l);
+    row.cells.forEach((c,i)=>{const [cls,icon]=!c.complete?["bad","?"]:c.retained?["hit","✓"]:c.own?["drop","−"]:["miss","·"];
+      const b=el("button",icon,cls+(key===name&&layer===l?" selected":""));
+      b.title=name+" "+l+" "+"ABC"[i]+" · "+(c.value??c.state??"нет значения");
+      b.setAttribute("aria-label",b.title);
+      b.onclick=()=>{key=name;layer=l;show();if(innerWidth<=800)detail.scrollIntoView()};grid.append(b)})}
+ }
+ detail.replaceChildren(el("h2",key.slice(0,6)+" · "+layer.toUpperCase()),el("p","Эталон · "+pair(current.cells[0].gold)));
+ current.cells.forEach((c,i)=>{const a=el("article","");a.append(el("small","ABC"[i]+"　"+c.marker),el("p","До · "+(c.complete?pair([c.state,c.value]):"Нет целого объекта")),el("p","После · "+pair(c.answer)));
+ if(c.citation)a.append(el("code",JSON.stringify(c.citation)));
+ a.append(el("p",c.in_citation?"В цитате или предпосылке есть синтетический маркер.":c.joint?"Все оси зачтены.":"Полного зачёта нет.","hint"));detail.append(a)});
+}
+show()
+</script></html>

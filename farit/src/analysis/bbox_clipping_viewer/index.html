@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EXP-09 · Обрезанные рамки</title>
+<style>
+:root {
+  color-scheme: light;
+  --ink: #172a37;
+  --muted: #536874;
+  --line: #d9e3e9;
+  --surface: #fff;
+  --paper: #f2f6f8;
+  --blue: #155fc8;
+  --green: #168154;
+  --amber: #a44c11;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.55 system-ui, sans-serif; }
+.wrap { width: min(1430px, 100%); margin: auto; padding: 0 26px; }
+header { padding: 28px 0 22px; background: #183547; color: white; }
+.eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .12em; color: #b9d9e9; }
+h1 { font-size: clamp(26px, 4vw, 40px); line-height: 1.18; margin: 8px 0 10px; letter-spacing: -.025em; }
+header p { margin: 0; color: #deebf2; max-width: 840px; }
+main { padding-top: 20px !important; padding-bottom: 38px !important; }
+.filters { display: grid; gap: 12px; margin-bottom: 15px; }
+.outcomes, .selectors, .actions, .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+button, select, input { font: inherit; color: inherit; }
+button, select, input[type="search"] {
+  border: 1px solid var(--line); border-radius: 7px; background: white; min-height: 36px;
+}
+button { padding: 6px 12px; cursor: pointer; }
+button:hover { border-color: #829eae; background: #f5faff; }
+button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+button:disabled { cursor: default; opacity: .48; }
+button[aria-pressed="true"] { border-color: #375b71; background: #e6eff5; box-shadow: inset 0 -2px #375b71; }
+select, input[type="search"] { padding: 5px 9px; width: 100%; }
+.selectors label { display: grid; gap: 2px; font-size: 12px; font-weight: 650; }
+.selectors label:last-child { flex: 1 1 240px; }
+.workspace { display: grid; grid-template-columns: 245px minmax(0, 1fr); gap: 14px; align-items: start; }
+.list-panel, .detail {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 10px; min-width: 0;
+}
+.list-summary { padding: 10px 13px; font-weight: 650; border-bottom: 1px solid var(--line); }
+.case-list { padding: 6px; max-height: min(66vh, 650px); overflow: auto; display: grid; grid-template-columns: minmax(0, 1fr); gap: 5px; }
+.case-item { width: 100%; min-width: 0; text-align: left; padding: 7px 8px; border-color: transparent; }
+.case-item .label { display: block; font-weight: 650; font-size: 13px; }
+.case-item .subtitle { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; color: var(--muted); }
+.case-item .status { display: inline-block; font-size: 11px; font-weight: 700; margin-top: 2px; }
+.status.pass { color: var(--amber); }
+.status.fail { color: var(--green); }
+.detail { padding: 16px 20px 18px; }
+.detail-head { display: flex; gap: 10px; align-items: start; justify-content: space-between; flex-wrap: wrap; }
+h2 { margin: 0; font-size: clamp(20px, 3vw, 26px); letter-spacing: -.015em; }
+.sub { margin: 3px 0 0; font-size: 13px; color: var(--muted); overflow-wrap: anywhere; }
+.position { min-width: 66px; text-align: center; font-variant-numeric: tabular-nums; color: var(--muted); }
+.legend { font-size: 12px; margin-top: 14px; gap: 10px 16px; }
+.key { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+.swatch { width: 17px; height: 11px; border: 2px solid; border-radius: 2px; }
+.swatch.reference { border-color: var(--green); border-style: dashed; }
+.swatch.clip { border-color: var(--blue); }
+.swatch.omitted { border-color: #d59151; background: #fff2d9; }
+.crop-control { margin: 10px 0 7px; font-size: 13px; display: flex; gap: 7px; align-items: center; }
+.visual { border: 1px solid var(--line); border-radius: 8px; overflow: auto; max-height: 48vh; background: white; }
+#source-view { display: block; width: 100%; height: auto; }
+.quote { margin: 12px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 14px; padding: 10px 12px; border-left: 3px solid var(--line); background: #f6f8fa; }
+.omitted-line { margin: 8px 0 12px; overflow-wrap: anywhere; }
+.omitted-line span { font-weight: 650; color: var(--amber); }
+.metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 12px 0; }
+.metric { padding: 8px 10px; border: 1px solid var(--line); border-radius: 7px; }
+.metric b { display: block; font-size: 19px; font-variant-numeric: tabular-nums; }
+.metric small { color: var(--muted); }
+.criteria { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; font-size: 12px; }
+.verdict { border: 1px solid var(--line); border-radius: 5px; padding: 3px 7px; }
+.verdict.pass { background: #fff3e4; color: #874112; }
+.verdict.fail { background: #eaf5ef; color: #205c44; }
+details { margin-top: 14px; color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+summary { cursor: pointer; }
+.empty { padding: 18px; color: var(--muted); }
+footer { color: var(--muted); font-size: 12px; margin-top: 12px; }
+@media (max-width: 820px) {
+  .wrap { padding: 0 14px; }
+  .workspace { grid-template-columns: 1fr; }
+  .case-list { max-height: 160px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 510px) {
+  header { padding-top: 18px; }
+  .detail { padding: 12px; }
+  .case-list { grid-template-columns: 1fr; }
+  .metric b { font-size: 16px; }
+  .metric { padding: 6px; }
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="eyebrow">EXP-09 · DEV · НЕГАТИВНЫЕ КОНТРОЛИ</div>
+  <h1>Обрезанные рамки</h1>
+  <p>Выбери случай и посмотри, какие слова остались за синей рамкой. Для каждого исходного фрагмента есть два контрольных обрезания, слева и справа.</p>
+</div></header>
+<main class="wrap">
+  <div class="filters" aria-label="Фильтры случаев">
+    <div class="outcomes">
+      <button type="button" data-outcome="all" aria-pressed="true">Все <b id="all-count"></b></button>
+      <button type="button" data-outcome="pass" aria-pressed="false">Прошли OCR-проверку <b id="pass-count"></b></button>
+      <button type="button" data-outcome="fail" aria-pressed="false">Отклонены <b id="fail-count"></b></button>
+    </div>
+    <div class="selectors">
+      <label>Документ <select id="document-filter"><option value="">Все документы</option></select></label>
+      <label>Сторона обрезания <select id="side-filter"><option value="">Обе стороны</option><option value="left">Слева</option><option value="right">Справа</option></select></label>
+      <label>Поле или текст <input id="search" type="search" placeholder="Например, flash_point"></label>
+    </div>
+  </div>
+  <div class="workspace">
+    <aside class="list-panel" aria-label="Список контролей">
+      <div id="list-summary" class="list-summary" aria-live="polite"></div>
+      <div id="case-list" class="case-list"></div>
+    </aside>
+    <section id="detail" class="detail" aria-label="Выбранный контроль" hidden>
+      <div class="detail-head">
+        <div><h2 id="case-title"></h2><p id="case-subtitle" class="sub"></p></div>
+        <div class="actions">
+          <button type="button" id="previous" aria-label="Предыдущий случай">←</button>
+          <span id="position" class="position" aria-live="polite"></span>
+          <button type="button" id="next" aria-label="Следующий случай">→</button>
+        </div>
+      </div>
+      <div class="legend" role="group" aria-label="Показываемые рамки и подсветка">
+        <label class="key"><input id="show-reference" type="checkbox" checked><span class="swatch reference" aria-hidden="true"></span>OCR-эталон</label>
+        <label class="key"><input id="show-clipped" type="checkbox" checked><span class="swatch clip" aria-hidden="true"></span>Обрезанная рамка</label>
+        <label class="key"><input id="show-omitted" type="checkbox" checked><span class="swatch omitted" aria-hidden="true"></span>Слова целиком вне рамки</label>
+      </div>
+      <label class="crop-control"><input id="only-box" type="checkbox"> Показать только текст внутри синей рамки</label>
+      <div class="visual"><svg id="source-view" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Исходная страница SDS с рамками"></svg></div>
+      <p id="quote" class="quote"></p>
+      <p class="omitted-line">За рамкой целиком: <span id="omitted"></span></p>
+      <div class="metrics">
+        <div class="metric"><b id="coverage"></b><small>Coverage по OCR-эталону</small></div>
+        <div class="metric"><b id="iou"></b><small>IoU по OCR-эталону</small></div>
+        <div class="metric"><b id="result"></b><small>OCR · coverage ≥ 80%, IoU ≥ 0,5</small></div>
+      </div>
+      <div id="criteria" class="criteria" aria-label="Результаты других критериев"></div>
+      <details><summary>Идентификатор фрагмента в EXP-09</summary><code id="region-id"></code></details>
+    </section>
+    <div id="empty" class="detail empty" hidden>Нет случаев для этих фильтров.</div>
+  </div>
+  <footer>Показаны сохранённые контрольные обрезания EXP-09. Вердикты относятся к bbox. Стрелки ← и → переключают случаи.</footer>
+</main>
+<script id="clipping-data" type="application/json">@@CLIPPING_DATA@@</script>
+<script>
+"use strict";
+const data = JSON.parse(document.getElementById("clipping-data").textContent);
+const $ = id => document.getElementById(id);
+const svgNS = "http://www.w3.org/2000/svg";
+const outcomeButtons = [...document.querySelectorAll("[data-outcome]")];
+let outcome = "all";
+let filtered = [];
+let selectedId = new URLSearchParams(location.hash.slice(1)).get("case");
+if (!data.cases.some(item => item.id === selectedId)) {
+  selectedId = data.cases.find(item => {
+    const region = data.regions[item.region];
+    return region.document === "sds_07.pdf" && region.fields.includes("flash_point") && item.side === "right";
+  })?.id ?? data.cases[0].id;
+}
+for (const key of ["all", "pass", "fail"]) {
+  const countKey = {all: "total", pass: "accepted", fail: "rejected"}[key];
+  $(key + "-count").textContent = data.counts[countKey];
+}
+const documents = [...new Set(Object.values(data.regions).map(region => region.document))].sort();
+for (const name of documents) $("document-filter").append(new Option(name, name));
+
+function svgElement(tag, attributes) {
+  const element = document.createElementNS(svgNS, tag);
+  for (const [name, value] of Object.entries(attributes)) element.setAttribute(name, String(value));
+  return element;
+}
+
+function drawSource(item, region) {
+  const svg = $("source-view");
+  svg.replaceChildren();
+  svg.setAttribute("viewBox", "0 0 " + region.width + " " + region.height);
+  const [left, top, right, bottom] = region.window;
+  function rect(box, style) {
+    return svgElement("rect", {
+      x: (box[0] - left) * region.width / (right - left),
+      y: (box[1] - top) * region.height / (bottom - top),
+      width: (box[2] - box[0]) * region.width / (right - left),
+      height: (box[3] - box[1]) * region.height / (bottom - top),
+      ...style,
+    });
+  }
+  const source = svgElement("image", {href: region.image, x: 0, y: 0, width: region.width, height: region.height});
+  if ($("only-box").checked) {
+    const clip = svgElement("clipPath", {id: "citation-window"});
+    clip.append(rect(item.box, {}));
+    const defs = svgElement("defs", {});
+    defs.append(clip);
+    svg.append(defs);
+    source.setAttribute("clip-path", "url(#citation-window)");
+  }
+  svg.append(source);
+  if ($("show-omitted").checked) {
+    for (const token of item.omitted) {
+      svg.append(rect(token.box, {
+        "data-overlay": "omitted", fill: "#f8ae44", "fill-opacity": .30,
+        stroke: "#b86c25", "stroke-width": 1, "vector-effect": "non-scaling-stroke",
+      }));
+    }
+  }
+  const outline = {fill: "none", "vector-effect": "non-scaling-stroke"};
+  if ($("show-reference").checked) {
+    svg.append(rect(region.reference, {
+      ...outline, "data-overlay": "reference", stroke: "#168154",
+      "stroke-width": 2, "stroke-dasharray": "6 3",
+    }));
+  }
+  if ($("show-clipped").checked) {
+    svg.append(rect(item.box, {
+      ...outline, "data-overlay": "clipped", stroke: "#155fc8", "stroke-width": 2,
+    }));
+  }
+  svg.setAttribute("aria-label", region.document + ", страница " + region.page + ". За рамкой: " + item.omitted.map(token => token.text).join(", "));
+}
+
+function renderDetail() {
+  const index = filtered.findIndex(item => item.id === selectedId);
+  const item = filtered[index];
+  $("detail").hidden = !item;
+  $("empty").hidden = Boolean(item);
+  if (!item) return;
+  const region = data.regions[item.region];
+  $("case-title").textContent = region.document + " · стр. " + region.page;
+  $("case-subtitle").textContent = region.fields.join(", ") + " · обрезание " + (item.side === "left" ? "слева" : "справа") + " · " + item.id;
+  $("position").textContent = (index + 1) + " / " + filtered.length;
+  $("previous").disabled = index === 0;
+  $("next").disabled = index === filtered.length - 1;
+  $("quote").textContent = region.text;
+  $("omitted").textContent = item.omitted.map(token => token.text).join(" · ");
+  $("coverage").textContent = (item.coverage * 100).toLocaleString("ru", {minimumFractionDigits: 1, maximumFractionDigits: 1}) + "%";
+  $("iou").textContent = item.iou.toLocaleString("ru", {minimumFractionDigits: 3, maximumFractionDigits: 3});
+  $("result").textContent = item.criteria.ocr_strict ? "Прошла" : "Отклонена";
+  $("region-id").textContent = item.region;
+  $("criteria").replaceChildren();
+  for (const [key, label] of [
+    ["native_strict", "Native · исходные пороги"],
+    ["native_relaxed", "Native · coverage ≥ 50%"],
+    ["ocr_token_guard", "OCR · проверка каждого слова"],
+  ]) {
+    const passed = item.criteria[key];
+    const badge = document.createElement("span");
+    badge.className = "verdict " + (passed ? "pass" : "fail");
+    badge.textContent = label + " · " + (passed ? "pass" : "fail");
+    $("criteria").append(badge);
+  }
+  drawSource(item, region);
+  try {
+    history.replaceState(null, "", "#case=" + encodeURIComponent(selectedId));
+  } catch {
+    // The viewer remains usable when a local preview restricts URL updates.
+  }
+}
+
+function scrollActiveIntoList() {
+  const list = $("case-list");
+  const active = list.querySelector("[aria-pressed=true]");
+  if (!active) return;
+  const panel = list.getBoundingClientRect();
+  const button = active.getBoundingClientRect();
+  if (button.top < panel.top || button.bottom > panel.bottom) {
+    list.scrollTop += button.top - panel.top;
+  }
+}
+
+function renderList() {
+  const list = $("case-list");
+  const oldScroll = list.scrollTop;
+  list.replaceChildren();
+  for (const item of filtered) {
+    const region = data.regions[item.region];
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "case-item";
+    button.dataset.case = item.id;
+    button.setAttribute("aria-pressed", String(item.id === selectedId));
+    const label = document.createElement("span");
+    label.className = "label";
+    label.textContent = region.document + " · p" + region.page;
+    const sub = document.createElement("span");
+    sub.className = "subtitle";
+    sub.textContent = region.fields.join(", ") + " · " + (item.side === "left" ? "слева" : "справа");
+    const status = document.createElement("span");
+    status.className = "status " + (item.criteria.ocr_strict ? "pass" : "fail");
+    status.textContent = item.criteria.ocr_strict ? "OCR pass" : "OCR fail";
+    button.append(label, sub, status);
+    list.append(button);
+  }
+  list.scrollTop = oldScroll;
+  scrollActiveIntoList();
+  $("list-summary").textContent = "Показано " + filtered.length + " из " + data.counts.total;
+}
+
+function selectCase(id, scrollToSelection = false) {
+  selectedId = id;
+  for (const button of $("case-list").querySelectorAll(".case-item")) {
+    button.setAttribute("aria-pressed", String(button.dataset.case === id));
+  }
+  if (scrollToSelection) scrollActiveIntoList();
+  renderDetail();
+}
+
+function applyFilters() {
+  const doc = $("document-filter").value;
+  const side = $("side-filter").value;
+  const words = $("search").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  filtered = data.cases.filter(item => {
+    const region = data.regions[item.region];
+    const searchable = [region.document, region.text, ...region.fields].join(" ").toLowerCase();
+    return (!doc || region.document === doc)
+      && (!side || item.side === side)
+      && (outcome === "all" || (outcome === "pass") === item.criteria.ocr_strict)
+      && words.every(word => searchable.includes(word));
+  });
+  if (!filtered.some(item => item.id === selectedId)) selectedId = filtered[0]?.id ?? null;
+  renderList();
+  renderDetail();
+}
+
+function move(step) {
+  const index = filtered.findIndex(item => item.id === selectedId);
+  const next = filtered[index + step];
+  if (index >= 0 && next) selectCase(next.id, true);
+}
+$("case-list").addEventListener("click", event => {
+  const item = event.target.closest("[data-case]");
+  if (item) selectCase(item.dataset.case);
+});
+for (const button of outcomeButtons) {
+  button.addEventListener("click", () => {
+    outcome = button.dataset.outcome;
+    for (const option of outcomeButtons) option.setAttribute("aria-pressed", String(option === button));
+    applyFilters();
+  });
+}
+for (const id of ["document-filter", "side-filter"]) $(id).addEventListener("change", applyFilters);
+$("search").addEventListener("input", applyFilters);
+for (const id of ["show-reference", "show-clipped", "show-omitted", "only-box"]) {
+  $(id).addEventListener("change", renderDetail);
+}
+$("previous").addEventListener("click", () => move(-1));
+$("next").addEventListener("click", () => move(1));
+document.addEventListener("keydown", event => {
+  if (event.target.closest("input, select, button, textarea") || event.altKey || event.metaKey || event.ctrlKey) return;
+  if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+    event.preventDefault();
+    move(event.key === "ArrowLeft" ? -1 : 1);
+  }
+});
+applyFilters();
+</script>
+</body>
+</html>

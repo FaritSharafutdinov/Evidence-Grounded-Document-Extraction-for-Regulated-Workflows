@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EXP-09 · Контрольные случаи</title>
+<style>
+:root { color-scheme: light; --ink:#172a37; --muted:#506671; --paper:#f1f5f7; --line:#d8e2e8; --blue:#155fc8; --green:#168154; }
+* { box-sizing:border-box; }
+[hidden] { display:none !important; }
+body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.55 system-ui,sans-serif; }
+.wrap { width:min(1380px,100%); margin:auto; padding:0 24px; }
+header { background:#183547; color:white; padding:23px 0; }
+header p { margin:6px 0 0; color:#d9eaf2; }
+.eyebrow { color:#b9d9e9; font-weight:700; font-size:12px; letter-spacing:.12em; }
+h1 { margin:4px 0 0; font-size:clamp(26px,4vw,39px); line-height:1.17; letter-spacing:-.025em; }
+h2 { font-size:clamp(19px,3vw,25px); line-height:1.2; margin:0; }
+h3 { font-size:15px; margin:0 0 8px; }
+main { padding-top:17px !important; padding-bottom:36px !important; }
+nav,.toolbar,.badges,.legend { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+button, select, input { font:inherit; color:inherit; }
+button, select, input[type=search] { border:1px solid var(--line); border-radius:7px; background:white; min-height:35px; padding:5px 10px; }
+button { cursor:pointer; }
+button[aria-pressed=true] { border-color:#426679; background:#e5eff5; box-shadow:inset 0 -2px #426679; }
+button:disabled { opacity:.47; cursor:default; }
+button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible { outline:2px solid var(--blue); outline-offset:2px; }
+a { color:#1757a4; }
+.section-note { margin:12px 0 8px; color:var(--muted); }
+.table-wrap { overflow:auto; background:white; border:1px solid var(--line); border-radius:8px; margin:0 0 15px; }
+table { width:100%; border-collapse:collapse; font-size:13px; }
+th,td { padding:7px 10px; text-align:left; border-bottom:1px solid var(--line); }
+th { background:#f5f8fa; }
+tr:last-child td { border-bottom:0; }
+.summary th:nth-child(n+2), .summary td:nth-child(n+2) { text-align:right; width:88px; font-variant-numeric:tabular-nums; }
+.toolbar { margin:0 0 11px; align-items:end; }
+.toolbar label { display:grid; gap:2px; font-size:12px; font-weight:650; }
+.toolbar label:last-child { flex:1 1 200px; }
+.workspace { display:grid; grid-template-columns:220px minmax(0,1fr); gap:12px; align-items:start; }
+.panel { background:white; border:1px solid var(--line); border-radius:9px; min-width:0; }
+.list-heading { border-bottom:1px solid var(--line); padding:8px 11px; font-size:13px; font-weight:650; }
+.case-list { max-height:min(60vh,630px); overflow:auto; padding:5px; display:grid; grid-template-columns:minmax(0,1fr); gap:4px; }
+.case-item { width:100%; min-width:0; text-align:left; border-color:transparent; padding:5px 8px; }
+.case-item span,.case-item small { display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.case-item span { font-size:13px; font-weight:650; }
+.case-item small { color:var(--muted); font-size:12px; }
+.detail { padding:16px; }
+.detail-head { display:flex; align-items:start; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+.sub { margin:4px 0 0; color:var(--muted); font-size:13px; overflow-wrap:anywhere; }
+.position { min-width:63px; text-align:center; font-variant-numeric:tabular-nums; color:var(--muted); }
+.legend { margin:11px 0 8px; font-size:12px; }
+.legend label { display:inline-flex; align-items:center; gap:5px; cursor:pointer; }
+.swatch { width:15px; height:10px; border:2px solid; }
+.swatch.gold { border-color:var(--green); border-style:dashed; }
+.swatch.pred { border-color:var(--blue); }
+.visual { border:1px solid var(--line); border-radius:7px; overflow:auto; max-height:53vh; background:white; }
+.source { display:block; width:100%; height:auto; }
+.crop-header { border-bottom:1px solid var(--line); }
+.two { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:12px 0; }
+.card { padding:12px; border:1px solid var(--line); border-radius:8px; min-width:0; }
+.quote { white-space:pre-wrap; overflow-wrap:anywhere; background:#f4f7f9; border-left:3px solid var(--line); padding:8px 10px; margin:6px 0; }
+.badges { margin:10px 0; }
+.badge { font-size:12px; padding:3px 7px; border-radius:5px; background:#edf2f5; }
+.badge.pass { background:#e8f3ef; color:#245b45; }
+.badge.fail { background:#faeee4; color:#784310; }
+.badge.unresolved { background:#f3edf9; color:#654681; }
+.metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:7px; margin:10px 0; }
+.metric { border:1px solid var(--line); border-radius:6px; padding:7px 9px; }
+.metric b { font-size:19px; display:block; font-variant-numeric:tabular-nums; }
+.metric small { color:var(--muted); font-size:12px; }
+details { margin-top:12px; color:var(--muted); font-size:13px; overflow-wrap:anywhere; }
+summary { cursor:pointer; }
+footer { color:var(--muted); font-size:12px; margin-top:12px; }
+@media(max-width:820px) {
+  .wrap { padding-left:13px; padding-right:13px; }
+  .workspace { grid-template-columns:1fr; }
+  .case-list { max-height:145px; grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:535px) {
+  .two { grid-template-columns:1fr; }
+  .detail { padding:10px; }
+  .metric b { font-size:16px; }
+  .summary th:nth-child(n+2), .summary td:nth-child(n+2) { width:auto; }
+  th,td { padding:5px 7px; }
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="eyebrow">EXP-09 · DEV</div>
+  <h1>Контрольные случаи</h1>
+  <p>Исходные страницы, изменения в цитатах и результаты каждой проверки.</p>
+</div></header>
+<main class="wrap">
+  <nav aria-label="Тип контроля">
+    <button type="button" data-kind="negation">Удаление отрицания <b id="n-negation"></b></button>
+    <button type="button" data-kind="owner">Part A / Part B <b id="n-owner"></b></button>
+    <button type="button" data-kind="oversized">Большие рамки <b id="n-oversized"></b></button>
+    <button type="button" data-kind="clip">Обрезания <b id="n-clip"></b></button>
+  </nav>
+  <p class="section-note" id="section-note"></p>
+  <div class="table-wrap">
+    <table class="summary" aria-label="Итоги текущего типа контроля">
+      <thead><tr><th scope="col">Проверка</th><th scope="col">Pass</th><th scope="col">Fail</th><th scope="col">Unresolved</th></tr></thead>
+      <tbody id="summary"></tbody>
+    </table>
+  </div>
+  <section id="clip-link" class="panel detail" hidden>
+    <a href="exp09_clipping_viewer_20261106.html">Открыть все 208 обрезаний с рамками</a>
+  </section>
+  <section id="browse">
+    <div class="toolbar">
+      <label>Документ <select id="document-filter"><option value="">Все документы</option></select></label>
+      <label>Поле или текст <input id="search" type="search" placeholder="Например, flash_point"></label>
+    </div>
+    <div class="workspace">
+      <aside class="panel" aria-label="Список контролей">
+        <div class="list-heading" id="list-count" aria-live="polite"></div>
+        <div id="cases" class="case-list"></div>
+      </aside>
+      <section class="panel detail" id="detail" hidden>
+        <div class="detail-head">
+          <div><h2 id="case-title"></h2><p id="case-subtitle" class="sub"></p></div>
+          <div class="toolbar">
+            <button type="button" id="previous" aria-label="Предыдущий случай">←</button>
+            <span class="position" id="position" aria-live="polite"></span>
+            <button type="button" id="next" aria-label="Следующий случай">→</button>
+          </div>
+        </div>
+        <div class="legend" role="group" aria-label="Показываемые рамки">
+          <label id="reference-control"><input type="checkbox" id="show-reference" checked><span class="swatch gold" aria-hidden="true"></span>OCR-эталон</label>
+          <label><input type="checkbox" id="show-box" checked><span class="swatch pred" aria-hidden="true"></span>Рамка цитаты</label>
+        </div>
+        <div id="content"></div>
+      </section>
+      <div class="panel detail" id="empty" hidden>Нет случаев для этих фильтров.</div>
+    </div>
+  </section>
+  <footer>Статистика относится к сохранённым контролям EXP-09. Все фрагменты страниц встроены.</footer>
+</main>
+<script id="controls-data" type="application/json">@@CONTROLS_DATA@@</script>
+<script>
+"use strict";
+const data = JSON.parse(document.getElementById("controls-data").textContent);
+const $ = id => document.getElementById(id);
+const tabs = [...document.querySelectorAll("[data-kind]")];
+const descriptions = {
+  negation: "В исходной цитате удалили одно отрицание. Рамка и страница остались прежними.",
+  owner: "Две пары подменяют компонент, ещё две цитируют нужный. Результаты показаны для вопроса о конкретном компоненте и для текущего gold комплекта.",
+  oversized: "Рамка охватывает эталон и большую лишнюю область. Coverage может быть 100%, даже если IoU ниже порога.",
+  clip: "Из рамки исключили целое слово с одного края. В отдельном просмотрщике видны исходная строка и обрезание.",
+};
+const hash = new URLSearchParams(location.hash.slice(1));
+let kind = "negation";
+let selectedId = "";
+let filtered = [];
+
+function element(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+function svgElement(tag, attributes) {
+  const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, String(value));
+  return node;
+}
+function sourceView(key, overlays = []) {
+  const crop = data.crops[key];
+  const svg = svgElement("svg", {
+    viewBox: "0 0 " + crop.width + " " + crop.height, class: "source", role: "img",
+    "aria-label": crop.document + ", страница " + crop.page,
+  });
+  svg.append(svgElement("image", {href: crop.image, width: crop.width, height: crop.height}));
+  const [x0, y0, x1, y1] = crop.window;
+  for (const [role, box] of overlays) {
+    if (!$(role === "reference" ? "show-reference" : "show-box").checked) continue;
+    const style = role === "reference" ? {stroke: "#168154", "stroke-dasharray": "6 3"} : {stroke: "#155fc8"};
+    svg.append(svgElement("rect", {
+      x: (box[0] - x0) * crop.width / (x1 - x0),
+      y: (box[1] - y0) * crop.height / (y1 - y0),
+      width: (box[2] - box[0]) * crop.width / (x1 - x0),
+      height: (box[3] - box[1]) * crop.height / (y1 - y0),
+      fill: "none", "stroke-width": 2, "vector-effect": "non-scaling-stroke",
+      "data-overlay": role, ...style,
+    }));
+  }
+  return svg;
+}
+function status(value) {
+  if (value === true || value === "satisfied" || value === "n/a") return "pass";
+  if (value === false || value === "violated" || value === "undecidable") return "fail";
+  return "unresolved";
+}
+function badges(items) {
+  const group = element("div", undefined, "badges");
+  for (const [label, value] of items) {
+    const verdict = status(value);
+    group.append(element("span", label + " · " + verdict, "badge " + verdict));
+  }
+  return group;
+}
+function quoteCard(title, quote) {
+  const card = element("div", undefined, "card");
+  card.append(element("h3", title), element("p", quote, "quote"));
+  return card;
+}
+function metric(label, value) {
+  const block = element("div", undefined, "metric");
+  block.append(element("b", value), element("small", label));
+  return block;
+}
+function renderNegation(item, content) {
+  const visual = element("div", undefined, "visual");
+  visual.append(sourceView(item.image, [["box", item.box]]));
+  const quotes = element("div", undefined, "two");
+  quotes.append(quoteCard("Текст исходной цитаты", item.original_text),
+                quoteCard("После удаления «" + item.removed + "»", item.altered_text));
+  content.append(visual, quotes, badges([
+    ["BBox", item.axes.bbox], ["Span", item.axes.span], ["Verbatim", item.verbatim],
+    ["Support", item.axes.support], ["Joint", item.joint],
+  ]));
+  const reason = item.support_note === "citation is not verbatim"
+    ? "Изменённая фраза не найдена в тексте страницы." : item.support_note;
+  content.append(element("p", reason, "sub"));
+}
+function ownerCard(owner, role, caption) {
+  const part = data.parts[owner];
+  const card = element("div", undefined, "card");
+  card.append(element("h3", caption + " · " + owner + " · стр. " + part.page));
+  const visual = element("div", undefined, "visual");
+  const header = sourceView(part.header_image);
+  header.classList.add("crop-header");
+  visual.append(header, sourceView(part.line_image, [[role, part.box]]));
+  card.append(visual);
+  return card;
+}
+function renderOwner(item, content) {
+  const parts = element("div", undefined, "two");
+  parts.append(ownerCard(item.requested_owner, "reference", "Запрошенный компонент"),
+               ownerCard(item.cited_owner, "box", "Процитированный компонент"));
+  content.append(parts, element("p", item.text, "quote"), badges([
+    ["Value", item.scoped_axes.value], ["Support", item.scoped_axes.support],
+    ["Page для нужного компонента", item.scoped_axes.page],
+    ["BBox для нужного компонента", item.scoped_axes.bbox],
+    ["Joint для нужного компонента", item.scoped_joint],
+    ["Joint по gold комплекта", item.current_kit_gold_joint],
+  ]));
+}
+function renderOversized(item, content) {
+  const visual = element("div", undefined, "visual");
+  visual.append(sourceView(item.image, [["reference", item.reference], ["box", item.box]]));
+  const scores = element("div", undefined, "metrics");
+  const metrics = item.metrics.ocr;
+  scores.append(
+    metric("Coverage по OCR-эталону", (metrics.coverage * 100).toLocaleString("ru", {maximumFractionDigits:1}) + "%"),
+    metric("IoU по OCR-эталону", metrics.iou.toLocaleString("ru", {minimumFractionDigits:3, maximumFractionDigits:3})),
+    metric("Площадь рамки / площадь эталона", metrics.area_ratio.toLocaleString("ru", {maximumFractionDigits:1}) + "×"),
+  );
+  content.append(visual, element("p", item.text, "quote"), scores, badges([
+    ["Native · исходные пороги", item.criteria.native_strict],
+    ["Native · coverage ≥ 50%", item.criteria.native_relaxed],
+    ["OCR · coverage ≥ 80%, IoU ≥ 0,5", item.criteria.ocr_strict],
+    ["OCR · проверка каждого слова", item.criteria.ocr_token_guard],
+  ]));
+}
+function renderDetail() {
+  const index = filtered.findIndex(item => item.id === selectedId);
+  const item = filtered[index];
+  $("detail").hidden = !item;
+  $("empty").hidden = Boolean(item);
+  if (!item) return;
+  $("reference-control").hidden = kind === "negation";
+  $("previous").disabled = index === 0;
+  $("next").disabled = index === filtered.length - 1;
+  $("position").textContent = (index + 1) + " / " + filtered.length;
+  $("case-title").textContent = item.document + " · стр. " + item.page;
+  $("case-subtitle").textContent = (kind === "owner"
+    ? item.requested_owner + " ← " + item.cited_owner + (item.expected ? " · правильный компонент" : " · подмена")
+    : (item.fields ?? [item.field]).join(", ")) + " · " + item.id;
+  const content = $("content");
+  content.replaceChildren();
+  if (kind === "negation") renderNegation(item, content);
+  if (kind === "owner") renderOwner(item, content);
+  if (kind === "oversized") renderOversized(item, content);
+}
+function updateUrl() {
+  try {
+    history.replaceState(null, "", "#type=" + kind + (selectedId ? "&case=" + selectedId : ""));
+  } catch {
+    // A local preview may restrict URL updates.
+  }
+}
+function select(id, scroll = false) {
+  selectedId = id;
+  for (const button of $("cases").querySelectorAll("[data-case]")) {
+    button.setAttribute("aria-pressed", String(button.dataset.case === id));
+  }
+  if (scroll) {
+    const list = $("cases");
+    const active = list.querySelector("[aria-pressed=true]");
+    if (active) {
+      const panel = list.getBoundingClientRect();
+      const bounds = active.getBoundingClientRect();
+      if (bounds.top < panel.top || bounds.bottom > panel.bottom) list.scrollTop += bounds.top - panel.top;
+    }
+  }
+  renderDetail();
+  updateUrl();
+}
+function filter() {
+  const doc = $("document-filter").value;
+  const query = $("search").value.toLowerCase().trim();
+  filtered = data.cases[kind].filter(item => {
+    const text = [item.document, item.field, ...(item.fields ?? []), item.text, item.original_text,
+      item.requested_owner, item.cited_owner].filter(Boolean).join(" ").toLowerCase();
+    return (!doc || item.document === doc) && text.includes(query);
+  });
+  const list = $("cases");
+  list.replaceChildren();
+  for (const item of filtered) {
+    const button = element("button", undefined, "case-item");
+    button.type = "button";
+    button.dataset.case = item.id;
+    const title = kind === "owner" ? item.requested_owner + " ← " + item.cited_owner : item.document + " · p" + item.page;
+    const sub = kind === "owner" ? (item.expected ? "Правильный компонент" : "Подмена")
+      : (item.fields ?? [item.field]).join(", ");
+    button.append(element("span", title), element("small", sub));
+    list.append(button);
+  }
+  $("list-count").textContent = "Показано " + filtered.length + " из " + data.counts[kind];
+  const next = filtered.some(item => item.id === selectedId) ? selectedId : filtered[0]?.id;
+  select(next ?? "", true);
+}
+function setKind(next, id = "") {
+  kind = next;
+  selectedId = id;
+  for (const tab of tabs) tab.setAttribute("aria-pressed", String(tab.dataset.kind === kind));
+  $("section-note").textContent = descriptions[kind];
+  $("summary").replaceChildren();
+  for (const [label, counts] of data.stats[kind]) {
+    const row = element("tr");
+    row.append(element("td", label), element("td", counts.pass), element("td", counts.fail), element("td", counts.unresolved));
+    $("summary").append(row);
+  }
+  $("clip-link").hidden = kind !== "clip";
+  $("browse").hidden = kind === "clip";
+  if (kind === "clip") {
+    updateUrl();
+    return;
+  }
+  const docs = [...new Set(data.cases[kind].map(item => item.document))].sort();
+  $("document-filter").replaceChildren(new Option("Все документы", ""), ...docs.map(name => new Option(name, name)));
+  $("search").value = "";
+  $("cases").scrollTop = 0;
+  if (!selectedId && kind === "negation") {
+    selectedId = data.cases.negation.find(item => item.document === "sds_07.pdf" && item.field === "flash_point")?.id;
+  }
+  if (!selectedId && kind === "owner") {
+    selectedId = data.cases.owner.find(item => !item.expected)?.id;
+  }
+  filter();
+}
+function move(step) {
+  const index = filtered.findIndex(item => item.id === selectedId);
+  if (index >= 0 && filtered[index + step]) select(filtered[index + step].id, true);
+}
+for (const tab of tabs) {
+  $("n-" + tab.dataset.kind).textContent = data.counts[tab.dataset.kind];
+  tab.addEventListener("click", () => setKind(tab.dataset.kind));
+}
+$("cases").addEventListener("click", event => {
+  const button = event.target.closest("[data-case]");
+  if (button) select(button.dataset.case);
+});
+$("document-filter").addEventListener("change", filter);
+$("search").addEventListener("input", filter);
+$("show-reference").addEventListener("change", renderDetail);
+$("show-box").addEventListener("change", renderDetail);
+$("previous").addEventListener("click", () => move(-1));
+$("next").addEventListener("click", () => move(1));
+const requestedKind = hash.get("type");
+setKind(tabs.some(tab => tab.dataset.kind === requestedKind) ? requestedKind : "negation", hash.get("case") ?? "");
+</script>
+</body>
+</html>

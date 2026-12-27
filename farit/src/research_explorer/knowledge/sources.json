@@ -1,0 +1,1222 @@
+{
+  "reagent-continuation-same-reference": {
+    "title": "Эталонный вердикт и разбор источника",
+    "path": "farit/experiments/EXP-12-frozen-verifier-transfer/reference.json",
+    "caseId": "REAGENT-continuation-same",
+    "record": {
+      "case_id": "REAGENT-continuation-same"
+    }
+  },
+  "reagent-continuation-same-unconstrained": {
+    "title": "Сырой ответ исходного Qwen3.5 2B",
+    "path": "farit/logs/TASK-052/qwen35_2b/responses/REAGENT-continuation-same.json",
+    "caseId": "REAGENT-continuation-same",
+    "select": [
+      "raw_text"
+    ]
+  },
+  "reagent-continuation-same-compact": {
+    "title": "Сырой ответ Qwen3.5 2B с компактным JSON",
+    "path": "farit/logs/TASK-056/responses/REAGENT-continuation-same.json",
+    "caseId": "REAGENT-continuation-same",
+    "select": [
+      "raw_text"
+    ]
+  },
+  "reagent-continuation-swap-reference": {
+    "title": "Эталонный вердикт и разбор источника",
+    "path": "farit/experiments/EXP-12-frozen-verifier-transfer/reference.json",
+    "caseId": "REAGENT-continuation-swap",
+    "record": {
+      "case_id": "REAGENT-continuation-swap"
+    }
+  },
+  "reagent-continuation-swap-unconstrained": {
+    "title": "Сырой ответ исходного Qwen3.5 2B",
+    "path": "farit/logs/TASK-052/qwen35_2b/responses/REAGENT-continuation-swap.json",
+    "caseId": "REAGENT-continuation-swap",
+    "select": [
+      "raw_text"
+    ]
+  },
+  "reagent-continuation-swap-compact": {
+    "title": "Сырой ответ Qwen3.5 2B с компактным JSON",
+    "path": "farit/logs/TASK-056/responses/REAGENT-continuation-swap.json",
+    "caseId": "REAGENT-continuation-swap",
+    "select": [
+      "raw_text"
+    ]
+  },
+  "reagent-tail-same-reference": {
+    "title": "Эталонный вердикт и разбор источника",
+    "path": "farit/experiments/EXP-12-frozen-verifier-transfer/reference.json",
+    "caseId": "REAGENT-tail-same",
+    "record": {
+      "case_id": "REAGENT-tail-same"
+    }
+  },
+  "reagent-tail-same-unconstrained": {
+    "title": "Сырой ответ исходного Qwen3.5 2B",
+    "path": "farit/logs/TASK-052/qwen35_2b/responses/REAGENT-tail-same.json",
+    "caseId": "REAGENT-tail-same",
+    "select": [
+      "raw_text"
+    ]
+  },
+  "reagent-tail-same-compact": {
+    "title": "Сырой ответ Qwen3.5 2B с компактным JSON",
+    "path": "farit/logs/TASK-056/responses/REAGENT-tail-same.json",
+    "caseId": "REAGENT-tail-same",
+    "select": [
+      "raw_text"
+    ]
+  },
+  "reagent-tail-swap-reference": {
+    "title": "Эталонный вердикт и разбор источника",
+    "path": "farit/experiments/EXP-12-frozen-verifier-transfer/reference.json",
+    "caseId": "REAGENT-tail-swap",
+    "record": {
+      "case_id": "REAGENT-tail-swap"
+    }
+  },
+  "reagent-tail-swap-unconstrained": {
+    "title": "Сырой ответ исходного Qwen3.5 2B",
+    "path": "farit/logs/TASK-052/qwen35_2b/responses/REAGENT-tail-swap.json",
+    "caseId": "REAGENT-tail-swap",
+    "select": [
+      "raw_text"
+    ]
+  },
+  "reagent-tail-swap-compact": {
+    "title": "Сырой ответ Qwen3.5 2B с компактным JSON",
+    "path": "farit/logs/TASK-056/responses/REAGENT-tail-swap.json",
+    "caseId": "REAGENT-tail-swap",
+    "select": [
+      "raw_text"
+    ]
+  },
+  "progress": {
+    "title": "Исходная постановка и базовые методы",
+    "path": "farit/PROGRESS.md",
+    "anchor": "1-research-question"
+  },
+  "sprint": {
+    "title": "Рабочий статус и журнал итераций",
+    "path": "farit/SPRINT.md"
+  },
+  "steering-oct19": {
+    "title": "Письмо профессора от 19 октября",
+    "path": "farit/steering/2026-10-19-note.md"
+  },
+  "steering-oct30": {
+    "title": "Письмо профессора от 30 октября",
+    "path": "farit/steering/2026-10-30-note.md"
+  },
+  "steering-nov05": {
+    "title": "Приоритеты и состояние работ от 5 ноября",
+    "path": "farit/steering/2026-11-05-note.md"
+  },
+  "pivot": {
+    "title": "DEC‑002 · Смена направления",
+    "path": "farit/decisions/DEC-002-direction-pivot.md"
+  },
+  "dec006": {
+    "title": "DEC‑006 · Принадлежность доказательства",
+    "path": "farit/decisions/DEC-006-evidence-ownership-product-vs-component.md"
+  },
+  "dec008": {
+    "title": "DEC‑008 · Выбор внешних датасетов",
+    "path": "farit/decisions/DEC-008-external-dataset-scope.md"
+  },
+  "dec009": {
+    "title": "DEC‑009 · Разметка и политика оценки",
+    "path": "farit/decisions/DEC-009-sds-review-and-evaluation-policy.md"
+  },
+  "budget": {
+    "title": "Оценка при бюджете чтения",
+    "path": "farit/results/budget_curves.md"
+  },
+  "canonical": {
+    "title": "EXP‑06 · Канонический прогон",
+    "path": "farit/experiments/EXP-06-canonical-hub-rerun/README.md"
+  },
+  "s4-report": {
+    "title": "S4 · Сводка сравнения извлечения",
+    "path": "farit/results/s4_battery_goldv13.md"
+  },
+  "s5": {
+    "title": "Разбор нерешённых кейсов S5",
+    "path": "farit/results/s5_unresolved_12_manual_review_20261029.md"
+  },
+  "cost": {
+    "title": "Учёт вычислительных затрат",
+    "path": "farit/results/cost_accounting.md"
+  },
+  "exp07": {
+    "title": "EXP‑07 · Протокол локальной пробы TAC",
+    "path": "farit/experiments/EXP-07-tac-scope-dev-smoke/README.md"
+  },
+  "exp09": {
+    "title": "EXP‑09 · Протокол и результаты",
+    "path": "farit/experiments/EXP-09-bbox-negative-controls/README.md"
+  },
+  "exp10": {
+    "title": "EXP‑10 · Граничные контроли",
+    "path": "farit/experiments/EXP-10-boundary-and-owner-controls/README.md"
+  },
+  "exp11": {
+    "title": "EXP‑11 · Протокол и результаты",
+    "path": "farit/experiments/EXP-11-sds-semantic-verification/README.md"
+  },
+  "exp12": {
+    "title": "EXP‑12 · Протокол и результаты",
+    "path": "farit/experiments/EXP-12-frozen-verifier-transfer/README.md"
+  },
+  "exp12-cases": {
+    "title": "Разбор кейсов EXP‑12",
+    "path": "farit/experiments/EXP-12-frozen-verifier-transfer/case_results.md"
+  },
+  "exp12-reagent": {
+    "title": "Разбор контрольной пары",
+    "path": "farit/experiments/EXP-12-frozen-verifier-transfer/case_results.md",
+    "anchor": "reagent-continuation-same"
+  },
+  "exp12-cas": {
+    "title": "Сверка сохранённого CAS с документом",
+    "path": "farit/experiments/EXP-12-frozen-verifier-transfer/case_results.md",
+    "anchor": "cas-saved"
+  },
+  "exp13": {
+    "title": "EXP‑13 · Сравнение и затраты",
+    "path": "farit/experiments/EXP-13-verifier-comparison-closeout/README.md"
+  },
+  "exp14": {
+    "title": "EXP‑14 · Формат и результаты",
+    "path": "farit/experiments/EXP-14-qwen35-json-constraint/README.md"
+  },
+  "review": {
+    "title": "Пакет ревью разметки и ответов",
+    "path": "farit/results/sds_accepted_review_20261107/README.md"
+  },
+  "external": {
+    "title": "Материалы по двум внешним постановкам",
+    "path": "farit/results/share_20261103/tac_conditionalqa_research_note.html"
+  },
+  "tac-smoke": {
+    "title": "Отчёт локальной пробы TAC",
+    "path": "farit/results/tac_local_smoke_20261101.md"
+  },
+  "conditional": {
+    "title": "Структура примера ConditionalQA",
+    "path": "farit/results/conditionalqa_pipeline_example_dev141_20261103/README.md"
+  },
+  "bm25": {
+    "title": "Результаты BM25",
+    "path": "farit/results/bm25_baseline_goldv13.json"
+  },
+  "dense": {
+    "title": "Результаты dense retrieval",
+    "path": "farit/results/dense_baseline_goldv13.json"
+  },
+  "s4-m4": {
+    "title": "Метрики M4/OCR",
+    "path": "farit/results/s4_battery_goldv13.json",
+    "select": [
+      "methods",
+      "M4/ocr"
+    ]
+  },
+  "bbox-data": {
+    "title": "Сводка сохранённых контролей bbox",
+    "path": "farit/results/bbox_negative_controls_20261105.json",
+    "select": [
+      "summary"
+    ]
+  },
+  "review-freeze": {
+    "title": "Метаданные фиксации dev-артефактов",
+    "path": "farit/results/sds_accepted_review_20261107/freeze_manifest.json"
+  },
+  "candidate": {
+    "title": "Рабочий кандидат разметки",
+    "path": "farit/results/sds_accepted_review_20261107/scoped_dev_v1.4_candidate.json"
+  },
+  "exp12-results": {
+    "title": "Матрица вердиктов EXP‑12",
+    "path": "farit/experiments/EXP-12-frozen-verifier-transfer/results.json",
+    "select": [
+      "counts"
+    ]
+  },
+  "exp14-indented": {
+    "title": "Независимый пересчёт ответов с отступами",
+    "path": "farit/logs/TASK-056/indented/verification.json",
+    "select": [
+      "matrices",
+      "constrained",
+      "standard"
+    ]
+  },
+  "conditional-input": {
+    "title": "Подготовленный вход для LLM",
+    "path": "farit/results/conditionalqa_pipeline_example_dev141_20261103/model_input.json"
+  },
+  "conditional-reference": {
+    "title": "Исходная аннотация dev-141",
+    "path": "farit/results/conditionalqa_pipeline_example_dev141_20261103/original_annotation.json"
+  },
+  "conditional-scoring": {
+    "title": "Оценка вручную изменённых ответов",
+    "path": "farit/results/conditionalqa_pipeline_example_dev141_20261103/controlled_scoring.json"
+  },
+  "sds09-p5": {
+    "title": "Страница 5 исходного PDF",
+    "path": "documents/sds_09.pdf",
+    "anchor": "page=5",
+    "document": "sds_09.pdf"
+  },
+  "sds09-p6": {
+    "title": "Страница 6 исходного PDF",
+    "path": "documents/sds_09.pdf",
+    "anchor": "page=6",
+    "document": "sds_09.pdf"
+  },
+  "cas-request": {
+    "title": "Записанные сообщения модели",
+    "path": "farit/logs/TASK-052/requests.json",
+    "select": [
+      "CAS-saved"
+    ],
+    "caseId": "CAS-saved"
+  },
+  "cas-old": {
+    "title": "Сырой ответ исходного Qwen3.5",
+    "path": "farit/logs/TASK-052/qwen35_2b/responses/CAS-saved.json",
+    "select": [
+      "raw_text"
+    ],
+    "caseId": "CAS-saved"
+  },
+  "cas-indented": {
+    "title": "Сырой ответ Qwen3.5 с отступами",
+    "path": "farit/logs/TASK-056/indented/responses/CAS-saved.json",
+    "select": [
+      "raw_text"
+    ],
+    "caseId": "CAS-saved"
+  },
+  "reagent-continuation-same-request": {
+    "title": "Записанные сообщения модели",
+    "path": "farit/logs/TASK-052/requests.json",
+    "select": [
+      "REAGENT-continuation-same"
+    ],
+    "caseId": "REAGENT-continuation-same"
+  },
+  "reagent-continuation-same-rules": {
+    "title": "Записанный вердикт простых правил",
+    "path": "farit/logs/TASK-052/rules.json",
+    "select": [
+      "rules",
+      "REAGENT-continuation-same"
+    ],
+    "caseId": "REAGENT-continuation-same"
+  },
+  "reagent-continuation-same-response": {
+    "title": "Сырой ответ Qwen2.5 7B",
+    "path": "farit/logs/TASK-052/qwen25_7b/responses/REAGENT-continuation-same.json",
+    "select": [
+      "raw_text"
+    ],
+    "caseId": "REAGENT-continuation-same"
+  },
+  "reagent-continuation-same-indented": {
+    "title": "Сырой ответ Qwen3.5 2B с отступами",
+    "path": "farit/logs/TASK-056/indented/responses/REAGENT-continuation-same.json",
+    "select": [
+      "raw_text"
+    ],
+    "caseId": "REAGENT-continuation-same"
+  },
+  "reagent-continuation-swap-request": {
+    "title": "Записанные сообщения модели",
+    "path": "farit/logs/TASK-052/requests.json",
+    "select": [
+      "REAGENT-continuation-swap"
+    ],
+    "caseId": "REAGENT-continuation-swap"
+  },
+  "reagent-continuation-swap-rules": {
+    "title": "Записанный вердикт простых правил",
+    "path": "farit/logs/TASK-052/rules.json",
+    "select": [
+      "rules",
+      "REAGENT-continuation-swap"
+    ],
+    "caseId": "REAGENT-continuation-swap"
+  },
+  "reagent-continuation-swap-response": {
+    "title": "Сырой ответ Qwen2.5 7B",
+    "path": "farit/logs/TASK-052/qwen25_7b/responses/REAGENT-continuation-swap.json",
+    "select": [
+      "raw_text"
+    ],
+    "caseId": "REAGENT-continuation-swap"
+  },
+  "reagent-continuation-swap-indented": {
+    "title": "Сырой ответ Qwen3.5 2B с отступами",
+    "path": "farit/logs/TASK-056/indented/responses/REAGENT-continuation-swap.json",
+    "select": [
+      "raw_text"
+    ],
+    "caseId": "REAGENT-continuation-swap"
+  },
+  "reagent-tail-same-request": {
+    "title": "Записанные сообщения модели",
+    "path": "farit/logs/TASK-052/requests.json",
+    "select": [
+      "REAGENT-tail-same"
+    ],
+    "caseId": "REAGENT-tail-same"
+  },
+  "reagent-tail-same-rules": {
+    "title": "Записанный вердикт простых правил",
+    "path": "farit/logs/TASK-052/rules.json",
+    "select": [
+      "rules",
+      "REAGENT-tail-same"
+    ],
+    "caseId": "REAGENT-tail-same"
+  },
+  "reagent-tail-same-response": {
+    "title": "Сырой ответ Qwen2.5 7B",
+    "path": "farit/logs/TASK-052/qwen25_7b/responses/REAGENT-tail-same.json",
+    "select": [
+      "raw_text"
+    ],
+    "caseId": "REAGENT-tail-same"
+  },
+  "reagent-tail-same-indented": {
+    "title": "Сырой ответ Qwen3.5 2B с отступами",
+    "path": "farit/logs/TASK-056/indented/responses/REAGENT-tail-same.json",
+    "select": [
+      "raw_text"
+    ],
+    "caseId": "REAGENT-tail-same"
+  },
+  "reagent-tail-swap-request": {
+    "title": "Записанные сообщения модели",
+    "path": "farit/logs/TASK-052/requests.json",
+    "select": [
+      "REAGENT-tail-swap"
+    ],
+    "caseId": "REAGENT-tail-swap"
+  },
+  "reagent-tail-swap-rules": {
+    "title": "Записанный вердикт простых правил",
+    "path": "farit/logs/TASK-052/rules.json",
+    "select": [
+      "rules",
+      "REAGENT-tail-swap"
+    ],
+    "caseId": "REAGENT-tail-swap"
+  },
+  "reagent-tail-swap-response": {
+    "title": "Сырой ответ Qwen2.5 7B",
+    "path": "farit/logs/TASK-052/qwen25_7b/responses/REAGENT-tail-swap.json",
+    "select": [
+      "raw_text"
+    ],
+    "caseId": "REAGENT-tail-swap"
+  },
+  "reagent-tail-swap-indented": {
+    "title": "Сырой ответ Qwen3.5 2B с отступами",
+    "path": "farit/logs/TASK-056/indented/responses/REAGENT-tail-swap.json",
+    "select": [
+      "raw_text"
+    ],
+    "caseId": "REAGENT-tail-swap"
+  },
+  "reranker-v2": {
+    "title": "Записанный канонический прогон Qwen3.5‑2B",
+    "path": "farit/results/llm_reranker_hub_Qwen_Qwen3.5-2B_v2.json"
+  },
+  "reranker-protocol": {
+    "title": "DEC‑004 · Скоринг v2",
+    "path": "farit/decisions/DEC-004-scoring-v2-nonthinking.md"
+  },
+  "reranker-old-report": {
+    "title": "Исходный отчёт Qwen3.5‑2B",
+    "path": "farit/results/llm_reranker_hub_Qwen_Qwen3.5-2B_v2.md"
+  },
+  "retrieval-case-qwen": {
+    "title": "Оценки страниц и метрики Qwen",
+    "path": "farit/results/llm_reranker_hub_Qwen_Qwen3.5-2B_v2.json",
+    "document": "sds_03.pdf",
+    "select": [
+      "native",
+      "per_instance"
+    ],
+    "record": {
+      "document": "sds_03.pdf",
+      "field": "molecular_weight"
+    }
+  },
+  "retrieval-case-order": {
+    "title": "Метрики порядка страниц и BM25",
+    "path": "farit/results/bm25_baseline_goldv13.json",
+    "document": "sds_03.pdf",
+    "select": [
+      "native",
+      "per_instance"
+    ],
+    "record": {
+      "document": "sds_03.pdf",
+      "field": "molecular_weight"
+    }
+  },
+  "retrieval-case-gold": {
+    "title": "Эталон molecular_weight",
+    "path": "farit/results/sds_accepted_review_20261107/snapshot/gold_dev_v1.3.json",
+    "document": "sds_03.pdf",
+    "select": [
+      "documents"
+    ],
+    "record": {
+      "document": "sds_03.pdf"
+    },
+    "afterRecord": [
+      "fields",
+      "molecular_weight"
+    ]
+  },
+  "sds03-p2": {
+    "title": "Описание состава на стр. 2",
+    "path": "documents/sds_03.pdf",
+    "document": "sds_03.pdf",
+    "anchor": "page=2"
+  },
+  "s4-joint": {
+    "title": "Записанные результаты всех методов S4",
+    "path": "farit/results/s4_battery_goldv13.json"
+  },
+  "s4-conjunction": {
+    "title": "Последовательные условия для M1/native",
+    "path": "farit/results/s4_battery_goldv13.json",
+    "select": [
+      "methods",
+      "M1/native",
+      "conjunction"
+    ]
+  },
+  "s4-rejection": {
+    "title": "Переходы состояний после M5",
+    "path": "farit/results/state_anomaly.json",
+    "select": [
+      "result",
+      "layers",
+      "native",
+      "m1_to",
+      "M5"
+    ]
+  },
+  "bbox-control-results": {
+    "title": "Записанные результаты обрезок",
+    "path": "farit/results/bbox_negative_controls_20261105.json",
+    "select": [
+      "summary",
+      "geometry"
+    ]
+  },
+  "bbox-neighbors": {
+    "title": "Записанная сводка соседних строк",
+    "path": "farit/results/bbox_boundary_owner_controls_20261107.json",
+    "select": [
+      "summary"
+    ]
+  },
+  "scoped-targets": {
+    "title": "Покрытие целей сохранёнными предсказаниями",
+    "path": "farit/logs/TASK-055/scoped-target-check.json",
+    "select": [
+      "saved_product_predictions"
+    ]
+  },
+  "exp12-matrix": {
+    "title": "Независимый пересчёт матрицы EXP‑12",
+    "path": "farit/logs/TASK-055/verifier-closeout.json",
+    "select": [
+      "experiments",
+      "EXP-12",
+      "primary_strict"
+    ]
+  },
+  "exp14-compact": {
+    "title": "Независимый пересчёт компактной схемы",
+    "path": "farit/logs/TASK-056/verification.json",
+    "select": [
+      "matrices",
+      "constrained",
+      "standard"
+    ]
+  },
+  "qualifier-a12": {
+    "title": "Исходная цитата с условием",
+    "path": "farit/experiments/EXP-11-sds-semantic-verification/cases.json",
+    "document": "sds_04.pdf",
+    "record": {
+      "case_id": "A12"
+    },
+    "afterRecord": [
+      "citations"
+    ]
+  },
+  "qualifier-a12-no-condition": {
+    "title": "Контроль с удалённым условием",
+    "path": "farit/experiments/EXP-11-sds-semantic-verification/cases.json",
+    "document": "sds_04.pdf",
+    "record": {
+      "case_id": "A12-no-condition"
+    },
+    "afterRecord": [
+      "citations"
+    ]
+  },
+  "qualifier-a12-p5": {
+    "title": "Альтернативная цитата",
+    "path": "farit/experiments/EXP-11-sds-semantic-verification/cases.json",
+    "document": "sds_04.pdf",
+    "record": {
+      "case_id": "A12-p5"
+    },
+    "afterRecord": [
+      "citations"
+    ]
+  },
+  "tac-006-v1": {
+    "title": "Сырой ответ TAC-006 · v1",
+    "path": "farit/logs/TASK-034/responses/TAC-006.json",
+    "select": [
+      "raw_text"
+    ]
+  },
+  "tac-006-v2": {
+    "title": "Сырой ответ TAC-006 · v2",
+    "path": "farit/logs/TASK-034/v2/responses/TAC-006.json",
+    "select": [
+      "raw_text"
+    ]
+  },
+  "thesis": {
+    "title": "Задача, схема и оценка",
+    "path": "README.md"
+  },
+  "schema": {
+    "title": "Схема ответа извлекателя",
+    "path": "sdsbench/schema.py"
+  },
+  "ontology": {
+    "title": "Список полей и состояний",
+    "path": "sdsbench/ontology.py"
+  },
+  "scorer": {
+    "title": "Код исходного оценщика",
+    "path": "sdsbench/evaluator.py"
+  },
+  "match": {
+    "title": "Правила сравнения значений и фрагментов",
+    "path": "sdsbench/matching.py"
+  },
+  "textlayer": {
+    "title": "Нормализация и текстовые слои",
+    "path": "sdsbench/textlayer.py"
+  },
+  "registry": {
+    "title": "Реестр правил вывода",
+    "path": "sdsbench/derivation.py"
+  },
+  "s5-review-figures-code": {
+    "title": "Скрипт построения иллюстраций для S5",
+    "path": "farit/src/analysis/build_s5_review_figures.py"
+  },
+  "migration": {
+    "title": "DEC‑001 · Переход к самостоятельному исследованию",
+    "path": "farit/decisions/DEC-001-fork-migration.md"
+  },
+  "steering-oct22": {
+    "title": "Письмо профессора от 22 октября",
+    "path": "farit/steering/2026-10-22-note.md"
+  },
+  "steering-oct27": {
+    "title": "Отзыв профессора от 27 октября",
+    "path": "farit/steering/2026-10-27-note.md"
+  },
+  "report-oct21": {
+    "title": "Что было отправлено 21 октября",
+    "path": "farit/steering/2026-10-21-myreport.md"
+  },
+  "report-oct26": {
+    "title": "Что было отправлено 26 октября",
+    "path": "farit/steering/2026-10-26-myreport.md"
+  },
+  "report-oct30": {
+    "title": "Что было отправлено 30 октября",
+    "path": "farit/steering/2026-10-30-myreport.md"
+  },
+  "report-nov03": {
+    "title": "Отчёт о внешних датасетах от 3 ноября",
+    "path": "farit/steering/2026-11-03-myreport.md"
+  },
+  "report-nov05": {
+    "title": "Отчёт о пересчёте от 5 ноября",
+    "path": "farit/steering/2026-11-05-myreport.md"
+  },
+  "report-nov13": {
+    "title": "Отправленный отчёт профессору от 13 ноября",
+    "path": "farit/steering/2026-11-13-myreport.md"
+  },
+  "report-package-nov13": {
+    "title": "Подробный отчёт от 13 ноября и просмотрщики кейсов · EN",
+    "path": "farit/results/share_20261113/sds_evidence_evaluation_progress.html"
+  },
+  "annotation-audit": {
+    "title": "Аудит разметки",
+    "path": "farit/results/annotation_audit.md"
+  },
+  "annotation-policy": {
+    "title": "DEC‑005 · Заголовки и отсутствующие значения",
+    "path": "farit/decisions/DEC-005-annotation-policy-headers-missing-values.md"
+  },
+  "exp08": {
+    "title": "EXP‑08 · Первый пересчёт OCR-рамок",
+    "path": "farit/experiments/EXP-08-modality-consistent-bbox/README.md"
+  },
+  "feedback-review": {
+    "title": "Как обработан отзыв от 27 октября",
+    "path": "farit/results/feedback_20261027_review.md"
+  },
+  "corpus-gold": {
+    "title": "Полный замороженный gold v1.3 · dev",
+    "path": "farit/results/sds_accepted_review_20261107/snapshot/gold_dev_v1.3.json"
+  },
+  "slice-view": {
+    "title": "Все оценки по методам, документам и полям",
+    "path": "farit/results/s4_slice_matrix_goldv13.html"
+  },
+  "mass-score": {
+    "title": "Сохранённая запись S4 по всем осям",
+    "path": "farit/results/s4_slice_matrix_goldv13.json",
+    "document": "sds_04.pdf",
+    "select": [
+      "rows"
+    ],
+    "record": {
+      "document": "sds_04.pdf",
+      "field": "molecular_weight",
+      "method": "M4",
+      "layer": "ocr"
+    }
+  },
+  "mass-gold": {
+    "title": "Эталонная запись",
+    "path": "farit/results/sds_accepted_review_20261107/snapshot/gold_dev_v1.3.json",
+    "document": "sds_04.pdf",
+    "select": [
+      "documents"
+    ],
+    "record": {
+      "document": "sds_04.pdf"
+    },
+    "afterRecord": [
+      "fields",
+      "molecular_weight"
+    ]
+  },
+  "form-score": {
+    "title": "Сохранённая запись S4 по всем осям",
+    "path": "farit/results/s4_slice_matrix_goldv13.json",
+    "document": "sds_04.pdf",
+    "select": [
+      "rows"
+    ],
+    "record": {
+      "document": "sds_04.pdf",
+      "field": "substance_or_mixture",
+      "method": "M1",
+      "layer": "native"
+    }
+  },
+  "form-gold": {
+    "title": "Эталонная запись",
+    "path": "farit/results/sds_accepted_review_20261107/snapshot/gold_dev_v1.3.json",
+    "document": "sds_04.pdf",
+    "select": [
+      "documents"
+    ],
+    "record": {
+      "document": "sds_04.pdf"
+    },
+    "afterRecord": [
+      "fields",
+      "substance_or_mixture"
+    ]
+  },
+  "mass-pred": {
+    "title": "Предсказание M4/OCR",
+    "path": "farit/results/sds_accepted_review_20261107/snapshot/predictions_M4_ocr_dev.json",
+    "document": "sds_04.pdf",
+    "select": [
+      "documents"
+    ],
+    "record": {
+      "document": "sds_04.pdf"
+    },
+    "afterRecord": [
+      "fields",
+      "molecular_weight"
+    ]
+  },
+  "mass-ocr": {
+    "title": "Пересчёт рамки в EXP‑09",
+    "path": "farit/results/sds_accepted_review_20261107/snapshot/exp09_evaluation_dev.json",
+    "document": "sds_04.pdf",
+    "select": [
+      "rows"
+    ],
+    "record": {
+      "document": "sds_04.pdf",
+      "field": "molecular_weight"
+    }
+  },
+  "mass-pdf": {
+    "title": "Молекулярная масса · стр. 4",
+    "path": "documents/sds_04.pdf",
+    "document": "sds_04.pdf",
+    "anchor": "page=4"
+  },
+  "form-pdf": {
+    "title": "Состав · стр. 2",
+    "path": "documents/sds_04.pdf",
+    "document": "sds_04.pdf",
+    "anchor": "page=2"
+  },
+  "sds01-pdf": {
+    "title": "Продукт REDUR AD 04 · стр. 1",
+    "path": "documents/sds_01.pdf",
+    "document": "sds_01.pdf",
+    "anchor": "page=1"
+  },
+  "state-present": {
+    "title": "Эталон flash_point · sds_08.pdf",
+    "path": "farit/results/sds_accepted_review_20261107/snapshot/gold_dev_v1.3.json",
+    "document": "sds_08.pdf",
+    "select": [
+      "documents"
+    ],
+    "record": {
+      "document": "sds_08.pdf"
+    },
+    "afterRecord": [
+      "fields",
+      "flash_point"
+    ]
+  },
+  "state-no-data": {
+    "title": "Эталон flash_point · sds_16.pdf",
+    "path": "farit/results/sds_accepted_review_20261107/snapshot/gold_dev_v1.3.json",
+    "document": "sds_16.pdf",
+    "select": [
+      "documents"
+    ],
+    "record": {
+      "document": "sds_16.pdf"
+    },
+    "afterRecord": [
+      "fields",
+      "flash_point"
+    ]
+  },
+  "state-na": {
+    "title": "Эталон flash_point · sds_04.pdf",
+    "path": "farit/results/sds_accepted_review_20261107/snapshot/gold_dev_v1.3.json",
+    "document": "sds_04.pdf",
+    "select": [
+      "documents"
+    ],
+    "record": {
+      "document": "sds_04.pdf"
+    },
+    "afterRecord": [
+      "fields",
+      "flash_point"
+    ]
+  },
+  "state-not-stated": {
+    "title": "Эталон flash_point · sds_02.pdf",
+    "path": "farit/results/sds_accepted_review_20261107/snapshot/gold_dev_v1.3.json",
+    "document": "sds_02.pdf",
+    "select": [
+      "documents"
+    ],
+    "record": {
+      "document": "sds_02.pdf"
+    },
+    "afterRecord": [
+      "fields",
+      "flash_point"
+    ]
+  },
+  "absence-score": {
+    "title": "Сохранённая запись S4 по всем осям",
+    "path": "farit/results/s4_slice_matrix_goldv13.json",
+    "document": "sds_02.pdf",
+    "select": [
+      "rows"
+    ],
+    "record": {
+      "document": "sds_02.pdf",
+      "field": "flash_point",
+      "method": "M4",
+      "layer": "ocr"
+    }
+  },
+  "absence-pred": {
+    "title": "Предсказание M4/OCR",
+    "path": "farit/results/sds_accepted_review_20261107/snapshot/predictions_M4_ocr_dev.json",
+    "document": "sds_02.pdf",
+    "select": [
+      "documents"
+    ],
+    "record": {
+      "document": "sds_02.pdf"
+    },
+    "afterRecord": [
+      "fields",
+      "flash_point"
+    ]
+  },
+  "form-pred": {
+    "title": "Предсказание M1/native",
+    "path": "farit/data/predictions/s4_M1_native.json",
+    "document": "sds_04.pdf",
+    "select": [
+      "documents"
+    ],
+    "record": {
+      "document": "sds_04.pdf"
+    },
+    "afterRecord": [
+      "fields",
+      "substance_or_mixture"
+    ]
+  },
+  "intro-ocr": {
+    "title": "Исходные OCR-токены страницы 4",
+    "path": "data/ocr/sds_04.json",
+    "document": "sds_04.pdf",
+    "select": [
+      "pages",
+      3
+    ]
+  },
+  "exp15": {
+    "title": "EXP‑15 · Поиск другой цитаты",
+    "path": "farit/experiments/EXP-15-mixture-evidence-repair/README.md"
+  },
+  "repair-a03": {
+    "title": "A03 · исходная цитата и три варианта поиска",
+    "path": "farit/experiments/EXP-15-mixture-evidence-repair/results.json",
+    "document": "sds_01.pdf",
+    "select": [
+      "saved"
+    ],
+    "record": {
+      "case_id": "A03"
+    }
+  },
+  "repair-saved": {
+    "title": "EXP‑15 · Сохранённые ответы и варианты замены",
+    "path": "farit/experiments/EXP-15-mixture-evidence-repair/results.json",
+    "select": [
+      "saved"
+    ]
+  },
+  "exp11-inputs": {
+    "title": "EXP‑11 · Входы",
+    "path": "farit/experiments/EXP-11-sds-semantic-verification/cases.json"
+  },
+  "exp11-reference": {
+    "title": "EXP‑11 · Решения ревью",
+    "path": "farit/experiments/EXP-11-sds-semantic-verification/reference.json"
+  },
+  "exp11-results": {
+    "title": "EXP‑11 · Вердикты и стоимость",
+    "path": "farit/experiments/EXP-11-sds-semantic-verification/results.json"
+  },
+  "exp12-inputs": {
+    "title": "EXP‑12 · Входы",
+    "path": "farit/experiments/EXP-12-frozen-verifier-transfer/cases.json"
+  },
+  "exp12-reference": {
+    "title": "EXP‑12 · Решения ревью",
+    "path": "farit/experiments/EXP-12-frozen-verifier-transfer/reference.json"
+  },
+  "exp16": {
+    "title": "EXP-16 · Частотный ответ и ошибки M1",
+    "path": "farit/experiments/EXP-16-prior-m1/README.md"
+  },
+  "exp16-tables": {
+    "title": "Срезы и сравнение M1–M6",
+    "path": "farit/results/exp16_prior_m1/tables.md"
+  },
+  "exp16-cases": {
+    "title": "Идентификаторы трёх веществ",
+    "path": "farit/results/exp16_prior_m1/cases.md"
+  },
+  "exp17": {
+    "title": "EXP-17 · Prompt ablation · MLX 4-bit (dev)",
+    "path": "farit/experiments/EXP-17-prompt-ablation/README.md"
+  },
+  "exp17-tables": {
+    "title": "Сравнение P0, P1 и P2",
+    "path": "farit/results/exp17_mlx/dev.md"
+  },
+  "exp17-mixes": {
+    "title": "CAS компонентов на смесях",
+    "path": "farit/results/exp17_mlx/dev_mixtures.md"
+  },
+  "exp17-repair": {
+    "title": "Сырые значения и очистка",
+    "path": "farit/results/exp17_mlx/dev_repair.md"
+  },
+  "brief-dec18": {
+    "title": "Сводка 18 декабря · пример, текст и проверка",
+    "path": "farit/results/feedback_20261218.md"
+  },
+  "exp18": {
+    "title": "EXP-18 · Ротация маркеров",
+    "path": "farit/experiments/EXP-18-controlled-ablation/README.md"
+  },
+  "exp18-0": {
+    "title": "Ротация по документам",
+    "path": "farit/results/exp18_mlx/rotation.md"
+  },
+  "exp18-1": {
+    "title": "Контрольные промпты P3–P5",
+    "path": "farit/results/exp18_mlx/controls.md"
+  },
+  "exp19": {
+    "title": "EXP-19 · Сохранение ответа M5",
+    "path": "farit/experiments/EXP-19-m5-review/README.md"
+  },
+  "exp19-0": {
+    "title": "Очередь проверки M5",
+    "path": "farit/results/exp19_m5_review/tables.md"
+  },
+  "exp20": {
+    "title": "EXP-20 · Изменение текста",
+    "path": "farit/experiments/EXP-20-document-edits/README.md"
+  },
+  "exp20-0": {
+    "title": "Парные правки массы и CAS",
+    "path": "farit/results/exp20_mlx/pairs.md"
+  },
+  "exp20-1": {
+    "title": "Конфликт CAS и подсказки",
+    "path": "farit/results/exp20_mlx/cross.md"
+  },
+  "exp20-2": {
+    "title": "Ротация после удаления",
+    "path": "farit/results/exp20_mlx/deletion.md"
+  },
+  "exp21": {
+    "title": "EXP-21 · Проверка подстановок",
+    "path": "farit/experiments/EXP-21-m5-after-prompts/README.md"
+  },
+  "exp21-0": {
+    "title": "Маркеры и вердикты M5",
+    "path": "farit/results/exp21_mlx/tables.md"
+  },
+  "exp21-1": {
+    "title": "Проверка цитаты на странице",
+    "path": "farit/results/exp21_mlx/page_check.md"
+  },
+  "exp22": {
+    "title": "EXP-22 · Порядок текста",
+    "path": "farit/experiments/EXP-22-text-layout/README.md"
+  },
+  "exp22-0": {
+    "title": "Построчно и по столбцам",
+    "path": "farit/results/exp22_mlx/tables.md"
+  },
+  "dec003": {
+    "title": "DEC-003 · Переход на Qwen3.5",
+    "path": "farit/decisions/DEC-003-model-switch.md"
+  },
+  "dec007": {
+    "title": "DEC-007 · Каноническая конфигурация",
+    "path": "farit/decisions/DEC-007-canonical-model-config.md"
+  },
+  "dec17": {
+    "title": "Обсуждение 17 декабря",
+    "path": "farit/steering/2026-12-17-note.md"
+  },
+  "early-dev": {
+    "title": "EXP-05 · Пересчёт раннего поиска на dev",
+    "path": "farit/logs/TASK-089/retrieval.md"
+  },
+  "rules-v4-code": {
+    "title": "M4 · алгоритм rules-v4",
+    "path": "sdsbench/extractors/rules.py",
+    "anchor": "L707"
+  },
+  "m1-code": {
+    "title": "M1 · реализация",
+    "path": "farit/src/extraction/methods.py",
+    "anchor": "L382"
+  },
+  "m1-mass-record": {
+    "title": "M1 · запись SDS 04, масса",
+    "path": "farit/results/exp16_prior_m1/instances.json",
+    "document": "sds_04.pdf",
+    "record": {
+      "method": "M1",
+      "document": "sds_04.pdf",
+      "layer": "native",
+      "field": "molecular_weight"
+    }
+  },
+  "m2-code": {
+    "title": "M2 · реализация",
+    "path": "farit/src/extraction/methods.py",
+    "anchor": "L459"
+  },
+  "m2-mass-record": {
+    "title": "M2 · запись SDS 04, масса",
+    "path": "farit/results/exp16_prior_m1/instances.json",
+    "document": "sds_04.pdf",
+    "record": {
+      "method": "M2",
+      "document": "sds_04.pdf",
+      "layer": "native",
+      "field": "molecular_weight"
+    }
+  },
+  "m3-code": {
+    "title": "M3 · реализация",
+    "path": "farit/src/extraction/methods.py",
+    "anchor": "L748"
+  },
+  "m3-mass-record": {
+    "title": "M3 · запись SDS 04, масса",
+    "path": "farit/results/exp16_prior_m1/instances.json",
+    "document": "sds_04.pdf",
+    "record": {
+      "method": "M3",
+      "document": "sds_04.pdf",
+      "layer": "native",
+      "field": "molecular_weight"
+    }
+  },
+  "m4-code": {
+    "title": "M4 · реализация",
+    "path": "farit/src/extraction/methods.py",
+    "anchor": "L914"
+  },
+  "m4-mass-record": {
+    "title": "M4 · запись SDS 04, масса",
+    "path": "farit/results/exp16_prior_m1/instances.json",
+    "document": "sds_04.pdf",
+    "record": {
+      "method": "M4",
+      "document": "sds_04.pdf",
+      "layer": "native",
+      "field": "molecular_weight"
+    }
+  },
+  "m5-code": {
+    "title": "M5 · реализация",
+    "path": "farit/src/extraction/methods.py",
+    "anchor": "L839"
+  },
+  "m5-mass-record": {
+    "title": "M5 · запись SDS 04, масса",
+    "path": "farit/results/exp16_prior_m1/instances.json",
+    "document": "sds_04.pdf",
+    "record": {
+      "method": "M5",
+      "document": "sds_04.pdf",
+      "layer": "native",
+      "field": "molecular_weight"
+    }
+  },
+  "m6-code": {
+    "title": "M6 · реализация",
+    "path": "farit/src/extraction/methods.py",
+    "anchor": "L594"
+  },
+  "m6-mass-record": {
+    "title": "M6 · запись SDS 04, масса",
+    "path": "farit/results/exp16_prior_m1/instances.json",
+    "document": "sds_04.pdf",
+    "record": {
+      "method": "M6",
+      "document": "sds_04.pdf",
+      "layer": "native",
+      "field": "molecular_weight"
+    }
+  },
+  "m5-route": {
+    "title": "EXP-19 · сохранение кандидата и назначение проверки",
+    "path": "farit/src/extraction/m5_review.py",
+    "anchor": "L5"
+  },
+  "exp23": {
+    "title": "EXP-23 · Ответ и чужая цитата",
+    "path": "farit/experiments/EXP-23-crossed-evidence/README.md"
+  },
+  "exp23-0": {
+    "title": "EXP-23 · Ответ и чужая цитата · таблицы",
+    "path": "farit/results/exp23_24_mlx/names.md"
+  },
+  "exp24": {
+    "title": "EXP-24 · Номер ингредиента вместо продукта",
+    "path": "farit/experiments/EXP-24-cas-owner/README.md"
+  },
+  "exp24-0": {
+    "title": "EXP-24 · Номер ингредиента вместо продукта · таблицы",
+    "path": "farit/results/exp23_24_mlx/cas.md"
+  },
+  "exp25": {
+    "title": "EXP-25 · Меняем подписи местами",
+    "path": "farit/experiments/EXP-25-owner-swap/README.md"
+  },
+  "exp25-0": {
+    "title": "EXP-25 · Меняем подписи местами · таблицы",
+    "path": "farit/results/exp25_mlx/pairs.md"
+  },
+  "exp26": {
+    "title": "EXP-26 · Сравнение M5 на 2B и 7B",
+    "path": "farit/experiments/EXP-26-owner-transfer/README.md"
+  },
+  "exp26-0": {
+    "title": "EXP-26 · Сравнение M5 на 2B и 7B · таблицы",
+    "path": "farit/results/exp26_mlx/transfer.md"
+  },
+  "exp27": {
+    "title": "EXP-27 · Ложная цитата из соседних колонок",
+    "path": "farit/experiments/EXP-27-page-orders/README.md"
+  },
+  "exp27-0": {
+    "title": "EXP-27 · Ложная цитата из соседних колонок · таблицы",
+    "path": "farit/results/exp27_orders/tables.md"
+  },
+  "exp23-natural": {
+    "title": "Названия из реальных ответов M1",
+    "path": "farit/results/exp23_24_mlx/name_replay.md"
+  },
+  "exp24-survivors": {
+    "title": "Какие номера остались после проверок",
+    "path": "farit/results/exp23_24_mlx/survivors.md"
+  }
+}

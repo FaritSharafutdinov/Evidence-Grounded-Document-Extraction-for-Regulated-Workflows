@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Исследование SDS</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1060px;padding:24px clamp(15px,4vw,48px) 60px;background:#101315;color:#edf1ed;font:16px/1.55 system-ui;overflow-wrap:anywhere}
+nav,.line{display:flex;flex-wrap:wrap;gap:8px;align-items:center}nav{padding:18px 0;border-bottom:1px solid #344247}
+a{color:#8ee0cf;text-underline-offset:4px}button,select,nav a{font:inherit;font-size:14px;color:inherit;background:#1a2225;padding:9px 13px;border:1px solid #3a474b;border-radius:9px;cursor:pointer;text-decoration:none;max-width:100%}
+button:hover,a:hover,select:hover{border-color:#9be9d1;color:#9be9d1}button[aria-pressed=true],nav [aria-current]{background:#a1e5d1;color:#102522}
+h1{font-size:clamp(28px,4vw,44px);line-height:1.13;letter-spacing:-.03em;margin:28px 0 14px;max-width:850px}h2{font-size:21px;margin:0 0 10px;line-height:1.3}
+p{margin:8px 0 17px;max-width:82ch}small,label{display:block;color:#a8bcbe;font-size:14px}small{margin:12px 0 6px}label select{display:block;margin:4px 0 8px;color:#edf1ed}
+section,.note{background:#192023;padding:clamp(14px,3vw,26px);border:1px solid #334145;border-radius:15px;margin:18px 0}.note{border-left:4px solid #e6b570;background:#24211e}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.split section{margin:8px 0}
+.track{background:#334044;height:16px;border-radius:5px;overflow:hidden;display:flex;margin:8px 0 18px}.track i{display:block;background:#82d8c0}.track i.alt{background:#91b9fc}.track i.warn{background:#eba978}
+.line b{margin-left:auto;font-variant-numeric:tabular-nums}strong{color:#a1e5d1}.bad{color:#ffb98b}.dim{color:#b4c3ce}.cells{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0 16px}.cells button{min-width:42px}
+#display{margin-top:16px}svg{width:100%;display:block;background:#0f1517;border-radius:10px;margin-bottom:12px}summary{cursor:pointer}details{margin:12px 0}article{padding:10px 0;border-bottom:1px solid #344247}
+@media(max-width:640px){.split{grid-template-columns:1fr}body{font-size:15px}.line{gap:6px}nav a,button,select{padding:8px 10px}}
+</style>
+<a href="research_explorer.html#entity=project&view=desk">← Explorer</a>
+<nav aria-label="Разборы"></nav>
+<main><h1></h1><p id="lead"></p><div id="tools" class="line"></div><div id="display" aria-live="polite"></div></main>
+<script>
+"use strict";
+const page="__PAGE__",D=__DATA__;
+const $=s=>document.querySelector(s),out=$("#display"),tools=$("#tools");
+const pages={
+journey:["Хронология","Как менялся вопрос исследования","В начале работы собрали страницы SDS и разметку опорных фрагментов, изучили литературу и проверили BM25 и MiniLM. Дальше — все номерные эксперименты с отдельными отчётами. Выберите шаг, чтобы увидеть его ограничения."],
+retrieval:["Поиск","Сколько страниц нужно прочитать?","Для каждого поля ранжируем страницы одного документа. Меняйте бюджет и смотрите, сколько полей получат всю необходимую опору. Native — исходный текст PDF, OCR — распознанный текст."],
+geometry:["Рамки","Почему лишняя строка проходит проверку?","EXP-10 · Выбрали 11 примеров рядом с порогом. Зелёная область содержит нужный текст, оранжевая — соседнее поле. Пунктир показывает проверяемую рамку. Координаты взяты из эксперимента."],
+verdicts:["Вердикты","Может ли формат JSON изменить решение?","EXP-12–14 · На одних и тех же 22 стандартных парах сравните сохранённые решения. Четыре варианта с изменённым контекстом исключены. Поддержка означает, что цитата обосновывает утверждение."],
+review:["Проверка M5","Что теряется при отказе M5?","EXP-19 · Симуляция на сохранённых ответах S4, bf16. Если M5 не подтверждает цитату, можно сохранить ответ для человека. SV означает совпадение состояния и значения с эталоном. Joint требует прохождения всех применимых проверок."]};
+const esc=v=>String(v).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+const link=(id,text)=>'<a href="research_explorer.html#entity='+id+'&view=decisions">'+esc(text)+'</a>';
+const exp=n=>link("experiment.exp"+String(n).padStart(2,"0"),"EXP-"+String(n).padStart(2,"0"));
+$("nav").innerHTML=Object.entries(pages).map(([k,v])=>'<a '+(k===page?'aria-current="page"':'')+' href="explorer_'+k+'.html">'+v[0]+'</a>').join("");
+document.title=$("h1").textContent=pages[page][1];$("#lead").textContent=pages[page][2];
+function picker(name,items,start=0){
+ const l=document.createElement("label"),s=document.createElement("select");
+ l.textContent=name;items.forEach((v,i)=>s.add(new Option(v,i)));s.selectedIndex=start;
+ l.append(s);tools.append(l);s.onchange=()=>render();return ()=>s.selectedIndex;
+}
+function bar(label,n,total,tone="",suffix=n+" / "+total){
+ return '<div class="line">'+esc(label)+'<b>'+suffix+'</b></div><div class="track"><i class="'+tone+'" style="width:'+100*n/total+'%"></i></div>';
+}
+let render;
+if(page==="journey"){
+ const items=D.timeline;
+ function step(){const v=Number(location.hash.slice(1));return Math.max(0,items.findIndex(item=>item.number===v))}
+ render=()=>{
+ const i=step(),r=items[i],n=r.number;
+ const extra=n<=6?"retrieval":n>=8&&n<=10?"geometry":n>=11&&n<=14?"verdicts":n===16?"prior":n===18?"rotation":n===19||n===21?"review":"";
+ const context={5:"Какую часть документа показать модели?",6:"19 октября вопрос расширился. Даже если страница найдена, понимает ли модель, к какому объекту относится цитата?",7:"Параллельная ветка по внешним данным. Основным корпусом остались SDS.",8:"В ручном разборе S5 семь из двенадцати выбранных случаев прошли у M4 на native и провалили только рамку на OCR.",11:"От совпадения координат переходим к принадлежности и условиям.",15:"Если цитата слабая, можно ли найти ей замену?",16:"17 декабря профессор предложил проверить, можно ли угадать ответ без документа."};
+ if(!tools.children?.length)tools.innerHTML=items.map((v,j)=>'<button aria-label="'+esc(v.title)+'" aria-pressed="'+(i===j)+'" data-n="'+v.number+'">'+String(v.number).padStart(2,"0")+'</button>').join("");
+ tools.querySelectorAll("button").forEach(b=>{b.setAttribute("aria-pressed",String(Number(b.dataset.n)===n));b.onclick=()=>location.hash=b.dataset.n});
+ out.innerHTML='<small>'+r.date.split("-").reverse().join(".")+' · '+(i+1)+' / '+items.length+'</small><section><h2>'+esc(r.title)+'</h2>'+(context[n]?'<p>'+context[n]+'</p>':'')+'<strong>'+esc(r.why)+'</strong><p>'+esc(r.result)+'</p><div class="note">'+esc(r.limit)+'</div><div class="line">'+link(r.key,"Решение")+' · <a href="research_explorer.html#entity='+r.key+'&view=map&source='+r.source+'">Источник</a>'+(extra?' · <a href="'+(extra==="prior"?"exp16_prior_m1/play.html":extra==="rotation"?"exp18_mlx/index.html":"explorer_"+extra+".html")+'">Разобрать на примере ↗</a>':'')+'</div></section><div class="line">'+(i?'<a href="#'+items[i-1].number+'">← Назад</a>':'')+'<b></b>'+(i<items.length-1?'<a href="#'+items[i+1].number+'">Дальше · '+esc(items[i+1].title)+' →</a>':'<a href="research_explorer.html#entity=project&view=desk&source=brief-dec18">Итоги 18 декабря →</a>')+'</div><p><a href="research_explorer.html#entity=project&view=history">Все этапы, письма и решения</a></p>';
+ };
+ window.onhashchange=render;
+}else if(page==="retrieval"){
+ const version=picker("Протокол",["EXP-05 · ранний","EXP-06 · gold v1.3"]),layer=picker("Слой",["Native","OCR"]),ks=[1,2,3,5,10],budget=picker("Страниц",ks,2),metric=picker("Метрика",["Вся опора","Доля фрагментов"]);
+ render=()=>{
+ const v=version(),{n,layers}=D.search[v],m=layers[layer()?"ocr":"native"],k=ks[budget()],p=metric();
+ out.innerHTML='<section><h2>'+n+' полей с опорой · '+(p?"piece recall":"complete")+'@'+k+'</h2><p>'+(p?"Для каждого поля считаем долю найденных фрагментов, затем усредняем по полям.":"Поле засчитывается только при наличии всех требуемых страниц.")+'</p>'+Object.values(m).map((a,i)=>bar(["Порядок документа","BM25 · слова","MiniLM · векторы",v?"Qwen3.5‑2B v2":"Qwen2.5‑7B"][i],a[k][p],p?100:n,i===0?"alt":"",p?a[k][p]+"%":a[k][p]+" / "+n)).join("")+'</section><div class="note">Если нашлись две из трёх нужных цитат на разных страницах, доля фрагментов равна ⅔, а полная опора равна нулю. Версии различаются разметкой, моделью и скорингом. Сравнивайте строки внутри выбранного протокола.</div>'+exp(5)+' · '+exp(6)+' · '+link("experiment.s4","Что получилось при извлечении");
+ };
+}else if(page==="geometry"){
+ const choice=picker("Пример",D.boxes.map((r,i)=>(i+1)+" · "+r.document+" · стр. "+r.page)),mode=picker("Границы",["С соседней строкой","Только эталон"]);
+ function ratio(r){const area=b=>(b[2]-b[0])*(b[3]-b[1]);return area(r.reference_box)/area(r.box)}
+ render=()=>{
+ const r=D.boxes[choice()],b=r.box,w=b[2]-b[0],h=b[3]-b[1],iou=mode()?1:ratio(r);
+ const rect=(q,c,dash=false)=>'<rect x="'+(q[0]-b[0])+'" y="'+(q[1]-b[1])+'" width="'+(q[2]-q[0])+'" height="'+(q[3]-q[1])+'" fill="'+(dash?"none":c)+'" fill-opacity=".4" stroke="'+c+'" stroke-width="'+w/350+'" '+(dash?'stroke-dasharray="'+w/60+'"':'')+'/>';
+ out.innerHTML='<section><h2>OCR · '+D.boxes.filter(t=>ratio(t)>=.5).length+' из '+D.boxes.length+' расширенных рамок прошли</h2><small>Схема в относительных координатах страницы</small><svg role="img" aria-label="Расположение рамок" viewBox="'+[-w*.04,-h*.15,w*1.08,h*1.3].join(" ")+'">'+rect(r.reference_box,"#7ce4c2")+rect(r.neighbor_box,"#ffab6e")+rect(mode()?r.reference_box:b,"white",true)+'</svg><strong>Цель</strong><p>'+esc(r.reference_text)+'</p><b class="bad">Соседняя строка</b><p>'+esc(r.neighbor_text)+'</p>'+bar("Покрытие цели · порог 80%",100,100,"","100%")+bar("IoU · порог 50%",iou,1,iou>=.5?"":"warn",(100*iou).toFixed(2)+"%")+'<h2>'+(iou>=.5?"Проходит":"Отклонена")+'</h2></section><p>Обе рамки целиком покрывают цель. IoU делит площадь пересечения на площадь объединения. Если лишняя строка занимает мало места, порог всё равно выполнен. Эти примеры отобраны специально, частоту ошибок по ним оценить нельзя.</p>'+exp(8)+' · '+exp(9)+' · '+exp(10)+' · <a href="exp10_boundary_and_owner_controls_20261107.html">Исходные страницы</a>';
+ };
+}else if(page==="verdicts"){
+ const names=["Прежний support","Правила","2B · исходный","7B · исходный","2B · компактный JSON","2B · JSON с отступами"],a=picker("Слева",names,4),b=picker("Справа",names,5);
+ const vote=v=>({SUPPORTED:"Принято",UNSUPPORTED:"Отклонено",REVIEW:"На проверку"})[v];
+ function panel(i){
+ return '<section><h2>'+names[i]+'</h2>'+[true,false].map(g=>{
+ const rows=D.votes.filter(r=>r.good===g),count=v=>rows.filter(r=>r.votes[i]===v).length;
+ return bar(g?"Обосновано и принято":"Слабая опора принята",count("SUPPORTED"),rows.length,g?"":"warn")+'<p class="dim">Отклонено '+count("UNSUPPORTED")+' · На проверку '+count("REVIEW")+'</p>'}).join("")+'</section>';
+ }
+ render=()=>{
+ const diff=D.votes.filter(r=>r.votes[a()]!==r.votes[b()]);
+ out.innerHTML='<div class="split">'+panel(a())+panel(b())+'</div><div class="note">При компактном JSON приняты даже все слабые пары. Вариант с отступами проверили после просмотра компактного. Это диагностика чувствительности к шаблону.</div><h2>Разные решения · '+diff.length+' из 22</h2>'+diff.map(r=>'<details><summary>'+esc(r.id)+' · '+vote(r.votes[a()])+' → '+vote(r.votes[b()])+'</summary><article>'+esc(r.doc+" · "+r.field)+'<p>'+(r.good?"Эталон подтверждает":"Эталон отклоняет")+'</p>'+esc(r.reason)+'</article></details>').join("")+exp(12)+' · '+exp(13)+' · '+exp(14);
+ };
+}else{
+ const layer=picker("Текстовый слой",["Native","OCR"]);
+ render=()=>{
+ const l=layer()?"ocr":"native",q=D.queue.filter(r=>r[0]===l),m=D.markers.filter(r=>r[0]===l);
+ out.innerHTML='<section><h2>'+q.length+' полей M1 → решение M5</h2>'+[false,true].map(review=>{
+ const rows=q.filter(r=>r[1]===review),sv=rows.filter(r=>r[2]).length,joint=rows.filter(r=>r[3]).length;
+ return bar(review?"Человеку · No или без вызова":"Автоматически · Yes",rows.length,q.length,review?"alt":"")+'<p>Из них верны по SV <strong>'+sv+'</strong>, проходят joint <strong>'+joint+'</strong>.</p>'}).join("")+'</section><div class="note">Отклонение цитаты не доказывает отсутствия сведений. Очередь сохраняет кандидатов, но не гарантирует, что человек их подтвердит.</div><section><h2>Отдельный опыт · EXP-21</h2><p>MLX 4-bit, пример P2. Изучаем только точные совпадения с синтетическими маркерами после обработки ответа.</p>'+["skipped","no","yes"].map((v,i)=>bar(["Без вызова","No","Yes"][i],m.filter(r=>r[4]===v).length,m.length,i===2?"warn":"alt")).join("")+(layer()?'<p class="bad">sds_19 · 987.65 g/mol. M5 видел цитату и номер страницы. На самой странице цитаты нет.</p>':'<p>Переключите слой на OCR, чтобы увидеть принятый маркер.</p>')+'<details><summary>Все совпадения · '+m.length+'</summary>'+m.map(r=>'<article>'+esc(r.slice(1).join(" · "))+'</article>').join("")+'</details></section>'+exp(19)+' · '+exp(21)+' · <a href="exp18_mlx/index.html">Ротация маркеров</a>';
+ };
+}
+render();
+</script></html>

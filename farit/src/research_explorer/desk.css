@@ -1,0 +1,50 @@
+.desk-title {padding:2rem 0 1rem}
+.desk-title h1 {font:normal clamp(1.9rem,3.8vw,3rem)/1.12 Georgia,serif;margin:0}
+.desk-title p,.desk small,.desk .muted,.desk-columns p {color:var(--muted);line-height:1.55}
+.desk h2 {font-size:1.25rem;margin:1.4rem 0 .75rem}
+.desk h3 {font-size:1.05rem;margin:.5rem 0}
+.desk-resume,.desk article {padding:1.1rem;background:var(--surface);border:1px solid var(--line);border-radius:.7rem;margin-bottom:.75rem;min-width:0;overflow-wrap:anywhere}
+.desk-resume {background:linear-gradient(120deg,var(--pale),var(--surface));border-color:var(--line-strong)}
+.desk-resume a {display:block;font-size:1.15rem;font-weight:600;margin:.55rem 0}
+.desk a {text-decoration:none}
+.desk a:hover {text-decoration:underline}
+.desk-columns,.audit-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.45rem}
+.desk-columns section {min-width:0;overflow-wrap:anywhere}
+.desk-checkpoint {margin-top:1.35rem}
+.desk-columns section>a,.desk-columns details>a {display:block;padding:.52rem 0;border-bottom:1px solid var(--line)}
+.desk p {max-width:85ch;line-height:1.55;font-size:.94rem}
+.desk-note {font-size:.84rem;margin-top:.85rem;color:var(--accent)}
+.desk-note textarea {width:100%;margin:.6rem 0;display:block;padding:.65rem;background:var(--subtle);color:var(--ink);border:1px solid var(--line);border-radius:.45rem}
+.desk-note small {margin-left:.5rem}
+.desk-note.draft {background:var(--surface);border:1px solid var(--line-strong);padding:.9rem;border-radius:.6rem;font-size:.95rem}
+.draft label {font-size:.87rem;color:var(--ink)}
+.audit-count {display:inline-block;font:600 .85rem var(--mono);padding:.32rem;border-bottom:1px dotted var(--accent)}
+.audit-count[aria-current],.audit-list a[aria-current] {background:var(--pale);color:var(--ink);box-shadow:inset 3px 0 var(--accent)}
+.audit-grid {grid-template-columns:minmax(12rem,25%) minmax(0,1fr);align-items:start}
+.audit-list {max-height:62vh;overflow:auto;background:var(--subtle);border-radius:.5rem}
+.audit-list a,.audit-index {display:grid;gap:.22rem;padding:.65rem;font-size:.85rem;overflow-wrap:anywhere}
+.audit-list a:hover {background:var(--raised)}
+.audit-record blockquote {margin:.75rem 0;padding:.6rem .8rem;background:var(--pale);border-left:2px solid var(--accent);white-space:pre-wrap}
+.audit-matrix .research-table table {min-width:43rem}
+.audit-matrix .matrix-bands th {font-size:.77rem;color:var(--accent)}
+.audit-matrix .matrix-bands th:nth-child(3) {color:var(--warm)}
+.audit-matrix .research-table tbody td:nth-child(5),.audit-matrix .research-table tbody td:nth-child(2) {border-left:1px solid var(--line)}
+.audit-matrix .research-table tr:not(.matrix-bands)>th:first-child {position:sticky;left:0;background:var(--raised);z-index:1}
+#audit-heading {margin:1rem 0;scroll-margin-top:1rem}
+#audit-heading h2 {margin:.3rem 0 .65rem}
+#audit-heading button {font-size:.8rem}
+.audit-record .research-table table {min-width:31rem}
+.audit-record .research-table th:first-child {min-width:7rem}
+.audit-record .research-table td:nth-child(2) {min-width:6.5rem}
+.desk .research-table td {overflow-wrap:normal}
+@media(max-width:850px){
+.desk-columns,.audit-grid {grid-template-columns:minmax(0,1fr);gap:.6rem}
+.audit-list {max-height:10rem}
+.desk article {padding:.72rem}
+}
+
+.update-log,.update-entry {min-width:0;overflow-wrap:anywhere}
+.update-entry {padding:1rem 0;border-top:1px solid var(--line)}
+.update-entry summary {cursor:pointer;font-weight:600;color:var(--accent)}
+.update-entry pre {white-space:pre-wrap;overflow-wrap:anywhere;background:var(--subtle);padding:.8rem;border-radius:.5rem;font-size:.83rem}
+.update-entry li {margin:.35rem 0}

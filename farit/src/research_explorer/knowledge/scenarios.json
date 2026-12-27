@@ -1,0 +1,164 @@
+[
+  {
+    "id": "extract",
+    "node": "experiment.s4",
+    "title": "Извлечение и оценка полей",
+    "steps": [
+      {
+        "node": "dataset.sds",
+        "title": "Подать документ",
+        "text": "Вход — слой native или OCR и набор полей SDS."
+      },
+      {
+        "node": "experiment.s4",
+        "title": "Получить ответы и цитаты",
+        "text": "Каждый метод формирует ответ со своим способом поиска доказательства."
+      },
+      {
+        "node": "question.extraction-quality",
+        "title": "Сравнить по осям",
+        "text": "Сверяются состояние, значение, локализация, тип вывода и поддержка.",
+        "sources": [
+          "s4-m4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "localize",
+    "node": "experiment.exp09",
+    "title": "Пересчитать локализацию на OCR",
+    "steps": [
+      {
+        "node": "decision.gold-v13",
+        "title": "Взять сохранённые входы",
+        "text": "Замороженный gold и прежние ответы M4/OCR."
+      },
+      {
+        "node": "experiment.exp09",
+        "title": "Найти эталон в OCR",
+        "text": "Точное вхождение на странице связывается с позицией native-рамки."
+      },
+      {
+        "node": "question.localization",
+        "title": "Проверить результат и контроли",
+        "text": "Метрики рамок сравниваются с фиксированными порогами. Случаи без однозначной проекции отмечаются отдельно.",
+        "sources": [
+          "bbox-data"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "verify",
+    "node": "experiment.exp12",
+    "title": "Проверить готовое утверждение",
+    "steps": [
+      {
+        "node": "case.reagent-continuation",
+        "title": "Взять цитату и контекст",
+        "text": "Цитата на стр. 6 и заголовок на стр. 5 задают контроль принадлежности.",
+        "sources": [
+          "sds09-p5",
+          "sds09-p6"
+        ]
+      },
+      {
+        "node": "experiment.exp12",
+        "title": "Сравнить методы",
+        "text": "Записанные правила и модели обрабатывают одинаковые данные. В режиме с дополнительными строками открывается заголовок реагента."
+      },
+      {
+        "node": "experiment.exp13",
+        "title": "Сверить вердикты",
+        "text": "Сводка отделяет сохранение, ложное принятие, ложное отклонение и ревью.",
+        "sources": [
+          "exp13"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "reagent-continuation-same",
+        "label": "NO₂‑1 · обычный контекст",
+        "sources": [
+          "reagent-continuation-same-request",
+          "reagent-continuation-same-reference",
+          "reagent-continuation-same-rules",
+          "reagent-continuation-same-response",
+          "reagent-continuation-same-unconstrained",
+          "reagent-continuation-same-compact",
+          "reagent-continuation-same-indented"
+        ]
+      },
+      {
+        "id": "reagent-continuation-swap",
+        "label": "NO₂‑2 · обычный контекст",
+        "sources": [
+          "reagent-continuation-swap-request",
+          "reagent-continuation-swap-reference",
+          "reagent-continuation-swap-rules",
+          "reagent-continuation-swap-response",
+          "reagent-continuation-swap-unconstrained",
+          "reagent-continuation-swap-compact",
+          "reagent-continuation-swap-indented"
+        ]
+      },
+      {
+        "id": "reagent-tail-same",
+        "label": "NO₂‑1 · с концом стр. 5",
+        "sources": [
+          "reagent-tail-same-request",
+          "reagent-tail-same-reference",
+          "reagent-tail-same-rules",
+          "reagent-tail-same-response",
+          "reagent-tail-same-unconstrained",
+          "reagent-tail-same-compact",
+          "reagent-tail-same-indented"
+        ]
+      },
+      {
+        "id": "reagent-tail-swap",
+        "label": "NO₂‑2 · с концом стр. 5",
+        "sources": [
+          "reagent-tail-swap-request",
+          "reagent-tail-swap-reference",
+          "reagent-tail-swap-rules",
+          "reagent-tail-swap-response",
+          "reagent-tail-swap-unconstrained",
+          "reagent-tail-swap-compact",
+          "reagent-tail-swap-indented"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "conditions",
+    "node": "dataset.conditionalqa",
+    "title": "Сверить условный ответ",
+    "steps": [
+      {
+        "node": "dataset.conditionalqa",
+        "title": "Связать вопрос с документом",
+        "text": "Запись `scenario` и `question` сопоставляется с сохранённым документом по `url`."
+      },
+      {
+        "node": "case.conditional-example",
+        "title": "Открыть вход и эталон",
+        "text": "Эталон содержит ответ и условие, оставшееся открытым.",
+        "sources": [
+          "conditional-input",
+          "conditional-reference"
+        ]
+      },
+      {
+        "node": "case.conditional-example",
+        "title": "Проверить изменение условий",
+        "text": "Записанная проверка использует вручную изменённые варианты ответа.",
+        "sources": [
+          "conditional-scoring"
+        ]
+      }
+    ]
+  }
+]

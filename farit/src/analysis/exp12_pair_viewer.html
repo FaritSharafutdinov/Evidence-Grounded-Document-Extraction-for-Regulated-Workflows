@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EXP-12 · Все пары для сравнения верификаторов</title>
+<style>
+:root{--bg:#f2f6f5;--ink:#142e36;--muted:#4c646a;--line:#c7d8d7;--accent:#14646a}
+*{box-sizing:border-box}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,sans-serif}
+.wrap{max-width:1150px;padding-inline:24px;margin:auto}
+header{padding:36px 0 29px;background:#12383f;color:#f0f8f8}
+header p{margin:0;max-width:67ch;color:#d1e7e7}
+h1{margin:0 0 .4rem;font-size:clamp(1.9rem,4.5vw,3rem);line-height:1.12;letter-spacing:-.035em}
+h2{font-size:clamp(1.35rem,3vw,1.82rem);line-height:1.23;margin:.2rem 0 1rem}
+h3{font-size:1.03rem;margin:.65rem 0 .4rem}
+h4{font-size:.95rem;margin:0 0 .5rem}
+p{margin:.5rem 0}
+a{color:var(--accent);text-underline-offset:.16em}
+a:focus-visible,select:focus-visible,summary:focus-visible,.table-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.toolbar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+.toolbar .wrap{display:flex;align-items:center;gap:.65rem;min-height:53px}
+.toolbar .wrap{flex-wrap:wrap;padding-block:.45rem}
+label{font-weight:650}
+select{max-width:100%;font:inherit;color:var(--ink);border:1px solid #9bb7ba;background:white;padding:.35rem .5rem;border-radius:.35rem}
+.table-scroll{overflow:auto;margin:.8rem 0 1.35rem}
+table{width:100%;border-collapse:collapse;background:white;font-size:.88rem}
+caption{text-align:left;font-weight:650;margin-bottom:.35rem}
+th,td{text-align:left;vertical-align:top;padding:.6rem .65rem;border:1px solid var(--line)}
+thead th{background:#e1edec}
+tbody th{min-width:11rem}
+main{padding-block:1.2rem 2.5rem}
+.case{padding:1.1rem 1.25rem;background:white;border:1px solid var(--line);border-radius:.7rem;margin:0 0 1.1rem}
+.case-meta,.small,figcaption{color:var(--muted);font-size:.84rem}
+.case-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.1rem}
+.method-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+.verdict{background:#f6faf9;border:1px solid var(--line);border-radius:.42rem;padding:.65rem .75rem}
+.verdict p{font-size:.88rem}
+.parse-detail{color:#654719}
+.chip{display:inline-block;border-radius:12px;padding:.12rem .42rem;font-size:.78rem;font-weight:650;line-height:1.35;background:#e7eeee;color:#365056}
+.chip.supported{background:#dceee4;color:#185541}
+.chip.error{background:#f7e2dc;color:#862f25}
+.chip.review{background:#f8eac9;color:#77531b}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:.25rem .55rem;margin:.5rem 0}
+dt{color:var(--muted)}
+dd{margin:0;overflow-wrap:anywhere}
+blockquote{border-left:3px solid #4d9c99;background:#eaf4f2;margin:.45rem 0 .75rem;padding:.6rem .75rem;white-space:pre-wrap}
+figure{margin:.6rem 0;align-self:start}
+img{display:block;width:auto;max-width:100%;height:auto;border:1px solid var(--line);border-radius:.32rem}
+figcaption{margin-top:.35rem}
+details{margin-top:.65rem;border:1px solid var(--line);border-radius:.35rem;padding:.45rem .55rem}
+summary{cursor:pointer;font-weight:620}
+pre{background:#153a42;color:#eff8f8;font-size:.8rem;max-height:25rem;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;padding:.75rem;border-radius:.3rem}
+[hidden]{display:none!important}
+@media(max-width:680px){.wrap{padding-inline:13px}.case-grid,.method-grid{grid-template-columns:1fr}.case{padding:.85rem}.toolbar .wrap{gap:.45rem}.toolbar label{font-size:.84rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Все 26 пар из EXP-12</h1>
+<p>Четыре метода проверяют одни и те же пары «утверждение + цитата». Здесь 22 основных кейса и 4 дополнительных проверки контекста предыдущей страницы.</p>
+<!-- REPORT -->
+</div></header>
+<div class="toolbar"><div class="wrap">
+<label for="method">Показать</label>
+<select id="method"><option value="all">Все четыре метода</option><!-- OPTIONS --></select>
+<label for="group">Набор</label>
+<select id="group"><option value="all">Все кейсы</option><option value="standard">22 основных</option><option value="context">4 проверки контекста</option></select>
+</div></div>
+<main class="wrap">
+<p>В таблице показаны исходные результаты EXP-12 после строгого разбора. «На ревью» может означать как вердикт модели, так и нарушение формата. В карточке видно, какой случай перед нами. Четыре проверки контекста посчитаны отдельно от основной таблицы в отчёте.</p>
+<div class="table-scroll" role="region" aria-label="Сводка вердиктов" tabindex="0"><table>
+<caption>Выбери кейс для просмотра страницы и ответов</caption>
+<thead><tr><th scope="col">Пара</th><th scope="col">Эталон</th><!-- HEADINGS --></tr></thead>
+<tbody><!-- ROWS --></tbody>
+</table></div>
+<!-- CASES -->
+<!-- MORE -->
+</main>
+<script>
+const select = document.getElementById("method");
+const group = document.getElementById("group");
+const filtered = document.querySelectorAll("[data-method]");
+const cases = document.querySelectorAll("[data-case]");
+function applyFilters() {
+  for (const item of filtered) item.hidden = select.value !== "all" && item.dataset.method !== select.value;
+  for (const item of cases) item.hidden = group.value !== "all" &&
+    (group.value === "standard") !== (item.dataset.group === "standard");
+}
+select.addEventListener("change", applyFilters);
+group.addEventListener("change", applyFilters);
+window.addEventListener("hashchange", () => {
+  const target = document.getElementById(location.hash.slice(1));
+  if (target?.hidden) {
+    group.value = "all";
+    applyFilters();
+    target.scrollIntoView();
+  }
+});
+</script>
+</body>
+</html>

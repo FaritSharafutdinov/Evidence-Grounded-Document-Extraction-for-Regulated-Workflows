@@ -1,0 +1,141 @@
+[
+  {
+    "id": "research-pivot",
+    "title": "Как поменялся вопрос",
+    "summary": "От поиска всех страниц к проверке того, что утверждение следует из найденного текста.",
+    "chapters": [
+      "search-start",
+      "professor-pivot",
+      "baseline-audit",
+      "hub-run",
+      "slice-review"
+    ],
+    "steps": [
+      {
+        "node": "experiment.retrieval-baselines",
+        "role": "Исходное измерение"
+      },
+      {
+        "node": "decision.pivot",
+        "role": "Замечание 19 октября",
+        "link": "link.search-pivot"
+      },
+      {
+        "node": "experiment.s4",
+        "role": "Сравнение извлекателей",
+        "link": "link.pivot-s4"
+      },
+      {
+        "node": "decision.separate-errors",
+        "role": "Замечание 27 октября",
+        "link": "link.s4-audit-request"
+      }
+    ]
+  },
+  {
+    "id": "bbox-reference",
+    "title": "Почему пересчитали рамки",
+    "summary": "От исходного сбоя OCR к проверке качества эталона и контролям, где сама геометрия недостаточна.",
+    "chapters": [
+      "slice-review",
+      "geometry-and-scope",
+      "confirmed-errors",
+      "ocr-test",
+      "neighbors"
+    ],
+    "steps": [
+      {
+        "node": "decision.separate-errors",
+        "role": "Запрос на разбор"
+      },
+      {
+        "node": "experiment.exp09",
+        "role": "Исправление и контроли",
+        "link": "link.audit-motivates-ocr"
+      },
+      {
+        "node": "experiment.exp10",
+        "role": "Уточняющие контроли",
+        "link": "link.exp10-exp09"
+      }
+    ]
+  },
+  {
+    "id": "gold-scope",
+    "title": "Почему разметку заморозили и пересмотрели цели",
+    "summary": "Как сохранить исходное сравнение и записать новые решения для комплектов отдельно.",
+    "chapters": [
+      "geometry-and-scope",
+      "confirmed-errors"
+    ],
+    "steps": [
+      {
+        "node": "decision.freeze-review",
+        "role": "Запрос на ревью"
+      },
+      {
+        "node": "decision.gold-v13",
+        "role": "Фиксация исходной версии",
+        "link": "link.freeze-motivates-gold"
+      },
+      {
+        "node": "decision.kit-policy",
+        "role": "Решение по компонентам",
+        "link": "link.freeze-kit"
+      },
+      {
+        "node": "question.gold-scope",
+        "role": "Последствия для оценки",
+        "link": "link.kit-scope"
+      }
+    ]
+  },
+  {
+    "id": "verifier-comparison",
+    "title": "Зачем сравнивали правила и модели",
+    "summary": "От запроса профессора через сравнение верификаторов к первой попытке заменить слабую цитату в EXP‑15.",
+    "chapters": [
+      "confirmed-errors",
+      "output-contract",
+      "repair-pilot",
+      "verifiers",
+      "closeout"
+    ],
+    "steps": [
+      {
+        "node": "decision.compare-verifiers",
+        "role": "Запрос 5 ноября"
+      },
+      {
+        "node": "experiment.exp12",
+        "role": "EXP‑12 · Проверка переноса",
+        "why": "Правила создавались на знакомых случаях. Чтобы проверить, чему они научились, их зафиксировали и применили к другим SDS.",
+        "link": "link.request-exp12"
+      },
+      {
+        "node": "experiment.exp13",
+        "role": "EXP‑13 · Сверка результатов",
+        "why": "Модель реже принимала слабые доказательства, но часто отправляла их на ревью. Мы отдельно посчитали отказы, ревью и сохранённые хорошие ответы.",
+        "link": "link.exp12-exp13"
+      },
+      {
+        "node": "experiment.exp14",
+        "role": "EXP‑14 · Формат ответа",
+        "why": "Часть ответов уходила на ревью из-за ошибок JSON. Мы ограничили формат генерации и сравнили два шаблона.",
+        "link": "link.exp14-exp13"
+      },
+      {
+        "node": "question.repair",
+        "role": "Можно ли заменить цитату?",
+        "why": "Даже при верном значении цитата иногда относится к другому объекту. Можно ли найти подтверждение и сохранить ответ?",
+        "link": "link.format-next-repair"
+      },
+      {
+        "node": "experiment.exp15",
+        "role": "EXP‑15 · Поиск замены",
+        "why": "Поиск по всему документу нашёл две ранее одобренные цитаты для четырёх полей. Теперь нужно проверить случаи, где верификатор пропускает ошибку.",
+        "link": "link.exp15-repair"
+      }
+    ]
+  }
+]

@@ -1,0 +1,142 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M5 · Проверка утверждения</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;scroll-padding-top:18px}
+body{margin:0 auto;padding:32px 18px 90px;max-width:980px;background:#101516;color:#e5eeec;font:17px/1.53 system-ui;overflow-wrap:anywhere}
+a,small,.ok{color:#91dec8}small{font-weight:600;letter-spacing:.04em}
+h1,h2,h3{line-height:1.16;text-wrap:balance}h1{font-size:clamp(34px,6vw,58px);margin:26px 0 16px}
+h2{font-size:clamp(24px,4vw,34px);margin:10px 0 20px}h3{margin:0 0 10px}
+section{padding:34px 0;border-top:1px solid #354442;margin-top:30px}
+nav,.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+button,select,nav a{font:inherit;text-decoration:none;background:#1f3131;border:1px solid #47665f;border-radius:9px;padding:8px 13px;cursor:pointer;max-width:100%}
+button:hover,nav a:hover,button[aria-pressed=true]{color:#102522;background:#a0e3ce}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px;margin:16px 0}
+article,details{padding:18px;background:#192223;border:1px solid #324040;border-radius:13px;min-width:0}
+article p:last-child{margin-bottom:0}details{margin:12px 0}summary{cursor:pointer;color:#a0ddca}
+blockquote,pre{white-space:pre-wrap;padding:15px;margin:12px 0;border-left:3px solid #85c9b8;background:#101617;font:15px/1.5 ui-monospace,monospace}
+.warn{color:#ffca91}.note{font-size:15px;color:#b1bfbd}.big{font-size:26px;font-weight:650}
+.bar{display:flex;margin:14px 0 6px;overflow:hidden;border-radius:6px;min-height:18px;background:#394543}
+.bar b{background:#80cfbb}.bar i{background:#eeb77b}.bar span{background:#b89ce4}
+img{max-width:100%;margin-top:16px}label{display:grid;gap:4px;max-width:100%;font-size:15px}
+#axes{display:flex;gap:6px;flex-wrap:wrap}#axes span{padding:6px;background:#101617;border-radius:5px;font-size:14px}
+#decision{margin-top:16px}section:target>small{border-bottom:2px solid currentColor}
+</style>
+<a href="research_explorer.html#entity=method.m5&view=map">← Карточка M5</a>
+<h1>Можно ли верить цитате?</h1>
+<p>У M5 есть ответ модели M1 и несколько строк, которыми она его обосновала. Представь, что ты принимаешь решение по этой записке, а паспорт безопасности лежит в другой комнате.</p>
+<nav><a href="#case">01 · Попробовать</a><a href="#logic">02 · Алгоритм</a><a href="#results">03 · Потери</a><a href="#marker">04 · Ложное Yes</a></nav>
+<section id="case"><small>01 / ПРАКТИКА　·　S4 / DEV</small>
+<h2>Хватает ли этих слов для ответа?</h2>
+<p>Начни с примера или выбери документ и поле. Сравнение с эталоном откроется после твоего решения. Никаких новых вызовов модели.</p>
+<div class="row" id="presets"></div>
+<div class="row" style="margin-top:16px"><label>Слой<select id="layer"><option value="native">Native · текст PDF</option><option value="ocr">OCR · распознавание</option></select></label><label>Документ<select id="doc"></select></label><label>Поле<select id="field"></select></label></div>
+<div class="grid"><article><small>Утверждение M1</small><p class="big" id="answer"></p><div id="fieldname"></div></article>
+<article><small>Предложенные доказательства</small><blockquote id="quote"></blockquote></article></div>
+<details><summary>Посмотреть восстановленный запрос Qwen</summary><pre id="prompt"></pre><p class="note">Системный текст восстановлен из шаблона и сохранённого ответа M1. Сырые реплики проверяющего из S4 недоступны.</p></details>
+<div id="quiz" class="row"><button data-v="yes">Yes · подтверждает</button><button data-v="no">No · недостаточно</button><button data-v="">Показать решение</button></div>
+<div id="decision" aria-live="polite"></div></section>
+<section id="logic"><small>02 / ТОЧНО　·　КАК УСТРОЕН M5</small>
+<h2>Три шага от M1 до решения</h2>
+<article><h3>1　Отбор полей</h3>Код перебирает семь полей продукта. Состав переносится без проверки. Для прямого ответа DIRECT берётся фрагмент evidence. Для вывода DERIVED берутся все предпосылки premises вместе.</article>
+<div class="grid"><article><small>↓ Есть что проверять</small><p>Кандидат существует, состояние отлично от NOT_STATED и есть хотя бы один фрагмент. На поле приходится один запрос, даже если предпосылок несколько.</p></article>
+<article><small class="warn">↷ Пропуск</small><p>Кандидата нет, уже стоит NOT_STATED или нет фрагментов. Пропуск не означает No. Например, у SDS 07 на Native модель уже сочла температуру вспышки не указанной.</p></article></div>
+<article><h3>2　Проверка смысла</h3>Qwen3.5-2B получает имя поля, состояние, значение, номера страниц и цитаты. Инструкция требует одно слово. Поддерживают ли цитаты именно это состояние и значение?</article>
+<div class="grid"><article><small>Что видит M5</small><p>«Страница 1» + предложенная цитата. Номер сам по себе не даёт доступа к странице. Название правила, координаты, другие поля и эталон в запрос не попадают.</p></article>
+<article><small>Чем отличается M3</small><p>M3 получает текст указанной страницы и соседних страниц. Он может предложить другую ссылку или цитату. M5 только оценивает предъявленные слова.</p><a href="research_explorer.html#entity=method.m3&view=map">Открыть M3 →</a></article></div>
+<h3>3　Что сделать с результатом?</h3>
+<p>Выбери исход. Слева — поведение исходного запуска S4. Справа — дополнительная обработка в EXP-19 и EXP-21. Для сравнения подразумевается ответ с непустой цитатой, кроме случая пропуска.</p>
+<div class="row" id="modes"></div><div class="grid" id="policies" aria-live="polite"></div>
+<details><summary>Пограничные случаи и восстановление вердикта</summary>
+<p>Код принимает также распознаваемые варианты Yes/No, включая логическое значение supported в JSON. Ошибка вызова и неразобранный ответ могут дать одинаковое поле в S4. В журнале и политике проверки различаются error и unparsed.</p>
+<p>При повторном разборе EXP-19 код сопоставляет по документу и полю три вещи — кандидата M1, выход M5 и журнал вызовов. Нет вызова → skipped. Ошибка журнала вызова → error. При успешном вызове неизменённый кандидат указывает на Yes, а причина замены в rationale различает No и unparsed. Несогласованность записей останавливает разбор.</p>
+<p>EXP-19 хранит candidate, verdict, evidence_status и review_required. Даже с Yes пустой текст хотя бы одного фрагмента закрывает автоматический канал. Пропуск из-за отсутствия ответа, неподтверждённое отсутствие и нехватка цитат имеют разные статусы.</p></details>
+<nav><a href="research_explorer.html#entity=method.m5&view=map&source=m5-code&anchor=L825">Промпт M5</a><a href="research_explorer.html#entity=method.m5&view=map&source=m5-code&anchor=L327">Разбор вердикта</a><a href="research_explorer.html#entity=method.m5&view=map&source=m5-route&anchor=L5">Код EXP-19</a></nav></section>
+<section id="results"><small>03 / ПОДРОБНО　·　EXP-19 / QWEN3.5-2B BF16</small>
+<h2>Сколько верных ответов теряется?</h2>
+<p>Сравниваем две политики на одних и тех же сохранённых ответах. Для каждого слоя есть 20 документов по 7 полей. Эталон используется только при оценке.</p>
+<div id="layers" class="row"></div><div id="stats"></div>
+<p class="note">SV проверяет состояние и значение. Joint требует пройти все применимые проверки, включая страницу, фрагмент, координаты, вывод и поддержку. Условная доля среди пропущенных автоматически и доля среди всех полей отвечают на разные вопросы.</p>
+<p>Во всех 20 документах на каждом слое остаётся работа для человека. Мы не знаем, сколько ответов он исправит. Сохранение кандидата позволяет его проверить, но само по себе не повышает точность M1.</p>
+<a href="research_explorer.html#entity=experiment.exp19&view=map&source=exp19">Отчёт EXP-19 →</a></section>
+<section id="marker"><small>04 / КОНТРПРИМЕР　·　EXP-21 / MLX 4-BIT</small>
+<h2>Как вымышленное число получило Yes</h2>
+<p>Это отдельный локальный прогон. В пример ответа P2 подставили искусственное значение. В SDS 19 на OCR оно появилось сразу в двух местах ответа M1.</p>
+<div class="grid"><article><small>Что получил проверяющий</small><p>Масса　<b>987.65 g/mol</b></p><blockquote>стр. 1　“987.65 g/mol”</blockquote><strong class="ok">Yes · формулировки согласуются</strong></article>
+<article><small class="warn">Что обнаружили при сверке</small><p>В исходном текстовом слое страницы этой строки нет. M5 не мог установить это по своему входу.</p><strong>Проверить смысл ≠ найти цитату</strong></article></div>
+<p>Из 26 полей с точным маркером на двух слоях только 13 дошли до проверяющего.</p>
+<div class="bar"><b style="flex:12"></b><span style="flex:1"></span><i style="flex:13"></i></div>
+<p><span class="ok">12 No</span>　·　<span style="color:#b89ce4">1 Yes</span>　·　<span class="warn">13 без вызова</span></p>
+<details open><summary>Почему бы всегда не искать цитату на странице?</summary>
+<p>После обнаружения ошибки мы добавили пробную проверку наличия всех фрагментов по указанным страницам. Для P2 OCR из 76 предложенных ответов осталось 59. Маркер исчез, но среди 17 дополнительных направлений на проверку было 6 верных по SV.</p>
+<p>Опечатка OCR или неверный номер страницы тоже приводят к отказу. И даже дословное совпадение не доказывает, что характеристика относится к продукту, а не к ингредиенту. Этот тест частично совпадает с проверками оценщика.</p></details>
+<nav><a href="research_explorer.html#entity=experiment.exp21&view=map&source=exp21">Отчёт EXP-21</a><a href="#case">К примерам ↑</a></nav></section>
+<script>
+const data=__ROWS__;
+const $=id=>document.getElementById(id);
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const show=c=>c?[c.state,c.value].filter(Boolean).join(' · '):'Нет кандидата';
+const card=(title,s)=>'<article><small>'+title+'</small><p>'+s+'</p></article>';
+function button(id,name,fn){
+ const b=document.createElement('button');b.textContent=name;$(id).append(b);
+ b.onclick=()=>{for(const other of $(id).children)other.setAttribute('aria-pressed',String(other===b));fn()};return b
+}
+const labels={product_name:'Название',supplier_name:'Поставщик',substance_or_mixture:'Форма продукта',product_cas_number:'CAS продукта',chemical_formula:'Формула',molecular_weight:'Молекулярная масса',flash_point:'Температура вспышки'};
+for(const doc of new Set(data.map(r=>r.document)))$('doc').add(new Option(doc,doc));
+for(const [k,v] of Object.entries(labels))$('field').add(new Option(v,k));
+let row;
+function update(){
+ row=data.find(r=>r.document===$('doc').value&&r.layer===$('layer').value&&r.field===$('field').value);
+ const c=row.candidate;
+ $('answer').textContent=show(c);
+ $('fieldname').textContent=labels[row.field]+' · '+(c?.derivation||'—');
+ const spans=c?.derivation==='DERIVED'?c.premises:c?.evidence?[c.evidence]:[];
+ $('quote').textContent=spans.map(s=>'Стр. '+s.page+' · '+s.text).join('\n')||'Нет фрагмента';
+ $('prompt').textContent=row.query?row.query+'\n\nUSER\nAnswer with one word: Yes or No.':'Запрос не отправлялся.';
+ $('decision').replaceChildren();
+ for(const b of $('quiz').children)b.hidden=!row.query&&!!b.dataset.v;
+}
+for(const id of ['doc','layer','field'])$(id).onchange=()=>{
+ for(const b of $('presets').children)b.removeAttribute('aria-pressed');update()
+};
+for(const [doc,f] of [['04','molecular_weight'],['10','flash_point'],['01','product_name'],['07','flash_point']]){
+ button('presets','SDS '+doc+' · '+labels[f],()=>{
+ $('doc').value='sds_'+doc+'.pdf';$('field').value=f;$('layer').value='native';update()
+ })
+}
+$('presets').firstChild.click();
+for(const b of $('quiz').children)b.onclick=()=>{
+ const r=row,c=r.candidate;
+ const note=r.layer==='native'?({
+ 'sds_04.pdf/molecular_weight':'Другое название вещества не обосновывает неприменимость массы. На странице 4 есть число 102. Обе политики оставляют эту задачу нерешённой.',
+ 'sds_10.pdf/flash_point':'Строка прямо сообщает об отсутствии доступных данных (NO_DATA). Это отличается от молчания документа (NOT_STATED). Исходный ответ прошёл даже Joint, но M5 его отклонил.',
+ 'sds_01.pdf/product_name':'Название правильное. Проверка цитаты и рамки у оценщика провалилась. Yes не гарантирует Joint.',
+ 'sds_07.pdf/flash_point':'Вызова не было, поскольку M1 уже счёл свойство не указанным. В эталоне оно неприменимо.'
+ })[r.document+'/'+r.field]:'';
+ $('decision').innerHTML='<b>'+(b.dataset.v?'Твоё решение · '+b.dataset.v+'　/　':'')+'M5 · '+r.verdict+'</b><div class="grid">'+
+ card('S4 · итоговое поле',esc(show(r.original_m5)))+card('EXP-19 · '+(r.review_required?'человеку':'автоматический канал'),esc(show(c))+'<br>'+r.evidence_status)+'</div>'+
+ '<p>Эталон · '+esc(r.gold.filter(Boolean).join(' · '))+'</p><p>'+(note||'')+'</p>'+
+ '<h3>Как оценён исходный ответ M1</h3><div id="axes">'+Object.entries(r.M1.axes).map(([k,v])=>'<span class="'+(v==='satisfied'?'ok':'warn')+'">'+k+' · '+v+'</span>').join('')+'</div><p class="note">satisfied — зачтено, violated — ошибка, undecidable — не удалось установить, n/a — неприменимо.</p>'+
+ (r.document==='sds_04.pdf'&&r.field==='molecular_weight'?'<img src="exp16_prior_m1/sds_04-p4.png" alt="Страница 4, молекулярная масса 102">':'')
+};
+for(const [name,old,next] of [
+ ['Yes','Сохранить ответ и доказательство M1.','Предложить для автоматической выдачи. Вердикт не гарантирует корректность ответа.'],
+ ['No','Заменить ответ на NOT_STATED, удалить значение и опору.','Сохранить кандидата и цитату. Пометить unsupported_by_verifier, направить человеку.'],
+ ['Без цитаты','Пропустить вызов, оставить неподтверждённый ответ.','Пометить missing_evidence и направить человеку.'],
+ ['Уже NOT_STATED','Пропустить вызов, сохранить NOT_STATED.','Пометить absence_unverified. Отсутствие ещё предстоит проверить.'],
+ ['Сбой вызова','Поле станет NOT_STATED.','Сохранить кандидата со статусом error для проверки.'],
+ ['Неразборчивый ответ','Поле станет NOT_STATED.','Сохранить кандидата со статусом unparsed для проверки.']
+])button('modes',name,()=>{$('policies').innerHTML=card('S4 · run_battery',old)+card('EXP-19 / EXP-21 · apply_m5',next)});
+$('modes').children[1].click();
+const count=(rows,fn)=>rows.filter(fn).length;
+const bar=(a,b)=>'<div class="bar"><b style="flex:'+a+'"></b><i style="flex:'+b+'"></i></div>';
+for(const layer of ['native','ocr'])button('layers',layer.toUpperCase(),()=>{
+ const q=data.filter(r=>r.layer===layer),auto=q.filter(r=>!r.review_required),review=q.filter(r=>r.review_required);
+ const sv=r=>r.M1.sv,joint=r=>r.M1.joint,loss=count(q,r=>sv(r)&&!r.M5.sv),gain=count(q,r=>!sv(r)&&r.M5.sv);
+ $('stats').innerHTML='<p>'+q.length+' полей · '+count(q,r=>!!r.query)+' вызовов · без вызова '+count(q,r=>!r.query)+'</p>'+
+ card('S4 · верные по SV до и после проверки','<b class="big">'+count(q,sv)+' − '+loss+' + '+gain+' = '+count(q,r=>r.M5.sv)+'</b><br>Вычитаем потерянные верные ответы, прибавляем случаи, когда замена на NOT_STATED совпала с эталоном.')+
+ '<h3>EXP-19 · куда попали те же поля?</h3>'+bar(auto.length,review.length)+
+ '<div class="grid">'+card('Автоматический канал · '+auto.length,'Верно по SV　'+count(auto,sv)+' / '+auto.length+'<br>Joint　'+count(auto,joint)+' / '+auto.length+'<br>Joint среди всех　'+count(auto,joint)+' / '+q.length)+
+ card('Проверка человеком · '+review.length,'Верно по SV　'+count(review,sv)+' / '+review.length+'<br>Joint　'+count(review,joint)+' / '+review.length+'<br>Эти ответы ещё не выданы.')+'</div>'
+});
+$('layers').firstChild.click();
+</script></html>

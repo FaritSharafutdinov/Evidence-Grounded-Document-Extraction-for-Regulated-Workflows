@@ -387,6 +387,8 @@ def render_markdown(claims: list[dict], overclaim: dict, split: dict, derived: l
     lines.append(f"- split semantics ok: **{split['ok']}**")
     lines.append(f"- derived artifacts fresh: **{not derived}**")
     lines.append("")
+    lines.append("EXP-16–27 checks cover selected README statements only. The local replays require private dev inputs. See [replay instructions](../logs/TASK-096/README.md) and [M5 probes](../logs/TASK-097/README.md).")
+    lines.append("")
     lines.append("## Ledger")
     lines.append("")
     lines.append("| claim | status | expected | found | source | scope |")
@@ -436,7 +438,13 @@ def main() -> int:
     a = load_artifacts()
     doc_text = {key: path.read_text(encoding="utf-8") for key, path in DOCS.items()}
 
+    if __package__:
+        from .experiment_claims import experiment_claims, probe_claims
+    else:
+        from experiment_claims import experiment_claims, probe_claims
     claims = evaluate_claims(a, doc_text)
+    claims.extend(experiment_claims())
+    claims.extend(probe_claims())
     overclaim = {key: lint_overclaim(text) for key, text in doc_text.items()}
     split = check_split_semantics(doc_text["state"], doc_text["report"])
     derived = check_derived_freshness(a)

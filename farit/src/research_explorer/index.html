@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Research Knowledge &amp; System Explorer</title>
+  <style>/* STYLES */</style>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <div class="shell">
+    <aside class="rail" aria-label="Навигация по исследованию">
+      <a class="brand" id="brand" href="#entity=project">
+        <span class="brand-symbol" aria-hidden="true">✳</span>
+        <span>Карта<br>исследования</span>
+      </a>
+      <details class="rail-menu" id="rail-menu" open>
+        <summary>Направления</summary>
+        <nav id="areas" aria-label="Направления"></nav>
+      </details>
+      <details class="bookmarks" id="bookmarks" hidden>
+        <summary>Закладки</summary>
+        <nav id="bookmark-list" aria-label="Закладки"></nav>
+      </details>
+      <div class="rail-footer" id="rail-footer"></div>
+    </aside>
+    <div class="workspace">
+      <header class="top">
+        <nav id="breadcrumbs" aria-label="Путь по исследованию"></nav>
+        <div class="search-wrap">
+          <label class="sr-only" for="search">Поиск по исследованию</label>
+          <input type="search" id="search" placeholder="Поиск по исследованию" autocomplete="off" aria-controls="search-results">
+          <div id="search-results" class="search-results" hidden></div>
+        </div>
+      </header>
+      <nav id="views" class="views" aria-label="Представления исследования"></nav>
+      <p id="route-notice" class="route-notice" hidden></p>
+      <main id="main" tabindex="-1"></main>
+    </div>
+  </div>
+  <dialog id="document-reader" aria-labelledby="reader-title">
+    <header class="reader-header">
+      <h2 id="reader-title"></h2>
+      <button id="reader-close" class="quiet">Вернуться к исследованию</button>
+    </header>
+    <div class="reader-layout">
+      <section id="reader-explanation" aria-label="Объяснение" tabindex="0" hidden></section>
+      <aside id="reader-navigation" aria-label="Оглавление документа"></aside>
+      <div class="reader-scroll">
+        <p id="reader-provenance" class="muted"></p>
+        <article id="reader-content" class="markdown-document"></article>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="agent">
+    <form method="dialog" class="dialog-head">
+      <h2>Запрос агенту</h2>
+      <button class="quiet" aria-label="Закрыть">Закрыть</button>
+    </form>
+    <p id="agent-entity" class="muted"></p>
+    <label for="agent-action">Действие</label>
+    <select id="agent-action">
+      <option>Объяснить понятие</option>
+      <option>Сверить с источниками</option>
+      <option>Разобрать противоречие</option>
+      <option>Предложить проверку</option>
+      <option>Подготовить обновление документации</option>
+    </select>
+    <label for="agent-question">Вопрос или уточнение</label>
+    <input id="agent-question" type="text" placeholder="Например, что здесь ещё не проверено?">
+    <label for="agent-output">Текст для передачи агенту</label>
+    <textarea id="agent-output" rows="9" readonly></textarea>
+    <div class="button-row">
+      <button id="agent-copy">Скопировать</button>
+      <button class="quiet" id="agent-export">Скачать Markdown</button>
+    </div>
+    <p class="muted" id="copy-status" role="status"></p>
+  </dialog>
+  <script type="application/json" id="knowledge"><!-- KNOWLEDGE --></script>
+  <script>/* NETWORK */</script>
+  <script>/* GUIDE */</script>
+  <script>/* READING */</script>
+  <script>/* APP */</script>
+  <noscript>Включите JavaScript, чтобы пользоваться локальной картой.</noscript>
+</body>
+</html>

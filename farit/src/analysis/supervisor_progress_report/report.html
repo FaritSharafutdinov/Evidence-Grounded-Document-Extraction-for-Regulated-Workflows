@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SDS evidence evaluation | Research progress, 13 November 2026</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header><div class="wrap">
+  <p class="kicker">Farit Sharafutdinov · 13 November 2026</p>
+  <h1>What remains after correcting SDS evidence evaluation?</h1>
+  <p class="lead">Follow-up to the 5 November feedback on localization, annotation review, and verification.</p>
+</div></header>
+<nav aria-label="Report contents"><div class="wrap">
+  <a href="#summary">Overview</a><a href="#localization">1. Localization</a><a href="#review">2. Review</a><a href="#verification">3. Verification</a><a href="#viewers">Case viewers</a><a href="#next">Next steps</a><a href="#sources">Sources</a>
+  <button type="button" onclick="window.print()">Print / save PDF</button>
+</div></nav>
+<main class="wrap">
+<section id="summary">
+  <h2>Overview</h2>
+  <p>I wanted to distinguish three causes of a failed or misleading score: a mismatch in how boxes are measured, a problem with the reference annotation, and a citation that gives insufficient support for the answer. Each stage below fixes the inputs needed for the next comparison.</p>
+  <div class="summary-grid">
+    <a href="#localization"><span class="label">Localization replay</span><strong>@@COHORT@@</strong><span>Previous bbox-only failures recovered on fixed M4/OCR predictions.</span></a>
+    <a href="#review"><span class="label">Source review</span><strong>@@REVIEW_RANDOM@@</strong><span>Randomly sampled accepted predictions, followed by a broader review and separate annotation decisions.</span></a>
+    <a href="#verification"><span class="label">Verifier comparison</span><strong>@@MAIN_N@@</strong><span>Main EXP-12 cases. Simple rules and contextual models show different trade-offs.</span></a>
+  </div>
+  <p class="callout"><strong>Main conclusion.</strong> Correcting the box reference removes a measurable evaluation artifact. Source review still identifies genuine errors in evidence scope and qualification. The tested verifiers leave an open trade-off between rejecting insufficient citations and preserving well-supported answers. The results are limited to the development data and the protocols described below.</p>
+</section>
+
+<section id="localization">
+  <p class="kicker">Priority 1 · EXP-09 and EXP-10</p>
+  <h2>Correcting OCR localization</h2>
+  <p>I replayed the saved rule-based M4/OCR outputs against the frozen gold v1.3 text. The strict criteria in both layers were coverage ≥ 0.8 and intersection over union (IoU) ≥ 0.5. I projected each gold span onto exact occurrences on its OCR page and used overlap with the native gold box to identify the intended occurrence. In <code>sds_05</code>, the repeated product-name string had two permitted gold alternatives. Each native reference selected a distinct OCR occurrence, and the saved header citation matched one permitted alternative.</p>
+  @@BOX_TABLE@@
+  <p>Of the original passes, @@KEPT@@ remained passes and one became unresolved because of an exact OCR spacing mismatch in <code>sds_02</code>. The remaining @@UNCHANGED_FAIL@@ original failures remained failures. The relaxed native comparison lowered coverage to 0.5 and retained the 0.5 IoU threshold. The OCR token guard additionally requires at least 0.8 coverage for each reference token. The replay made zero new model calls.</p>
+  <figure>
+    <img src="@@CLIP_FIG@@" alt="Three source crops of the same flash-point row, with a full box and two boxes that exclude one complete word">
+    <figcaption><code>sds_07</code>, PDF page 4. The two word-clipped boxes still satisfy the strict OCR geometry thresholds. The word guard rejects both.</figcaption>
+  </figure>
+  @@CONTROL_TABLE@@
+  <p>The owner swaps use a named component and an explicit component-scoped reference. The result tests whether a fixed scorer can reject a swapped citation given that target. The clipped and enlarged boxes are constructed controls for localization behavior.</p>
+  <p class="callout"><strong>Implication for scoring.</strong> I retain same-layer references for diagnostics. The word guard also rejects a sufficient supplier citation in <code>sds_12</code> that leaves out the section number <code>1.3</code>. EXP-10 shows that expanding a box into whitespace or a neighboring field can produce identical geometry scores. A final criterion still needs a policy for essential text and allowed surrounding context.</p>
+  <p class="viewer-links"><a href="../exp09_negative_controls_viewer_20261106.html" target="_blank" rel="noopener">Inspect EXP-09 negative controls ↗</a><a href="../exp10_boundary_and_owner_controls_20261107.html" target="_blank" rel="noopener">Inspect EXP-10 boundary and ownership controls ↗</a></p>
+  <p class="source-line">Sources <a href="#ref-geometry">EXP-09 and EXP-10 artifacts</a></p>
+</section>
+
+<section id="review">
+  <p class="kicker">Priority 2 · Frozen v1.3 and separate review</p>
+  <h2>Reading the evidence behind accepted answers</h2>
+  <p>I froze gold v1.3, the saved M4/OCR predictions, and the corrected EXP-09 results. The initial review drew @@REVIEW_RANDOM@@ of @@PASSES@@ OCR-strict passes at random before source reading and separately recorded @@REVIEW_DISPUTED@@ targeted cases, with @@REVIEW_OVERLAP@@ overlaps. The expanded AI-assisted review covered @@REVIEW_TOTAL@@ unique records with one primary reading per case and targeted cross-checks. I adjudicated selected cases where the source interpretation or benchmark policy affected the outcome.</p>
+  <article class="example">
+    <h3>A03 · A supported answer with insufficient cited evidence</h3>
+    <p><code>sds_01</code> asks for product-level molecular weight. M4 returned <code>NOT_APPLICABLE</code> and cited <q>Average molecular weight: Not relevant</q> on page 4. The saved prediction passed the corrected joint evaluation. Its box covers @@A03_COVERAGE@@ of the native reference and 100% of the OCR reference. The row sits in the volatile organic compounds (VOC) subsection, so it concerns a narrower scope than the field asks for.</p>
+    <div class="fig-grid">
+      <figure><img src="@@VOC_FIG@@" alt="Source PDF crop showing Average molecular weight under the Volatile organic compounds heading"><figcaption>Saved citation · page 4, VOC subsection</figcaption></figure>
+      <figure><img src="@@MIXTURE_FIG@@" alt="Source PDF crop showing Chemical description: Mixture of substances"><figcaption>Alternative premise · page 1, explicit product form</figcaption></figure>
+    </div>
+    <p>The product-level state can be retained using the page 1 mixture declaration and the benchmark rule <code>identifier_undefined_for_form</code>. The EXP-11 reference marks the original citation insufficient and the alternative proof sufficient.</p>
+    <details><summary>Inspect the original and alternative verifier inputs</summary><div class="code-grid"><div><h4>Saved M4 answer and citation</h4><pre>@@A03_INPUT@@</pre></div><div><h4>Alternative proof</h4><pre>@@A03_FORM_INPUT@@</pre></div></div></details>
+  </article>
+  <div class="decision-grid">
+    <article><h3><code>sds_18</code> · Define the owner</h3><p>The cover identifies a kit of separately packaged components. The review candidate records <code>KIT</code> for the supplied product. Part A and Part B have the same recorded flash point on PDF pages 8 and 19, with a separate target for each component. Their CAS, formula and molecular weight are also reviewed at component scope.</p></article>
+    <article><h3><code>sds_19</code> · Document what the source establishes</h3><p><q>Concrete Admixture</q> is given as the use. The SDS has indirect clues about form. In this case they were judged insufficient to establish <code>MIXTURE</code>. The review delta records <code>UNDETERMINED</code> for document form and the scoped candidate carries <code>NOT_STATED</code> for the form field. CAS, formula and molecular weight were then checked individually.</p></article>
+  </div>
+  <p>Other review decisions illustrate why an evidence check needs context. In <code>sds_04</code>, the impurity statement is limited to impurities or stabilizers that contribute to classification. It cannot establish unrestricted composition completeness. For flash point in the same SDS, the full DOT-qualified statement and the separate explicit page 5 statement are both acceptable citations for this case.</p>
+  <p>The approved machine-readable delta yields @@TARGETS@@ candidate targets, including @@COMPONENTS@@ component targets. The saved flat M4 outputs match @@MATCHED@@ product target keys and supply no corresponding component predictions. These counts measure prediction coverage. Accuracy on the revised target set still requires a run.</p>
+  <p class="viewer-links"><a href="../sds_accepted_review_20261107/index.html" target="_blank" rel="noopener">Open the random sample and disputed cases ↗</a><a href="../sds_accepted_review_20261107/full_review_20261108.html" target="_blank" rel="noopener">Open the expanded source review ↗</a></p>
+  <p class="source-line">Sources <a href="#ref-review">Freeze, source review, and annotation decisions</a></p>
+</section>
+
+<section id="verification">
+  <p class="kicker">Priority 3 · EXP-11 to EXP-14</p>
+  <h2>Comparing verification methods on fixed evidence</h2>
+  <p>For each case I fixed the target owner, field, proposed answer, and citation. The new rules and both models received the same OCR context and component aliases where available. The legacy <code>support</code> baseline checks verbatim citation and lexical or registered-rule support. The new rules add explicit checks for ownership, qualifiers, and selected field-specific patterns. The contextual models return a verdict, cited owner, and reason. Invalid model responses go to <code>REVIEW</code>.</p>
+  <p>EXP-11 used @@PILOT_N@@ cases that informed rule design. It includes four saved joint passes with correct state and value and insufficient citations, drawn from two source families. EXP-12 froze the rules and used @@MAIN_N@@ main cases from other previously examined dev documents, plus @@CONTEXT_N@@ separate page-continuation probes. The main cases combine saved predictions with source-backed controls. Their counts describe this selected comparison. The ambiguous REF product-name case remains in the main table and is excluded from the clear saved-error subtotal.</p>
+  @@VERIFIER_TABLE@@
+  <p class="viewer-links"><a href="../exp12_all_pairs_en.html" target="_blank" rel="noopener">Inspect all EXP-12 cases across the four methods ↗</a></p>
+  <p>The rules matched the pilot reference and accepted @@RULES_FALSE@@ unsupported pairs on the follow-up. Qwen3.5 sent many pairs to review, including supported ones. Qwen2.5 and legacy support have the same EXP-12 totals and make different errors. Retention measures acceptance of supported claim–citation pairs. An insufficient citation can be rejected while its proposed answer is kept for review or repair.</p>
+  <details><summary>Results on saved predictions with sufficient or insufficient citations</summary>
+    @@SAVED_TABLE@@
+    <p>The insufficient EXP-11 cases are corrected joint passes with correct state and value. The insufficient EXP-12 cases had already failed corrected joint, while the legacy support axis passed. The two groups describe different paths into the review.</p>
+  </details>
+  <article class="example">
+    <h3>Ownership control · The same CAS under two targets</h3>
+    <div class="fig-grid">
+      <figure><img src="@@CAS_FIG@@" alt="Source PDF excerpt naming sodium chloride directly above CAS number 7647-14-5"><figcaption><code>sds_09</code>, PDF page 3. The composition entry names sodium chloride.</figcaption></figure>
+      <div><p>The saved M4 claim assigns the CAS number to the refill pack. The paired control asks for sodium chloride and holds the cited text and OCR context fixed. The expected verdicts are insufficient and sufficient respectively. Legacy support, the frozen rules, and Qwen2.5 accepted both. The saved refill-pack case had already failed full joint under EXP-09.</p>
+      <p>The original Qwen3.5 answer explains the owner mismatch, but omits <code>evidence_owner</code> and goes to review. The indented follow-up returns a valid rejection and names the refill pack in <code>evidence_owner</code>, while its reason identifies sodium chloride. This exposes an attribution error even with a correct binary decision.</p></div>
+    </div>
+    <details><summary>Inspect the model input excerpt and both raw Qwen3.5 outputs</summary>
+      <h4>Saved case input (OCR context and aliases omitted)</h4><pre>@@CAS_INPUT@@</pre>
+      <div class="code-grid"><div><h4>Original generation</h4><pre>@@CAS_RAW@@</pre></div><div><h4>Indented generation</h4><pre>@@CAS_INDENTED@@</pre></div></div>
+    </details>
+  </article>
+  <h3>Response format sensitivity</h3>
+  <p>EXP-13 also re-read only the verdict from saved outputs as a parser diagnostic. EXP-14 generated new answers with the same Qwen3.5 snapshot and rendered prompts, using two JSON constraints. Each allowed all three verdicts. The indented run was added after the compact outcome and uses the same cases.</p>
+  @@FORMAT_TABLE@@
+  <p>Both constraints fixed schema compliance. The compact format accepted every pair and the indented format rejected half of the supported main pairs. These outcomes show why the decoder format belongs in the experimental configuration. They provide a reason to fix it before evaluating new cases.</p>
+  <h3>Recorded cost</h3>
+  @@COST_TABLE@@
+  <p>Model wall time includes local setup and generation, including the continuation probes. Rule times sum execution on prepared inputs. Shared preparation and rule replay for EXP-11/12 took @@PREP_TOTAL@@ s. The original model runs took @@ORIGINAL_TOTAL@@ s combined and the two formatting follow-ups took @@FORMAT_TOTAL@@ s combined. API charges were $0. Electricity and reviewer time were unmetered.</p>
+  <p class="source-line">Sources <a href="#ref-verification">Protocols, saved responses, and independent recounts</a></p>
+</section>
+
+<section id="viewers">
+  <h2>Case viewers</h2>
+  <p>Open any viewer to inspect the source and decisions. The links open in separate tabs. If you received the ZIP, extract it and open <code>START_HERE.html</code> to keep the source-page links available offline.</p>
+  <div class="viewer-grid">
+    <article><h3><a href="../exp09_negative_controls_viewer_20261106.html" target="_blank" rel="noopener">EXP-09 · Negative controls ↗</a></h3><p>Inspect removed negations, Part A/B swaps, and enlarged or clipped boxes. Use the tabs <span lang="ru">«Удаление отрицания»</span> (negation), <span lang="ru">«Большие рамки»</span> (oversized), or <span lang="ru">«Обрезания»</span> (clipping).</p></article>
+    <article><h3><a href="../exp10_boundary_and_owner_controls_20261107.html" target="_blank" rel="noopener">EXP-10 · Boundary and ownership controls ↗</a></h3><p>Compare near-threshold boxes, matched whitespace, and same-page ownership swaps. The overlay toggles show the OCR reference, submitted box, and neighboring row.</p></article>
+    <article><h3><a href="../sds_accepted_review_20261107/index.html" target="_blank" rel="noopener">SDS review · Random and disputed cases ↗</a></h3><p>Choose <span lang="ru">«Случайная выборка»</span> for the random sample or <span lang="ru">«Известные спорные»</span> for targeted cases. <span lang="ru">«Вся страница»</span> switches from a crop to the full page.</p></article>
+    <article><h3><a href="../sds_accepted_review_20261107/full_review_20261108.html" target="_blank" rel="noopener">SDS review · Expanded source audit ↗</a></h3><p>Inspect the accepted predictions, review judgments, and linked SDS pages. <a href="../sds_accepted_review_20261107/full_review_20261108.html#A03" target="_blank" rel="noopener">A03</a> and <a href="../sds_accepted_review_20261107/full_review_20261108.html#R10" target="_blank" rel="noopener">R10</a> are good entry points. The viewer records the review snapshot. Later annotation decisions are summarized above.</p></article>
+    <article><h3><a href="../exp12_all_pairs_en.html" target="_blank" rel="noopener">EXP-12 · Full verifier comparison ↗</a></h3><p>Inspect all @@MAIN_N@@ main cases and @@CONTEXT_N@@ context probes. Filter by method or case set. Each case shows its source excerpt, claim, citation, reference rationale, verdicts, and raw model responses.</p></article>
+  </div>
+</section>
+
+<section id="next">
+  <h2>What remains open</h2>
+  <p>The current experiments establish distinct localization, annotation, and verification failure modes in SDS. The selected cases leave the frequency of these failures and the benefit of an end-to-end repair method open.</p>
+  <ol>
+    <li><strong>Finish the localization protocol.</strong> Define essential content and test the boundary against valid short citations, lost qualifiers, and unrelated neighboring rows.</li>
+    <li><strong>Evaluate the revised targets.</strong> Produce component-scoped predictions and report the new denominator alongside the frozen v1.3 comparison.</li>
+    <li><strong>Test evidence repair separately.</strong> On new source-reviewed dev cases, keep the proposed answer fixed, compare simple evidence replacement with a contextual method, and measure how often a correct answer gets sufficient new support. Record false rejections and cost with the decoder format fixed in advance.</li>
+  </ol>
+</section>
+
+<section id="sources">
+  <h2>Source and artifact index</h2>
+  <p class="small">Source excerpts and selected inputs and outputs are embedded above. Repository paths below identify the complete records.</p>
+  <dl>
+    <dt id="ref-geometry">Localization and controls</dt><dd><code>farit/experiments/EXP-09-bbox-negative-controls/README.md</code><br><code>farit/results/bbox_negative_controls_20261105.json</code><br><code>farit/experiments/EXP-10-boundary-and-owner-controls/README.md</code><br><code>farit/results/bbox_boundary_owner_controls_20261107.json</code></dd>
+    <dt id="ref-review">Annotation and accepted-answer review</dt><dd><code>farit/results/sds_accepted_review_20261107/freeze_manifest.json</code><br><code>farit/results/sds_accepted_review_20261107/selection.json</code><br><code>farit/results/sds_accepted_review_20261107/full_review_20261108.md</code><br><code>farit/decisions/DEC-009-sds-review-and-evaluation-policy.md</code><br><code>farit/results/sds_accepted_review_20261107/gold_v1.4_review_delta.json</code><br><code>farit/results/sds_accepted_review_20261107/scoped_dev_v1.4_candidate.json</code></dd>
+    <dt id="ref-verification">Verification and formatting</dt><dd><code>farit/experiments/EXP-11-sds-semantic-verification/cases.json</code><br><code>farit/experiments/EXP-12-frozen-verifier-transfer/case_results.md</code><br><code>farit/experiments/EXP-13-verifier-comparison-closeout/README.md</code><br><code>farit/experiments/EXP-14-qwen35-json-constraint/README.md</code><br><code>farit/logs/TASK-055/verifier-closeout.json</code><br><code>farit/logs/TASK-052/qwen35_2b/responses/CAS-saved.json</code><br><code>farit/logs/TASK-056/indented/responses/CAS-saved.json</code></dd>
+  </dl>
+</section>
+</main>
+<footer class="wrap">Evidence-Grounded Document Extraction for Regulated Workflows</footer>
+</body></html>

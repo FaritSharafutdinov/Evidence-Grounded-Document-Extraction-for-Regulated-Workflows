@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="TAC, ConditionalQA и MultiHiertt: что за данные, что размечено и какие части evidence-grounded extraction они позволяют проверить.">
+<title>Три датасета — что они проверяют в нашем исследовании</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar" aria-label="Навигация по отчёту">
+  <div class="brand"><span class="brand-mark" aria-hidden="true">↗</span> Evidence-grounded research</div>
+  <nav class="nav-list" role="tablist" aria-label="Разделы отчёта" aria-orientation="vertical">
+    <button class="nav-button" id="tab-overview" role="tab" aria-selected="true" aria-controls="overview" data-view="overview">Общий смысл<span>От исследовательского вопроса к данным</span></button>
+    <button class="nav-button" id="tab-tac" role="tab" aria-selected="false" aria-controls="tac" data-view="tac">TAC ADR<span>К чему относится уточнение</span></button>
+    <button class="nav-button" id="tab-conditional" role="tab" aria-selected="false" aria-controls="conditional" data-view="conditional">ConditionalQA<span>При каких условиях верен ответ</span></button>
+    <button class="nav-button" id="tab-multi" role="tab" aria-selected="false" aria-controls="multi" data-view="multi">MultiHiertt<span>Какие значения нужно объединить</span></button>
+    <button class="nav-button" id="tab-comparison" role="tab" aria-selected="false" aria-controls="comparison" data-view="comparison">Сравнение и вывод<span>Что берём в исследование</span></button>
+  </nav>
+  <div class="sidebar-note">SDS остаётся основным экспериментальным доменом. Здесь показано, какие отдельные способности можно проверить на других данных.</div>
+  <button class="print-button" id="print-report" type="button">Печать всего отчёта / PDF</button>
+</aside>
+
+<main class="main" id="main-content">
+<div class="topline"><span class="status">Данные и оценщики проверены</span><span>Обновлено · 3 ноября 2026</span></div>
+
+<section class="tab-panel" id="overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0">
+  <header class="panel-header">
+    <p class="eyebrow">Как перенести нашу задачу за пределы SDS</p>
+    <h1>Найти информацию —<br>сохранить её смысл.</h1>
+    <p class="lead">В трёх датасетах можно проверить разные части этой способности: правильно связать факты, сохранить условия и объединить нужные значения.</p>
+  </header>
+  <div class="question-card">
+    <p>Система нашла правильные слова. Поняла ли она, <strong>к чему они относятся</strong>, <strong>какие ограничения важны</strong> и <strong>как из них получается ответ</strong>?</p>
+  </div>
+  <p class="small" style="margin-top:12px">Это рабочая гипотеза нашего исследования. Следующий уровень — научиться обнаруживать и исправлять такие ошибки, если они остаются после сильных простых методов.</p>
+
+  <div class="section">
+    <div class="section-label">Три части исследовательской задачи</div>
+    <div class="concept-flow" aria-label="Декомпозиция исследовательской задачи">
+      <div class="concept-step"><span class="step-number">1</span><h3>Правильная связь</h3><p>Это свойство продукта или ингредиента? К какому упоминанию относится уточнение?</p><span class="map-dataset">TAC → связь с конкретным упоминанием</span></div>
+      <div class="concept-step"><span class="step-number">2</span><h3>Существенный контекст</h3><p>Меняет ли отрицание или условие то, какой ответ можно дать?</p><span class="map-dataset">ConditionalQA → условия ответа</span></div>
+      <div class="concept-step"><span class="step-number">3</span><h3>Объединение фактов</h3><p>Нужные ли строки и годы выбраны? Правильно ли объединены значения?</p><span class="map-dataset">MultiHiertt → числовая композиция</span></div>
+    </div>
+    <div class="method-band"><strong>Будущий метод: обнаружить ошибку → исправить ответ</strong><span>Эти датасеты дают эталон для отдельных подзадач. Эксперимент с обнаружением и исправлением нужно построить отдельно.</span></div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Выберите датасет, чтобы понять его на одном примере</div>
+    <div class="cards-three">
+      <article class="card dataset-card" data-dataset="tac"><div class="dataset-stripe"></div><p class="eyebrow">Инструкции к лекарствам</p><h3>TAC ADR</h3><p class="dataset-claim">«Те же слова» ещё не означают «правильная связь».</p><p>Реакции, отрицания и уточнения размечены как упоминания и связи между ними.</p><div class="count">Проверено: <strong>@@TAC_COUNT@@ документ</strong> в training-архиве</div><button class="dataset-action" data-view="tac">Посмотреть связь реакции и placebo →</button></article>
+      <article class="card dataset-card" data-dataset="conditional"><div class="dataset-stripe"></div><p class="eyebrow">Документы gov.uk и жизненные сценарии</p><h3>ConditionalQA</h3><p class="dataset-claim">Правильное «да» может быть неполным ответом.</p><p>К ответу приложены условия, которые ещё нужно выполнить или уточнить.</p><div class="count">Проверено: <strong>@@CONDITIONAL_COUNT@@ QA-примеров</strong> в dev</div><button class="dataset-action" data-view="conditional">Убрать условия и увидеть разницу →</button></article>
+      <article class="card dataset-card" data-dataset="multi"><div class="dataset-stripe"></div><p class="eyebrow">Финансовые отчёты и таблицы</p><h3>MultiHiertt</h3><p class="dataset-claim">Правильный ответ требует выбрать и объединить значения.</p><p>Есть вопросы, табличные факты и арифметические программы получения ответа.</p><div class="count">Проверено: <strong>@@MULTI_COUNT@@ QA-примера</strong> в dev</div><button class="dataset-action" data-view="multi">Пройти от двух таблиц к ответу →</button></article>
+    </div>
+    <p class="small" style="margin-top:14px">Объёмы относятся к локально проверенным частям. Документы и QA-примеры — разные единицы; эти числа не ранжируют качество или полезность датасетов.</p>
+  </div>
+  <div class="section cards-two">
+    <div class="soft-card"><h3>Что уже установлено</h3><p>Датасеты реальны, нужные структуры доступны, а возможности и границы оценщиков проверены по исходным файлам.</p></div>
+    <div class="soft-card"><h3>Что ещё предстоит установить</h3><p>Остаются ли содержательные ошибки у сильных простых методов и помогает ли наш подход их обнаруживать и исправлять.</p></div>
+  </div>
+</section>
+
+<section class="tab-panel" id="tac" role="tabpanel" aria-labelledby="tab-tac" tabindex="0">
+  <header class="panel-header dataset-header">
+    <p class="eyebrow">TAC 2017 · Adverse Drug Reaction</p>
+    <h2>К какому упоминанию<br>относится уточнение?</h2>
+    <p class="lead">TAC содержит фрагменты инструкций к лекарствам с разметкой реакций и связанных с ними уточнений. Здесь можно отделить поиск слов от правильного понимания связей между ними.</p>
+    <div class="tags"><span class="tag">Лекарственные инструкции, не истории пациентов</span><span class="tag">Проверенная часть: @@TAC_COUNT@@ training XML</span><span class="tag">Подзадача: связи и квалификация</span></div>
+  </header>
+
+  <div class="section-label">Что находится внутри датасета</div>
+  <div class="dataset-shape">
+    <div class="shape-step"><span>Документ</span><strong>Инструкция об определённом препарате</strong><p>Текст разделён на выбранные разделы, например о нежелательных реакциях и предупреждениях.</p></div>
+    <div class="shape-step"><span>Упоминания</span><strong>Реакции и уточняющие фразы</strong><p>Размечены тип и позиции в тексте: реакция, тяжесть, отрицание, класс препаратов и другие native категории.</p></div>
+    <div class="shape-step"><span>Связи</span><strong>Какое уточнение относится к какой реакции</strong><p>Gold соединяет конкретные вхождения. Одинаковые слова в другом месте не делают связи одинаковыми.</p></div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Теперь настоящий XML — без нашего JSON-адаптера</div>
+    <div class="cards-two">
+      <div class="soft-card"><h3>Mention — конкретное вхождение</h3><p>Это размеченный участок текста: реакция, тяжесть, отрицание или другое уточнение. По форме близко к <em>entity mention</em>. Два упоминания одной реакции в разных местах получают разные ID.</p></div>
+      <div class="soft-card"><h3>Reaction — запись для всего документа</h3><p>Это строка из итогового списка реакций по правилам TAC. У неё нет позиции в тексте. Внутри может быть <code>Normalization</code> — соответствие терминологии MedDRA.</p></div>
+    </div>
+  </div>
+
+  <div class="section card xml-lab" id="tac-xml-lab">
+    <div class="example-header"><div><p class="eyebrow">Официальный training · один файл целиком</p><h3>Как читать VIZAMYL.xml</h3></div><button class="native-download" id="download-tac-xml" type="button">Скачать исходный XML</button></div>
+    <p>В файле действительно сначала идёт текст, затем mentions, relations и reactions. Выбери блок слева: справа показан его <strong>полный исходный XML</strong> с номерами строк оригинального файла. Ниже можно переключить конкретный случай.</p>
+    <div class="xml-layout">
+      <nav class="xml-tree" aria-label="Блоки исходного XML">
+        <div class="xml-root"><code>@@TAC_ROOT@@</code><span>Препарат — метаданные Label, а не ещё один Mention.</span></div>
+        <button type="button" data-xml-block="Text" aria-pressed="false"><strong>Text</strong><span>@@TAC_TEXT_COUNT@@ раздела с исходным текстом</span></button>
+        <button type="button" data-xml-block="Mentions" aria-pressed="true"><strong>Mentions</strong><span>@@TAC_MENTION_COUNT@@ конкретных вхождений</span></button>
+        <button type="button" data-xml-block="Relations" aria-pressed="false"><strong>Relations</strong><span>@@TAC_RELATION_COUNT@@ связи между Mention ID</span></button>
+        <button type="button" data-xml-block="Reactions" aria-pressed="false"><strong>Reactions</strong><span>@@TAC_REACTION_COUNT@@ строк в итоговом списке</span></button>
+      </nav>
+      <div class="xml-source-panel"><div class="xml-source-heading"><strong id="xml-source-title">Оригинальный блок Mentions</strong><span class="small">Строки оригинала · перенос длинных строк только визуальный</span></div><div class="xml-code" id="tac-xml-source" tabindex="0" role="region" aria-label="Оригинальный XML с номерами строк"></div></div>
+    </div>
+    <p class="xml-block-explanation" id="xml-block-explanation" aria-live="polite"></p>
+    <p class="small">Подсветка отмечает строки выбранного ниже случая. Атрибуты и значения взяты из XML; пояснения находятся вне кода. Скачиваемый файл сохраняет исходные байты.</p>
+
+    <div class="section-label">Три случая из этого же файла</div>
+    <div class="segmented" role="group" aria-label="Пример для разбора XML">
+      <button type="button" data-xml-case="severity" aria-pressed="true">Тяжесть: serious</button>
+      <button type="button" data-xml-case="repeated" aria-pressed="false">Два вхождения nausea</button>
+      <button type="button" data-xml-case="factor" aria-pressed="false">Hypothetical и cancer</button>
+    </div>
+    <p id="xml-case-summary" aria-live="polite"></p>
+    <div class="native-contexts" id="xml-case-contexts"></div>
+    <div class="xml-native-relation" id="xml-native-relation"></div>
+
+    <div class="native-level-grid">
+      <div><h3>Атрибуты выбранного Mention</h3><p class="small" id="xml-primary-caption"></p><dl class="field-grid" id="xml-mention-fields"></dl></div>
+      <div><h3>Отдельный блок Reaction</h3><pre id="xml-selected-reaction"></pre><div class="mapping-disclosure" id="xml-mapping-disclosure"></div><p class="small">Это запись Task 3. Вложенный <code>Normalization</code> нужен для Task 4: стандартное название и код MedDRA. <code>meddra_pt</code> — preferred term; <code>meddra_llt</code>, если есть, — lower-level term.</p></div>
+    </div>
+    <div class="notice"><strong>Что показывает этот случай.</strong> <span id="xml-case-takeaway"></span></div>
+    <p class="small" style="margin-top:15px"><strong>Осторожно с позициями:</strong> <code>start</code> начинается с нуля внутри распарсенного <code>Section</code>, а <code>len</code> задаёт длину в символах. Это не номера строк XML и не позиции в байтах. XML-парсер нормализует CRLF в LF; нельзя считать offsets по сырому XML-файлу.</p>
+  </div>
+
+  <div class="section cards-two">
+    <div class="card"><h3>Связи в XML: что хранится явно</h3><p><code>Mention.section="S1"</code> указывает на раздел. <code>Relation.arg1="M7"</code> и <code>arg2="M6"</code> указывают на mentions.</p><p>У <code>Reaction AR6</code> нет <code>mention_id</code>, <code>start</code> или <code>section</code>. Наше сопоставление с M7 по строке — пояснение, а не скрытая ссылка XML.</p><p class="small">Номер ID не задаёт соответствие: здесь M6 — serious, а AR6 — hypersensitivity reaction.</p></div>
+    <div class="card"><h3>Reaction не равна одному MedDRA-концепту</h3><p>В этом файле <code>AR6</code> и <code>AR9</code> — две записи для строк в единственном и множественном числе. Обе нормализованы к одному PT <code>10020751</code>.</p><pre id="xml-normalization-pair"></pre><p class="small" style="margin-top:10px">Значит, список различает строки реакций; он не обязан быть уникальным списком медицинских концептов.</p></div>
+  </div>
+  <div class="section task-layers"><h3>Зачем нужны оба уровня</h3><div class="cards-two"><div><strong>Tasks 1–2: где и с какими связями?</strong><p>Найти вхождения и их уточнения. Здесь можно проверить потерю serious или перенос уточнения к другому вхождению.</p></div><div><strong>Tasks 3–4: что входит в список документа?</strong><p>Получить итоговые строки реакций и сопоставить их MedDRA. Такой ответ сам по себе не сохраняет все позиции, отрицания и уточнения.</p></div></div><p class="small">Попадание в Reactions определяется native policy. Нельзя просто скопировать все AdverseReaction mentions или удалить всё Hypothetical. Список является эталоном задачи, а не доказательством медицинской причинности.</p></div>
+
+  <div class="section card">
+    <div class="example-header"><div><p class="eyebrow">Реальный пример · AFINITOR</p><h3>Событие произошло в группе плацебо</h3></div><span class="tag">training · M171 → M172</span></div>
+    <blockquote class="quote quote-original" lang="en">@@TAC_SENTENCE@@</blockquote>
+    <p class="inline-gloss">Смысл фрагмента: в группе плацебо была смерть из-за лёгочной эмболии. Одного упоминания реакции недостаточно, чтобы приписать её целевому препарату.</p>
+    <p class="demo-label">Учебная проверка: меняем ответ вручную, модель здесь не запускалась</p>
+    <div class="segmented" role="group" aria-label="Состояние связи в искусственном ответе">
+      <button type="button" data-tac-mode="reference" aria-pressed="true">Связь сохранена</button>
+      <button type="button" data-tac-mode="missing" aria-pressed="false">Связь потеряна</button>
+    </div>
+    <div class="attachment" id="tac-attachment">
+      <div class="entity"><span class="entity-role">Упоминание реакции</span><strong>pulmonary embolism</strong><small>лёгочная эмболия · M171</small></div>
+      <div class="edge"><span class="edge-caption" id="tac-edge-caption">Negated → Factor</span><span class="edge-line" aria-hidden="true"></span></div>
+      <div class="entity qualifier"><span class="entity-role">Уточнение о группе</span><strong>placebo</strong><small>плацебо · M172</small></div>
+    </div>
+    <div class="demo-result" aria-live="polite">
+      <div class="result-box"><span>Слова и их позиции</span><strong>Остаются правильными</strong></div>
+      <div class="result-box" id="tac-result-box"><span>Набор размеченных связей</span><strong id="tac-result-text">Соответствует gold</strong></div>
+    </div>
+    <p class="relation-meaning"><strong>Почему здесь Negated?</strong> В TAC события в placebo arm размечаются через <code>Negated → Factor</code>. Это правило аннотирования; оно не означает, что само событие не происходило.</p>
+    <details class="details"><summary>Посмотреть фактическую разметку и источник примера</summary><div class="details-content"><p><code>train_xml/AFINITOR.xml</code>, связь <code>RL49</code>, anchor <code>M171</code>, qualifier <code>M172</code>. Позиции заданы относительно текста раздела.</p><pre id="tac-native-json"></pre></div></details>
+  </div>
+
+  <div class="section cards-two">
+    <div class="card"><h3>Что именно дадим модели</h3><div class="io-row"><span class="io-label">Вход</span><span>Текст раздела и конкретное упоминание реакции.</span></div><div class="io-row"><span class="io-label">Выход</span><span>Все native уточнения, связанные с этим вхождением, и типы связей.</span></div><div class="io-row"><span class="io-label">Проверка</span><span>Какие связи пропущены, добавлены или присоединены неправильно относительно опубликованного gold.</span></div></div>
+    <div class="card"><h3>Чем это поможет нам</h3><p>Позволит проверить узкую версию ошибки принадлежности: <strong>уточнение найдено, но связано не с тем упоминанием</strong>.</p><p>В SDS аналогичная по смыслу опасность — перенести сведения с ингредиента на продукт. TAC даёт измеримую подзадачу связей, но не воспроизводит всю структуру продукта и ингредиентов.</p></div>
+  </div>
+  <div class="notice"><strong>Граница вывода.</strong> Вариант с заданным anchor не проверяет поиск самой реакции. Если дополнительно дать gold-кандидатов уточнений, это будет диагностическая подсказка, которую нужно явно назвать. Общую медицинскую истинность, произвольный вывод по нескольким документам и bbox этим не измеряем.</div>
+  <div class="section review-card"><strong>Кто размечал и как проверяли</strong><p>Обученные аннотаторы, включая двух врачей. Каждый выбранный раздел независимо размечали двое; разногласия согласовывали парами и всей группой. Это документированная проверка внутри команды создателей, без обещания внешней сертификации каждого случая. Для NLP-эксперимента принимаем опубликованный gold; медицинская переаннотация от тебя не требуется.</p></div>
+  <p class="footnote">Источники: <a href="https://bionlp.nlm.nih.gov/tac2017adversereactions/" target="_blank" rel="noopener noreferrer">официальная страница TAC</a> · <a href="https://bionlp.nlm.nih.gov/tac2017adversereactions/AnnotationGuidelines_TAC2017ADR.pdf" target="_blank" rel="noopener noreferrer">guidelines</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5789866/" target="_blank" rel="noopener noreferrer">статья о разметке</a></p>
+</section>
+
+<section class="tab-panel" id="conditional" role="tabpanel" aria-labelledby="tab-conditional" tabindex="0">
+  <header class="panel-header dataset-header">
+    <p class="eyebrow">ConditionalQA · ACL 2022</p>
+    <h2>При каких условиях<br>верен ответ?</h2>
+    <p class="lead">Вопросы о документах gov.uk дополнены жизненным сценарием. Нужно дать ответ и перечислить оставшиеся условия, которые сценарий ещё не разрешает.</p>
+    <div class="tags"><span class="tag">Сценарий + вопрос + документ</span><span class="tag">Проверенная часть: @@CONDITIONAL_COUNT@@ dev-примеров</span><span class="tag">Подзадача: условия ответа</span></div>
+  </header>
+  <div class="section-label">Что находится внутри датасета</div>
+  <div class="dataset-shape">
+    <div class="shape-step"><span>Вход</span><strong>Человек, его обстоятельства и вопрос</strong><p>Scenario задаёт уже известную информацию. Для ответа доступен исходный документ.</p></div>
+    <div class="shape-step"><span>Разметка ответа</span><strong>Один или несколько ответов с условиями</strong><p>К каждому ответу привязаны необходимые условия в виде исходных HTML-строк.</p></div>
+    <div class="shape-step"><span>Дополнительная разметка</span><strong>Evidence и отсутствие ответа</strong><p>Есть фрагменты документа и native not-answerable cases. Их семантика отличается от состояний SDS.</p></div>
+  </div>
+  <details class="details native-record"><summary>Как выглядит полная исходная JSON-запись dev-46</summary><div class="details-content"><p>Ниже все поля реальной записи. <code>url</code> связывает её с документом в отдельном <code>documents.json</code>; <code>scenario</code> и <code>question</code> — вход. <code>answers</code>, <code>evidences</code> и <code>not_answerable</code> — разметка.</p><p>Каждый элемент <code>answers</code> имеет вид <code>[текст ответа, [условия]]</code>. Условия — исходные HTML-строки, не наши придуманные entity ID. Содержимое документа хранится отдельно по URL.</p><button class="native-download" type="button" data-download-record="conditional">Скачать эту JSON-запись</button><pre class="native-json-source" id="conditional-original-record"></pre><p class="small">Значения и типы полей сохранены; отступы JSON переформатированы для чтения.</p></div></details>
+
+  <div class="section card">
+    <div class="example-header"><div><p class="eyebrow">Реальный пример · dev-46</p><h3>Можно ли стать волонтёром береговой охраны?</h3></div><span class="tag">gov.uk · ответ с условиями</span></div>
+    <div class="scenario-summary"><strong>Что известно из сценария:</strong> человеку 25 лет, у него есть свободное время, он описывает нормальный вес и отсутствие физических ограничений. Эти сведения не устанавливают выполнение всех требований из документа.</div>
+    <p>Gold отвечает <strong>yes</strong> и сохраняет следующие условия. Уже разрешённые сценарием условия повторять не требуется.</p>
+    <div class="selected-answer"><span>Основной ответ остаётся неизменным:</span><span class="answer-token">yes</span></div>
+    <p class="demo-label">Учебная проверка оценщика: снимите условия из искусственного ответа</p>
+    <div class="condition-list" id="condition-list">@@CONDITIONS@@</div>
+    <div class="score-grid" aria-live="polite">
+      <div class="score-box"><div class="score-label">Обычная точность ответа · EM</div><div class="score-value">100%</div><div class="meter" aria-hidden="true"><span></span></div></div>
+      <div class="score-box"><div class="score-label">Официальный F1 с условиями</div><div class="score-value" id="conditional-score">100%</div><div class="meter" aria-hidden="true"><span id="conditional-meter"></span></div></div>
+    </div>
+    <p class="condition-status" id="condition-status" aria-live="polite">Сохранены все 4 условия: искусственный ответ совпадает с reference.</p>
+    <p class="small">Это результаты официального оценщика на изменённых вручную ответах, не качество модели. При частичной потере условий F1 снижается постепенно; он не является строгой проверкой «всё или ничего».</p>
+    <details class="details"><summary>Оригинальные scenario, question и gold</summary><div class="details-content"><p class="small">Исходный сценарий:</p><p lang="en">@@SCENARIO@@</p><p class="small">Исходный вопрос:</p><p lang="en">@@CONDITIONAL_QUESTION@@</p><pre id="conditional-native-json"></pre><p class="small" style="margin-top:12px">Русские подписи — пояснения к примеру. Эталонные conditions сохраняются в исходных HTML-строках.</p></div></details>
+  </div>
+  <div class="section cards-two">
+    <div class="card"><h3>Что именно дадим модели</h3><div class="io-row"><span class="io-label">Вход</span><span>Scenario, question и исходный документ.</span></div><div class="io-row"><span class="io-label">Выход</span><span>Пары «ответ + оставшиеся условия», либо отсутствие ответа в native задаче.</span></div><div class="io-row"><span class="io-label">Проверка</span><span>Отдельно основной ответ и сохранение размеченных условий; лишние условия тоже могут ухудшить результат.</span></div></div>
+    <div class="card"><h3>Чем это поможет нам</h3><p>Это прямой тест <strong>потери существенного контекста</strong>: основной ответ может выглядеть правильным, хотя условия его применимости исчезли.</p><p>Можно изучать проверяющий проход: замечает ли он потерянные условия, восстанавливает ли их и не портит ли уже правильные ответы.</p></div>
+  </div>
+  <div class="notice"><strong>Граница вывода.</strong> Официальный scorer сравнивает исходные строки условий. Свободная переформулировка может быть наказана, поэтому нужен аккуратный адаптер выбора фрагментов. Предсказанный evidence отдельно в итоговом score не оценивается. Условия ответа не являются готовой разметкой всех возможных достаточных доказательств.</div>
+  <div class="section review-card"><strong>Кто размечал и как проверяли</strong><p>Для вопросов собирали несколько аннотаций; дополнительная группа пересматривала объединённые evidence и ответы, убирала лишнее и объединяла ответы. Авторы прямо не заявляют юридическую экспертную верификацию. Работаем с опубликованным reference как с NLP-датасетом, а не с актуальной юридической консультацией.</p></div>
+  <p class="footnote">Источники: <a href="https://github.com/haitian-sun/ConditionalQA" target="_blank" rel="noopener noreferrer">официальный репозиторий и оценщик</a> · <a href="https://aclanthology.org/2022.acl-long.253/" target="_blank" rel="noopener noreferrer">статья, включая процедуру review</a></p>
+</section>
+
+<section class="tab-panel" id="multi" role="tabpanel" aria-labelledby="tab-multi" tabindex="0">
+  <header class="panel-header dataset-header">
+    <p class="eyebrow">MultiHiertt · ACL 2022</p>
+    <h2>Какие значения выбрать<br>и как их объединить?</h2>
+    <p class="lead">Вопросы к финансовым отчётам требуют работать с текстом и таблицами, понимать заголовки и иногда брать данные из нескольких мест. Gold содержит ответ, supporting facts и программу вычисления для арифметических задач.</p>
+    <div class="tags"><span class="tag">Иерархические таблицы + текст</span><span class="tag">Проверенная часть: @@MULTI_COUNT@@ dev-примера</span><span class="tag">Подзадача: числовая композиция</span></div>
+  </header>
+  <div class="section-label">Что находится внутри датасета</div>
+  <div class="dataset-shape">
+    <div class="shape-step"><span>Документ</span><strong>Абзацы и исходные HTML-таблицы</strong><p>Число имеет смысл вместе со строкой, годом и заголовками. Есть и generated описания ячеек.</p></div>
+    <div class="shape-step"><span>Разметка фактов</span><strong>Ссылки на текст и табличные клетки</strong><p>Gold указывает supporting facts, выбранные аннотаторами.</p></div>
+    <div class="shape-step"><span>Разметка ответа</span><strong>Ответ и арифметическая программа</strong><p>Для числового ответа описаны операции над значениями. Есть также ответы-фрагменты текста.</p></div>
+  </div>
+  <details class="details native-record"><summary>Как выглядит полная исходная JSON-запись этого примера</summary><div class="details-content"><p>Структура записи: <code>uid</code>, <code>paragraphs</code>, <code>tables</code>, <code>table_description</code>, <code>qa</code>. Здесь сохранены все эти поля, включая исходные HTML-таблицы.</p><p><code>qa.text_evidence</code> — индексы в списке <code>paragraphs</code>. Ключ вроде <code>3-2-1</code> в <code>qa.table_evidence</code> обозначает table/row/cell в released разметке и используется в <code>table_description</code>; это не текстовое имя сущности. <code>qa.program</code> хранит операции над числами, но не все решения о выборе фактов.</p><button class="native-download" type="button" data-download-record="multi">Скачать эту JSON-запись</button><pre class="native-json-source" id="multi-original-record"></pre><p class="small">Значения и типы полей сохранены; отступы JSON переформатированы. Сгенерированные table_description сохраняются как часть оригинальной записи, а не выдаются за исправленные человеком описания.</p></div></details>
+
+  <div class="section card">
+    <div class="example-header"><div><p class="eyebrow">Реальный пример · средние расходы Fuel</p><h3>Взять Fuel за годы с положительным Wheelabrator</h3></div><span class="tag">Две исходные таблицы</span></div>
+    <p>Упрощённая схема показывает реальные строки и значения из gold-примера. Первая таблица задаёт выбор годов; вторая содержит значения для вычисления.</p>
+    <div class="segmented" role="group" aria-label="Этап получения ответа">
+      <button type="button" data-multi-step="0" aria-pressed="true">1 · Годы</button>
+      <button type="button" data-multi-step="1" aria-pressed="false">2 · Значения</button>
+      <button type="button" data-multi-step="2" aria-pressed="false">3 · Вычисление</button>
+    </div>
+    <div class="table-pair">
+      <div class="table-card"><div class="table-caption"><strong>Таблица A · отобрать годы</strong>Исходная Table 3</div><table class="data-table"><caption class="sr-only">Wheelabrator по годам</caption><thead><tr><th scope="col">Показатель</th><th scope="col">2013</th><th scope="col">2012</th><th scope="col">2011</th></tr></thead><tbody><tr><th class="table-row-label" scope="row">Wheelabrator</th><td data-wheel class="is-highlight">1</td><td data-wheel class="is-highlight">3</td><td data-wheel class="is-highlight">1</td></tr></tbody></table></div>
+      <div class="table-card"><div class="table-caption"><strong>Таблица B · взять Fuel</strong>Исходная Table 1, столбцы Amount</div><table class="data-table"><caption class="sr-only">Fuel по тем же годам</caption><thead><tr><th scope="col">Показатель</th><th scope="col">2013</th><th scope="col">2012</th><th scope="col">2011</th></tr></thead><tbody><tr><th class="table-row-label" scope="row">Fuel</th><td data-fuel>603</td><td data-fuel>649</td><td data-fuel>628</td></tr></tbody></table></div>
+    </div>
+    <div class="year-link" id="multi-year-links" aria-label="Связь таблиц по годам"><div><strong>2013</strong>1 &gt; 0 → Fuel 603</div><div><strong>2012</strong>3 &gt; 0 → Fuel 649</div><div><strong>2011</strong>1 &gt; 0 → Fuel 628</div></div>
+    <p class="multi-step-caption" id="multi-step-caption" aria-live="polite">Проверяем Wheelabrator в Table 3. Все три показанных года проходят условие &gt; 0.</p>
+    <div class="formula is-dim" id="multi-formula">(603 + 649 + 628) / 3 = <strong>626.66667</strong><small>Gold program: add → add → divide · округление до пяти знаков после точки</small></div>
+    <p class="small">В этом примере все три года подходят. Он наглядно показывает связывание таблиц и вычисление, но сам по себе не демонстрирует трудный отбор годов или необходимость каждого gold fragment.</p>
+    <details class="details"><summary>Оригинальный вопрос, supporting facts и программа</summary><div class="details-content"><p lang="en">@@MULTI_QUESTION@@</p><p><code>uid: 56b0aabd1b90483091414bcf1ba4799c</code></p><pre id="multi-native-json"></pre><p class="small" style="margin-top:12px">Числа и годы сверены с исходными HTML-таблицами. Схема не воспроизводит весь отчёт и все его заголовки.</p></div></details>
+  </div>
+  <div class="section cards-two">
+    <div class="card"><h3>Что именно дадим модели</h3><div class="io-row"><span class="io-label">Вход</span><span>Вопрос, текст и таблицы с сохранёнными заголовками.</span></div><div class="io-row"><span class="io-label">Выход</span><span>Ответ и программа; для отдельной проверки источников — также ссылки на использованные факты.</span></div><div class="io-row"><span class="io-label">Проверка</span><span>Правильность ответа/вычисления; выбор supporting facts оцениваем отдельно, с оговорками о полноте gold.</span></div></div>
+    <div class="card"><h3>Чем это поможет нам</h3><p>Позволит разложить ошибку на <strong>неверный выбор фактов</strong> и <strong>неверное вычисление</strong>.</p><p>Например, можно отдельно проверить вычислитель на заданных gold facts, затем на фактах, выбранных моделью. Первый вариант — диагностическая подсказка, а не равный по сложности end-to-end метод.</p></div>
+  </div>
+  <div class="notice"><strong>Главная граница оценщика.</strong> Итоговый официальный scorer оценивает ответ и выполнение программы, но не предсказанные доказательства. Правильное число не подтверждает правильность источников. Gold facts не установлены как минимальный и единственный достаточный набор: строгую полноту доказательства этим готовым benchmark пока не измеряем.</div>
+  <details class="details"><summary>Почему важно сохранить исходные таблицы</summary><div class="details-content"><p>Generated описания ячеек — результат предобработки. В одном проверенном примере они приписывают двум разным колонкам Net income один и тот же год, хотя исходная таблица содержит 2008 и 2007.</p><p>Поэтому канонический вход для наших проверок должен сохранять оригинальные заголовки, а не опираться только на такие описания. Это проверка представления данных, а не поручение заново размечать весь датасет.</p></div></details>
+  <div class="section review-card"><strong>Кто размечал и как проверяли</strong><p>Аннотаторы с финансовой подготовкой; каждый следующий проверял предыдущую работу, затем отдельный verifier проверял аннотации. Такая последовательная проверка описана авторами. Она отличается от независимой двойной разметки каждого примера и не гарантирует минимальность каждого набора supporting facts.</p></div>
+  <p class="footnote">Источники: <a href="https://github.com/psunlpgroup/MultiHiertt" target="_blank" rel="noopener noreferrer">официальный репозиторий и оценщик</a> · <a href="https://aclanthology.org/2022.acl-long.454/" target="_blank" rel="noopener noreferrer">статья и процедура контроля качества</a></p>
+</section>
+
+<section class="tab-panel" id="comparison" role="tabpanel" aria-labelledby="tab-comparison" tabindex="0">
+  <header class="panel-header"><p class="eyebrow">Что берём из каждого кандидата</p><h2>Три отдельных теста.<br>Один общий вопрос.</h2><p class="lead">Все три можно использовать, если заранее назвать конкретную проверяемую способность и не расширять выводы за пределы разметки.</p></header>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Сравнение пригодности датасетов"><table class="comparison"><thead><tr><th scope="col">Датасет</th><th scope="col">Наша конкретная проверка</th><th scope="col">Что пока не получаем</th></tr></thead><tbody>
+    <tr><td>TAC ADR</td><td><span class="readiness">Можно использовать</span><div class="comparison-claim">Правильно присоединять уточнения</div>Связь конкретного вхождения реакции с native qualifiers.</td><td>Общая принадлежность любых сущностей, медицинская истинность и произвольный multi-premise вывод.</td></tr>
+    <tr><td>ConditionalQA</td><td><span class="readiness">Можно использовать</span><div class="comparison-claim">Сохранять условия ответа</div>Ответ с учётом scenario, недостающие условия, native not-answerable.</td><td>Отдельная оценка всего evidence и все альтернативные достаточные доказательства.</td></tr>
+    <tr><td>MultiHiertt</td><td><span class="readiness">Можно использовать</span><div class="comparison-claim">Выбирать и комбинировать числа</div>Строки/годы/таблицы, ответ и арифметическая программа.</td><td>Строгая полнота доказательства; готовая финальная provenance-метрика.</td></tr>
+  </tbody></table></div>
+  <div class="section cards-two">
+    <div class="card"><h3>Общее ограничение</h3><p>Ни один из трёх датасетов напрямую не заменяет PDF page/bbox, cross-page grounding и ontology-правила SDS.</p><p>Наличие нескольких facts или relations ещё не доказывает необходимость нескольких независимых предпосылок.</p></div>
+    <div class="card"><h3>Общее применение</h3><p>Можно использовать reference для оценки исходного ответа, затем отдельно проверить проход обнаружения и исправления ошибок.</p><p>Нужно измерять и исправленные ошибки, и случаи, где проверка испортила правильный ответ, а также полную стоимость всех проходов.</p></div>
+  </div>
+  <div class="section"><div class="section-label">Как из пригодности данных прийти к научному результату</div>
+    <div class="decision-flow">
+      <div><span class="step-number">1</span><div><h3>Установить конкретную проблему в SDS</h3><p>Отделить содержательную ошибку от формата, геометрии и неоднозначности аннотации. SDS сохраняем основным setting.</p></div></div>
+      <div><span class="step-number">2</span><div><h3>Выбрать соответствующий внешний тест</h3><p>Связи → TAC; потеря условий → ConditionalQA; табличный выбор и арифметика → MultiHiertt. Подготовить прозрачный вход и выход.</p></div></div>
+      <div><span class="step-number">3</span><div><h3>Проверить сильные простые методы</h3><p>Установить, остаётся ли содержательная трудность. Уже просмотренные development cases не выдавать за независимую финальную оценку.</p></div></div>
+      <div><span class="step-number">4</span><div><h3>Проверить обнаружение и исправление</h3><p>Сравнить результат с исходным reader, учесть вред от лишних исправлений и затраты. Для обобщения нужны независимые evaluation cases и контроль пересечения исходных документов.</p></div></div>
+    </div>
+  </div>
+  <div class="question-card"><p><strong>Решение сейчас:</strong> сохранить все три кандидата для разных подзадач. Начинать с одного внешнего теста, соответствующего установленной проблеме в SDS, а не запускать три полноценные исследовательские ветки сразу.</p></div>
+  <div class="section"><h3>Что требуется от тебя</h3><p>Обязательной ручной проверки медицинской, финансовой или юридической правильности gold сейчас нет. Техническую адаптацию, проверки оценщиков и подготовку сравнений можно выполнить без неё.</p><p>Исследовательский выбор — какую конкретную ошибку сделать целью метода — остаётся содержательным решением, которое нужно обосновать наблюдениями и обсудить.</p></div>
+
+  <details class="details"><summary>Что проверено за этим отчётом</summary><div class="details-content"><p>Проверены @@TAC_COUNT@@ TAC training XML, @@CONDITIONAL_COUNT@@ ConditionalQA dev-примеров и @@MULTI_COUNT@@ MultiHiertt dev-примера: структура, ссылки на фрагменты и хеши сохранённых источников. Это объём структурной проверки, а не количество вручную разобранных трудных случаев.</p><p>На официальных сохранённых оценщиках проверены контролируемые изменения TAC relations и ConditionalQA conditions. MultiHiertt scorer прочитан статически, арифметический пример пересчитан независимо; полный официальный pipeline здесь не запускался.</p><p>Новые модели для этого отчёта не запускались. Более ранний локальный TAC smoke не доказывает остаточную трудность для сильных методов: там смешаны содержание, формат и обрывы генерации. SDS audit и TAC test не открывались.</p><p>Процессы human review документированы авторами. Это не обещание внешней экспертной сертификации всех labels или отсутствия любых ошибок.</p></div></details>
+  <div class="section"><div class="section-label">Первичные источники</div><div class="source-list">
+    <div class="source-item"><strong>TAC ADR</strong><a href="https://bionlp.nlm.nih.gov/tac2017adversereactions/" target="_blank" rel="noopener noreferrer">Данные и задачи</a><a href="https://bionlp.nlm.nih.gov/tac2017adversereactions/AnnotationGuidelines_TAC2017ADR.pdf" target="_blank" rel="noopener noreferrer">Правила разметки</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5789866/" target="_blank" rel="noopener noreferrer">Статья</a></div>
+    <div class="source-item"><strong>ConditionalQA</strong><a href="https://github.com/haitian-sun/ConditionalQA" target="_blank" rel="noopener noreferrer">Данные и оценщик</a><a href="https://aclanthology.org/2022.acl-long.253/" target="_blank" rel="noopener noreferrer">Статья</a><p class="small">Код проверен на commit 77bd2959…</p></div>
+    <div class="source-item"><strong>MultiHiertt</strong><a href="https://github.com/psunlpgroup/MultiHiertt" target="_blank" rel="noopener noreferrer">Данные и оценщик</a><a href="https://aclanthology.org/2022.acl-long.454/" target="_blank" rel="noopener noreferrer">Статья</a><p class="small">Код проверен на commit 45bd9ccd…</p></div>
+    <div class="source-item"><strong>Процедура подготовки</strong><a href="https://arxiv.org/abs/2609.00065" target="_blank" rel="noopener noreferrer">Scientific Agent Skills, Kassis et al., 2026</a><p class="small">Методический источник подготовки анализа; не доказательство пригодности датасетов.</p></div>
+  </div></div>
+  <p class="footnote">Исследовательские выводы основаны на сохранённых официальных development/training материалах. Доступность данных не заменяет условия их использования и перераспространения; сведения из исторических документов здесь служат NLP-примерами.</p>
+</section>
+
+<footer class="page-footer"><span>Понятный обзор · TAC / ConditionalQA / MultiHiertt</span><span>Работает без интернета; он нужен только для внешних ссылок.</span></footer>
+</main>
+</div>
+<script type="application/json" id="report-data">@@DATA@@</script>
+<script>@@SCRIPT@@</script>
+</body>
+</html>

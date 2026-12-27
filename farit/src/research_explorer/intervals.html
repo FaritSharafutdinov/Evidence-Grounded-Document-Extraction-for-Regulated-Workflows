@@ -1,0 +1,88 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EXP-16 · Сколько у нас наблюдений?</title>
+<style>
+*{box-sizing:border-box}body{margin:4vh auto;padding:0 18px;max-width:950px;background:#f4f3ec;color:#162f39;font:17px/1.48 system-ui}
+a,small{color:#24665f}h1{font-size:clamp(26px,4vw,39px);line-height:1.13;margin:18px 0}
+nav,.flex{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button{color:inherit;background:white;border:1px solid #c0cec9;border-radius:9px;padding:9px 13px;font:inherit;cursor:pointer}
+button[aria-pressed=true],#play{background:#163944;color:white}button:hover{outline:2px solid #d59a50}
+article{background:white;border-radius:18px;padding:clamp(12px,3vw,26px);margin:18px 0}
+#grid{display:grid;grid-template-columns:repeat(20,1fr);gap:4px;margin:12px 0}
+.col{display:grid;gap:4px;text-align:center;font-size:12px;min-width:0}
+.cell{border:0;padding:0;border-radius:4px;height:26px;background:#e6ebe9;transition:background .55s,transform .5s;transform:scale(.66)}
+.cell.on{transform:none;background:var(--ink);color:white;font-weight:bold}
+#info{background:#eff4f1;padding:12px;overflow-wrap:anywhere;border-radius:9px;font-size:15px}
+.track{height:10px;background:#e7eceb;border-radius:8px;position:relative;margin:12px 0 24px}
+.track i,.track b{position:absolute;background:#80c9bb;height:100%;border-radius:8px;transition:all .55s}
+.track b{background:#103748;width:5px;height:22px;top:-6px}
+#caption{min-height:3em}summary{cursor:pointer}#draw{color:#24665f}small{display:block}
+@media(max-width:600px){#grid{grid-template-columns:repeat(10,1fr)}.col{margin-bottom:5px}button{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<a href="../explorer_journey.html#16">← История исследования</a>　 EXP-16 / M1 · Native · Dev
+<h1>Сколько у нас наблюдений?</h1>
+<nav><button id="play">▶ Смотреть</button><span id="steps" class="flex"></span></nav>
+<p id="caption"></p>
+<article>
+<strong id="total"></strong>
+<small>Один столбец — один SDS, клетка — поле. Выбери клетку, чтобы увидеть ответ.</small>
+<div id="grid"></div><div id="legend"></div><p id="info"></p>
+<div id="metric"></div>
+<div class="track"><i id="band"></i><b id="point"></b></div>
+<div id="errors"></div>
+</article>
+<h2>Повтори одну выборку</h2>
+<p>Берём 20 документов с возвращением. Один SDS может попасть несколько раз, другой пропадёт. Его поля всегда идут вместе. Следи за тем, как меняется точность.</p>
+<button id="sample">↻ Вытянуть 20 SDS</button> <button id="reset">Исходные данные</button>
+<p id="draw"></p>
+<details open><summary>Как читать интервалы</summary>
+<p>Тёмная риска — доля правильных состояний и значений (SV). Полоса — ориентировочный 95% интервал на шкале от 0 до 100%. Для каждого среза пересчитываем долю по всем попавшим в него полям. Границы — процентили 2,5 и 97,5 по 100 000 выборок документов (seed 16). При нуле ошибок доля совпадений среди ошибок не определена, такие повторы для этой доли пропускаем.</p>
+<p id="diff"></p>
+<p>Это разведочный анализ. Сохраняем исходные частотные ответы и состав срезов. Он показывает чувствительность к весу документов при допущении их независимости. Малое число SDS, общий источник prior и подбор dev ограничивают перенос на новые документы. OCR здесь не учитывается повторно.</p>
+<a href="tables.md">Таблицы EXP-16</a></details>
+<script>
+const [rows,stats,delta]=__DATA__, $=id=>document.getElementById(id);
+const titles=['140 · Всё','71 · Расхождения','31 · Одна мода','19 · Значение'];
+const captions=[
+'Для каждого поля смотрим на ответы остальных 19 SDS. Самый частый ответ — prior. Сравниваем его с эталоном. В ответах M1 допускаем эквивалентные значения по правилам оценщика.',
+'Убираем 69 совпадений prior с эталоном. В 40 оставшихся полях все 19 ответов встречаются по одному разу. Выбор первого зависит от порядка файлов.',
+'Оставляем только случаи с единственным лидером по частоте. Здесь есть 19 напечатанных значений, 5 явных указаний неприменимости, 6 отсутствующих полей и 1 логический вывод.',
+'Приближаем 19 полей, где в тексте есть конкретное значение. Взгляни на столбцы 04 и 13. Пять ошибок сосредоточены в двух документах.'];
+let stage=0,timer=null;
+const fmt=x=>x.toFixed(1).replace('.',','), range=a=>a.map(fmt).join(' … '), id=d=>String(d+1).padStart(2,'0');
+function stop(){clearInterval(timer);timer=null;$('play').textContent='▶ Смотреть'}
+function inspect([d,s,r,f,g,p,m]){
+ $('info').textContent='SDS '+id(d)+' · '+f+'　|　Эталон '+g+'　|　Prior '+p+(s===1?' (ничья)':'')+'　|　M1 '+m;
+}
+titles.forEach((v,i)=>{let b=document.createElement('button');b.textContent=v;b.onclick=()=>{stop();show(i)};$('steps').append(b)});
+const cells=rows.map((row,i)=>{
+ if(i%7===0)$('grid').insertAdjacentHTML('beforeend','<div class="col">'+id(row[0])+'</div>');
+ let b=document.createElement('button');b.className='cell';b.setAttribute('aria-label',id(row[0])+' '+row[3]);
+ b.onclick=()=>{stop();inspect(row)};$('grid').lastChild.append(b);return b
+});
+function show(i){
+ stage=i;$('draw').textContent='';$('caption').textContent=captions[i];
+ Array.from($('steps').children).forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ let part=rows.filter(x=>x[1]>=i),n=part.length,[a,b,c]=[0,1,2].map(r=>part.filter(x=>x[2]===r).length);
+ cells.forEach((el,j)=>{
+ let [,s,r]=rows[j],active=s>=i;el.classList.toggle('on',active);
+ el.style.setProperty('--ink',['#11786d','#b34229','#705297'][r]);el.textContent=active?['✓','×','!'][r]:'';
+ el.style.transitionDelay=(j/500)+'s'
+ });
+ $('total').textContent=n+' полей · документов '+new Set(part.map(x=>x[0])).size;
+ $('legend').textContent='✓ Верно '+a+'　× Ошибка как у prior '+b+'　! Другая ошибка '+c;
+ inspect(part.find(x=>x[0]===3&&x[2]===1)||part[0]);
+ let [ci,err]=stats[i];
+ $('metric').textContent='Точность SV　'+a+'/'+n+' = '+fmt(100*a/n)+'%　·　центральные 95% повторов при фиксированном prior '+range(ci)+'%';
+ $('band').style.left=ci[0]+'%';$('band').style.width=(ci[1]-ci[0])+'%';$('point').style.left=100*a/n+'%';
+ $('errors').textContent=i===3?'7/7 ошибок совпали с prior. Всего 4 SDS с ошибками. При повторном отборе любой непустой набор этих ошибок снова даст 100%. Поэтому интервал здесь не показываем.':i===2?'Среди ошибок совпали с prior 14/17 (82,4%). Центральные 95% повторов при фиксированном prior '+range(err)+'%.':'При ничьей prior выбирает первый ответ. Сравнение с ним мало говорит о привычном ответе модели.';
+}
+$('play').onclick=()=>{if(timer)return stop();if(stage===3)show(0);$('play').textContent='Ⅱ Пауза';timer=setInterval(()=>{show(stage+1);if(stage===3)stop()},8500)};
+$('sample').onclick=()=>{
+ stop();let ids=Array.from({length:20},()=>Math.floor(Math.random()*20)),part=ids.flatMap(d=>rows.filter(x=>x[0]===d&&x[1]>=stage)),a=part.filter(x=>!x[2]).length;
+ $('draw').textContent=ids.map(id).join(' · ')+' → '+(part.length?a+'/'+part.length+' = '+fmt(100*a/part.length)+'%':'нет полей в срезе');
+};
+$('reset').onclick=()=>{stop();show(stage)};
+$('diff').textContent='На 19 полях точность выше, чем на 31, на 18,0 п. п. Парный интервал разности '+range(delta)+' п. п. В каждом повторе обе оценки используют те же SDS. Изменился состав полей, модель та же.';
+show(0)
+</script></html>

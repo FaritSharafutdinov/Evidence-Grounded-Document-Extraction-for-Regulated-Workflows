@@ -1,0 +1,844 @@
+{
+  "nodes": [
+    {
+      "id": "concept.answer",
+      "parent": "project",
+      "type": "concept",
+      "title": "Как устроен ответ SDS",
+      "status": "current",
+      "summary": "Для одного поля результат отвечает на два вопроса: что утверждаем и на чём это основано.",
+      "technical": "Claim здесь — состояние и значение для конкретного поля и объекта. Evidence — текст, страница и рамка. Для вывода по правилу хранятся отдельные цитаты-предпосылки.",
+      "deep": "Продукт, компонент и ингредиент могут встречаться в одном документе. Сначала определяем, о каком объекте задан вопрос. Затем читаем отдельно claim, evidence, способ вывода и вердикты оценщика.",
+      "sources": [
+        "thesis",
+        "schema",
+        "mass-pred"
+      ],
+      "notes": [
+        {
+          "title": "Вход → ответ → оценка",
+          "text": "PDF или текстовый слой → извлечение поля → claim и доказательство → сравнение с gold и проверка опоры. Для примера масса 102 — значение, MOLECULAR WEIGHT: 102 — цитата, страница 4 и координаты — локализация.",
+          "sources": [
+            "mass-pdf",
+            "mass-pred",
+            "mass-score"
+          ]
+        },
+        {
+          "title": "Что есть в JSON",
+          "text": "state и value описывают ответ; evidence или premises указывают источник; derivation и rule описывают способ вывода. confidence и rationale — дополнительные поля предсказания. Оценщик выдаёт отдельные axes и joint.",
+          "sources": [
+            "schema",
+            "scorer",
+            "mass-pred"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "concept.fields",
+      "parent": "concept.answer",
+      "type": "concept",
+      "title": "Поля продукта и строки состава",
+      "status": "current",
+      "summary": "Семь полей описывают продукт. Список ингредиентов хранится отдельно.",
+      "technical": "В v1.3 на документ приходится по одной цели для каждого из семи полей продукта. Строки состава оценивают отдельно. В кандидате v1.4 для части полей одного документа есть несколько целей, по одной на компонент.",
+      "deep": "Строки состава сопоставляются сначала по CAS, затем по нормализованному названию. CAS в строке §3 может принадлежать ингредиенту. Для product_cas_number нужна опора про продукт или отдельно запрошенный компонент.",
+      "sources": [
+        "ontology",
+        "thesis",
+        "dec009",
+        "corpus-gold"
+      ],
+      "table": {
+        "title": "Семь полей продукта",
+        "scope": "Состав из §3 — отдельный блок ингредиентов с названием, CAS или его состоянием, концентрацией и цитатой строки.",
+        "columns": [
+          "Ключ",
+          "Что ищем",
+          "Обычно где смотреть"
+        ],
+        "rows": [
+          [
+            "product_name",
+            "Название продукта",
+            "§1"
+          ],
+          [
+            "supplier_name",
+            "Поставщик паспорта",
+            "§1"
+          ],
+          [
+            "substance_or_mixture",
+            "Форма продукта",
+            "§1 или §3, иногда другие разделы"
+          ],
+          [
+            "product_cas_number",
+            "CAS целевого материала",
+            "§1 или §3 с проверкой принадлежности"
+          ],
+          [
+            "chemical_formula",
+            "Формула целевого вещества",
+            "По документу"
+          ],
+          [
+            "molecular_weight",
+            "Молекулярная масса",
+            "По документу"
+          ],
+          [
+            "flash_point",
+            "Температура вспышки",
+            "§9, возможны другие разделы"
+          ]
+        ],
+        "sources": [
+          "thesis",
+          "ontology",
+          "corpus-gold"
+        ]
+      }
+    },
+    {
+      "id": "concept.states",
+      "parent": "concept.answer",
+      "type": "concept",
+      "title": "Состояние поля · четыре варианта",
+      "status": "current",
+      "summary": "Для каждого поля выбираем один из четырёх вариантов: значение известно, источник явно сообщает об отсутствии данных, поле неприменимо или источник ничего о нём не устанавливает.",
+      "technical": "Только PRESENT несёт значение. NOT_APPLICABLE и NO_DATA требуют опоры. NOT_STATED означает молчание о целевом поле и сохраняется без цитаты.",
+      "deep": "Слова «N/A» нужно читать вместе с полем, объектом и условиями. Строчное n/a в оценке означает, что ось пропущена. При вердикте REVIEW в EXP‑12 пара утверждения и цитаты требует разбора, а исходный ответ сохраняется.",
+      "sources": [
+        "ontology",
+        "schema",
+        "dec009"
+      ],
+      "table": {
+        "title": "Одно поле, четыре состояния",
+        "scope": "Реальные примеры flash_point из замороженного gold v1.3.",
+        "columns": [
+          "Состояние",
+          "Когда ставим",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "PRESENT",
+            "Указано полезное значение",
+            "sds_08, стр. 9 · Flash point: 120 °C"
+          ],
+          [
+            "NO_DATA",
+            "Источник явно сообщает об отсутствии данных",
+            "sds_16, стр. 5 · Flash Point No information available"
+          ],
+          [
+            "NOT_APPLICABLE",
+            "Поле неприменимо по тексту или подтверждённому правилу",
+            "sds_04, стр. 5 · FLASH POINT: Not applicable"
+          ],
+          [
+            "NOT_STATED",
+            "Для целевого объекта утверждение о поле отсутствует",
+            "sds_02 · нет цитаты для flash_point"
+          ]
+        ],
+        "sources": [
+          "state-present",
+          "state-no-data",
+          "state-na",
+          "state-not-stated"
+        ]
+      }
+    },
+    {
+      "id": "concept.derivation",
+      "parent": "concept.answer",
+      "type": "concept",
+      "title": "Прямой ответ, вывод и отсутствие",
+      "status": "current",
+      "summary": "Прямой ответ опирается на явную цитату. Вывод указывает правило и его предпосылки.",
+      "technical": "EXPLICIT, ONTOLOGY, COMPOSITION_IMPLIED и ABSENT — категории эталона. DIRECT и DERIVED — способы оформления ответа извлекателя. Ось derivation сравнивает способ ответа с эталоном, а для DERIVED сравнивает ещё и rule.",
+      "deep": "Локализация выводного ответа зависит от групп предпосылок: достаточно одного варианта внутри роли, требуемые разные роли закрываются отдельно. Если реестр не смог сгруппировать эталон, исходный оценщик помечает такой случай и применяет упрощённое сравнение.",
+      "sources": [
+        "thesis",
+        "schema",
+        "registry",
+        "scorer"
+      ],
+      "table": {
+        "title": "Как категории gold соотносятся с предсказанием",
+        "scope": "Категории записаны отдельно от состояния поля.",
+        "columns": [
+          "Gold",
+          "В ответе",
+          "Что обосновывает ответ"
+        ],
+        "rows": [
+          [
+            "EXPLICIT",
+            "DIRECT",
+            "Цитата прямо сообщает значение или состояние"
+          ],
+          [
+            "ONTOLOGY",
+            "DERIVED",
+            "Например, форма смеси обосновывает неприменимость продуктовой формулы"
+          ],
+          [
+            "COMPOSITION_IMPLIED",
+            "DERIVED",
+            "Форма выводится из состава по правилу composition_implies_form"
+          ],
+          [
+            "ABSENT",
+            "Состояние NOT_STATED",
+            "Поле не заявлено, цитата и предпосылки отсутствуют"
+          ]
+        ],
+        "sources": [
+          "thesis",
+          "schema",
+          "registry",
+          "form-gold"
+        ]
+      }
+    },
+    {
+      "id": "concept.scoring",
+      "parent": "concept.answer",
+      "type": "concept",
+      "title": "Как оценщик проверяет ответ",
+      "status": "current",
+      "summary": "Сначала можно посмотреть, совпал ли ответ, затем где найдена цитата и достаточно ли она подтверждает утверждение.",
+      "technical": "Исходная оценка записывает семь осей. Проверка дословности ищет цитату в выбранном текстовом слое и передаёт результат в support. В strict joint все применимые оси должны пройти.",
+      "deep": "satisfied и n/a проходят совместное условие. violated и undecidable проваливают его. Отдельно публикуются знаменатели по всем полям и по полям, для которых gold содержит опору.",
+      "sources": [
+        "scorer",
+        "thesis",
+        "mass-score",
+        "slice-view"
+      ],
+      "table": {
+        "title": "Семь проверок · где смотреть результат",
+        "scope": "Сохранённый пример M4/OCR для molecular_weight в sds_04.",
+        "columns": [
+          "Ось",
+          "Что проверяет",
+          "Результат в примере"
+        ],
+        "rows": [
+          [
+            "state",
+            "Совпадает ли состояние с gold",
+            "PRESENT совпал"
+          ],
+          [
+            "value",
+            "Совпадает ли значение с учётом типа и допустимых вариантов",
+            "102 совпало"
+          ],
+          [
+            "page",
+            "Есть ли совпадение на эталонной странице",
+            "Стр. 4 совпала"
+          ],
+          [
+            "span",
+            "Совпадает ли текст с эталоном по токенам",
+            "Цитата совпала"
+          ],
+          [
+            "bbox",
+            "Достаточно ли пересечение рамок",
+            "Исходно провал по coverage"
+          ],
+          [
+            "derivation",
+            "Совпадают ли прямой/выводной способ и правило, если оно нужно",
+            "DIRECT соответствует EXPLICIT"
+          ],
+          [
+            "support",
+            "Поддерживает ли цитата собственное утверждение ответа по правилам оценщика",
+            "В цитате есть 102"
+          ]
+        ],
+        "sources": [
+          "scorer",
+          "mass-score",
+          "mass-ocr"
+        ]
+      },
+      "notes": [
+        {
+          "title": "Что именно означает verbatim",
+          "text": "Цитату ищут на заявленной странице в выбранном слое после нормализации. Это проверка факта присутствия текста. Дословный заголовок может оказаться бесполезным для данного утверждения.",
+          "sources": [
+            "textlayer",
+            "scorer",
+            "form-score"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "concept.support",
+      "parent": "concept.scoring",
+      "type": "concept",
+      "title": "Support · поддержка утверждения",
+      "status": "current",
+      "summary": "Исходный support проверяет, есть ли в приведённой цитате опора для утверждения самого извлекателя.",
+      "technical": "Verbatim проверяет, есть ли цитата на заявленной странице. Затем для DIRECT правила ищут значение, маркер состояния или категорию формы, а для DERIVED проверяют указанное правило и его предпосылки. Сравнение ответа с gold выполняют оси state и value.",
+      "deep": "Ось support может пропустить цитату с нужным значением о другом компоненте. В EXP‑12 этот исходный набор правил использовали как базовый метод и отдельно сравнили с правилами на владельцев и условия и с контекстными моделями.",
+      "sources": [
+        "scorer",
+        "form-score",
+        "exp12",
+        "exp13"
+      ],
+      "notes": [
+        {
+          "title": "Состояние и значение совпали, support остался undecidable",
+          "text": "M1/native ответил PRESENT / SUBSTANCE для sds_04. Он процитировал реальный заголовок раздела 1, поэтому verbatim прошёл. В заголовке нет формы продукта, поэтому support не смог её подтвердить.",
+          "sources": [
+            "form-score",
+            "form-gold",
+            "scorer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "concept.bbox",
+      "parent": "concept.scoring",
+      "type": "concept",
+      "title": "BBox · рамка на странице",
+      "status": "current",
+      "summary": "Координаты показывают, какой участок страницы выделил извлекатель.",
+      "technical": "Рамка записана как [x0, y0, x1, y1] в долях ширины и высоты страницы. В исходной оценке нужны coverage ≥ 0,8 и IoU ≥ 0,5 на эталонной странице. Для span пороги применяются к совпадению токенов.",
+      "deep": "Молекулярная масса в sds_04 проходит по bbox, если сравнить сохранённую OCR-рамку с OCR-эталоном. Относительно native-эталона coverage ≈ 65,2%, относительно OCR-эталона — 100%. Контроли EXP‑09 показали, что даже с OCR-эталоном рамка может пройти после обрезки целого слова.",
+      "sources": [
+        "schema",
+        "match",
+        "scorer",
+        "mass-ocr",
+        "exp09"
+      ],
+      "notes": [
+        {
+          "title": "Как читать два показателя",
+          "text": "Coverage делит пересечение на площадь эталона. IoU делит пересечение на объединение обеих рамок. Большая рамка может накрыть весь эталон и получить низкий IoU.",
+          "sources": [
+            "scorer",
+            "exp09"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case.score-mass",
+      "parent": "concept.scoring",
+      "type": "case",
+      "title": "От PDF до joint · масса в sds_04",
+      "status": "current",
+      "summary": "На странице 4 есть MOLECULAR WEIGHT: 102. Gold и сохранённый ответ M4/OCR согласны по состоянию и значению.",
+      "technical": "Открывайте PDF, JSON эталона, предсказание и запись оценщика. В исходной оценке bbox провален, остальные шесть осей проходят.",
+      "deep": "EXP‑09 пересчитал тот же ответ с OCR-эталоном: coverage и IoU стали 1, а joint прошёл. Это изменение оценки локализации при фиксированной цитате и ответе.",
+      "sources": [
+        "mass-pdf",
+        "mass-gold",
+        "mass-pred",
+        "mass-score",
+        "mass-ocr",
+        "exp09"
+      ],
+      "scoredExample": {
+        "label": "Масса · прямой ответ",
+        "score": "mass-score",
+        "prediction": "mass-pred",
+        "gold": "mass-gold",
+        "recheck": "mass-ocr"
+      }
+    },
+    {
+      "id": "concept.forms",
+      "parent": "concept.fields",
+      "type": "concept",
+      "title": "Форма продукта и применимость",
+      "status": "current",
+      "summary": "substance_or_mixture хранит категорию формы. Для CAS, формулы и молекулярной массы форма влияет на применимость.",
+      "technical": "Замороженный v1.3 использует SUBSTANCE, MIXTURE, ARTICLE и UNDETERMINED в словаре ProductForm. UNDETERMINED — неопределённая форма на уровне документа; само поле может иметь состояние NOT_STATED.",
+      "deep": "Для отдельного вещества эти идентификаторы применимы по схеме. Для смеси или изделия неприменимость требует опоры. Кандидат v1.4 вводит KIT для продукта и задаёт отдельные цели по компонентам; результаты v1.3 читаются в своём протоколе.",
+      "sources": [
+        "ontology",
+        "thesis",
+        "dec009",
+        "corpus-gold"
+      ],
+      "table": {
+        "title": "Категории формы",
+        "scope": "Форма — категория объекта. Состояние — отдельное свойство ответа на конкретное поле.",
+        "columns": [
+          "Категория",
+          "Что означает в benchmark"
+        ],
+        "rows": [
+          [
+            "SUBSTANCE",
+            "Отдельное вещество"
+          ],
+          [
+            "MIXTURE",
+            "Смесь веществ"
+          ],
+          [
+            "ARTICLE",
+            "Изделие, свойства которого зависят от его формы или конструкции"
+          ],
+          [
+            "UNDETERMINED",
+            "Форма на уровне документа не установлена"
+          ],
+          [
+            "KIT",
+            "Комплект компонентов в рабочем кандидате v1.4"
+          ]
+        ],
+        "sources": [
+          "ontology",
+          "dec009",
+          "corpus-gold"
+        ]
+      }
+    },
+    {
+      "id": "case.score-form",
+      "parent": "concept.derivation",
+      "type": "case",
+      "status": "diagnostic",
+      "title": "Форма совпала, цитата взята из заголовка",
+      "summary": "M1/native и gold дают SUBSTANCE для sds_04. В ответе — общий заголовок на стр. 1, а в gold — опора из раздела состава на стр. 2.",
+      "technical": "Эталон использует COMPOSITION_IMPLIED и composition_implies_form. Сохранённый DIRECT приводит подлинную строку, из которой форма не следует. Поэтому совпадение value, дословность и support имеют разные результаты.",
+      "deep": "Исходная оценка требует обе роли. В последующем ревью R05 проверили владельца строки со 100% и область оговорки о примесях. Оговорка касается классификации, а достаточность строки согласовали отдельно при установленной области состава продукта. В этой карточке показана исходная запись S4.",
+      "sources": [
+        "form-score",
+        "form-pred",
+        "form-gold",
+        "form-pdf",
+        "dec009"
+      ],
+      "scoredExample": {
+        "label": "Форма · вывод по составу",
+        "score": "form-score",
+        "gold": "form-gold",
+        "prediction": "form-pred"
+      }
+    },
+    {
+      "id": "case.score-absence",
+      "parent": "concept.states",
+      "type": "case",
+      "status": "observed",
+      "title": "Температура вспышки в документе не заявлена",
+      "summary": "M4/OCR и замороженный gold для sds_02 указывают NOT_STATED. Значение и цитата отсутствуют.",
+      "technical": "В записанном ответе стоит DIRECT как метка формата, но derivation не оценивается в этом случае. Page, span, bbox и support также получают n/a.",
+      "deep": "joint проходит на совпадении состояния и значения в сохранённой записи S4. Проверка не даёт свидетельства о локализации или успешном выводе. Если источник явно писал бы «no data available» о целевом поле, это был бы другой state: NO_DATA.",
+      "sources": [
+        "absence-score",
+        "absence-pred",
+        "state-not-stated",
+        "scorer"
+      ],
+      "scoredExample": {
+        "label": "Температура вспышки · отсутствие",
+        "score": "absence-score",
+        "prediction": "absence-pred",
+        "gold": "state-not-stated"
+      }
+    },
+    {
+      "id": "concept.evidence",
+      "parent": "concept.answer",
+      "type": "concept",
+      "title": "evidence · Что процитировано",
+      "status": "current",
+      "summary": "Опора ответа указывает, где и какими словами документ сообщает факт.",
+      "technical": "В каждой цитате есть page и text, при наличии координат есть bbox. DIRECT хранит цитату в evidence, DERIVED хранит цитаты в premises и указывает rule.",
+      "deep": "Page, span и bbox сверяют локализацию с эталоном. Verbatim проверяет присутствие текста в документе. Support проверяет связь текста с исходным утверждением.",
+      "sources": [
+        "schema",
+        "scorer",
+        "mass-pred"
+      ]
+    },
+    {
+      "id": "concept.state-present",
+      "parent": "concept.states",
+      "type": "concept",
+      "title": "PRESENT · Значение указано",
+      "status": "current",
+      "summary": "Документ даёт значение для поля. В эталоне flash_point для sds_08 указано 120 °C.",
+      "technical": "В записи есть state, значение и опора. Поле может быть заполнено прямой цитатой или выводом из предпосылок.",
+      "deep": "Оценка проверяет значение с учётом типа. Для чисел и единиц правила определены отдельно по полям.",
+      "sources": [
+        "state-present",
+        "ontology",
+        "scorer"
+      ]
+    },
+    {
+      "id": "concept.state-no-data",
+      "parent": "concept.states",
+      "type": "concept",
+      "title": "NO_DATA · Данных нет",
+      "status": "current",
+      "summary": "Источник прямо говорит, что данных по полю нет. В sds_16 для flash_point указано No information available.",
+      "technical": "Ответ содержит state = NO_DATA и value = null. Цитата указывает, где документ сообщает об отсутствии данных.",
+      "deep": "Короткий маркер читают вместе с названием поля и объектом, о котором говорит документ.",
+      "sources": [
+        "state-no-data",
+        "ontology",
+        "schema"
+      ]
+    },
+    {
+      "id": "concept.state-not-applicable",
+      "parent": "concept.states",
+      "type": "concept",
+      "title": "NOT_APPLICABLE · Поле неприменимо",
+      "status": "current",
+      "summary": "Характеристика неприменима к объекту. В sds_04 на стр. 5 указано FLASH POINT: Not applicable.",
+      "technical": "Ответ содержит state = NOT_APPLICABLE и value = null. Основание может быть явной фразой либо следовать из зарегистрированного правила и его предпосылок.",
+      "deep": "Применимость относится к конкретному полю и объекту. В результате сравнения n/a означает пропуск конкретной оси.",
+      "sources": [
+        "state-na",
+        "ontology",
+        "schema",
+        "scorer"
+      ]
+    },
+    {
+      "id": "concept.state-not-stated",
+      "parent": "concept.states",
+      "type": "concept",
+      "title": "NOT_STATED · Источник не устанавливает ответ",
+      "status": "current",
+      "summary": "В документе нет достаточного утверждения о поле для целевого объекта. В эталоне sds_02 flash_point размечен как NOT_STATED.",
+      "technical": "Ответ содержит state = NOT_STATED и value = null. Схема требует оставить цитату и предпосылки пустыми.",
+      "deep": "Когда gold и ответ совпадают по NOT_STATED и в обоих нет опоры, state и value проходят. Page, span, bbox, derivation и support получают n/a.",
+      "sources": [
+        "state-not-stated",
+        "absence-score",
+        "schema",
+        "scorer"
+      ]
+    },
+    {
+      "id": "concept.score-state",
+      "parent": "concept.scoring",
+      "type": "concept",
+      "title": "state · Состояние ответа",
+      "status": "current",
+      "summary": "Проверяет, совпало ли состояние ответа с эталоном.",
+      "technical": "Строгая ось требует совпадения меток. Оценщик отдельно вычисляет мягкий результат для разрешённого альтернативного состояния.",
+      "deep": "Оси state и value считаются отдельно. У ответа с неверным состоянием всё ещё может совпасть пустое значение.",
+      "sources": [
+        "scorer",
+        "absence-score",
+        "form-score"
+      ]
+    },
+    {
+      "id": "concept.score-value",
+      "parent": "concept.scoring",
+      "type": "concept",
+      "title": "value · Значение ответа",
+      "status": "current",
+      "summary": "Сверяет значение с эталоном по правилам для этого поля.",
+      "technical": "Для PRESENT сравниваются допустимые эталонные значения с учётом типа и числового допуска. Для остальных состояний проверяется отсутствие значения.",
+      "deep": "В sds_04 предсказание SUBSTANCE совпало по value. Его цитата при этом получила support = undecidable.",
+      "sources": [
+        "scorer",
+        "ontology",
+        "form-score"
+      ]
+    },
+    {
+      "id": "concept.score-page",
+      "parent": "concept.scoring",
+      "type": "concept",
+      "title": "page · Страница цитаты",
+      "status": "current",
+      "summary": "Проверяет, указал ли ответ нужную страницу.",
+      "technical": "Для каждой группы эталонных фрагментов требуется минимум совпадений страниц. Локализация получает n/a, если эталонная опора не требуется.",
+      "deep": "Нужная страница даёт совпадение по page. Точное место на странице оценивают отдельно через span и bbox.",
+      "sources": [
+        "scorer",
+        "mass-score",
+        "absence-score"
+      ]
+    },
+    {
+      "id": "concept.score-span",
+      "parent": "concept.scoring",
+      "type": "concept",
+      "title": "span · Текст цитаты",
+      "status": "current",
+      "summary": "Сравнивает текст цитаты с эталонным фрагментом на той же странице.",
+      "technical": "На той же странице оценщик ищет самую длинную непрерывную последовательность общих токенов цитаты и эталона. В S4 нужны coverage ≥ 0,8 и IoU ≥ 0,5. Нужные группы эталонных фрагментов проверяются отдельно.",
+      "deep": "Span измеряет близость к эталонному тексту. Другой фрагмент на странице может пройти проверку дословности verbatim и провалить span.",
+      "sources": [
+        "scorer",
+        "match",
+        "form-score"
+      ]
+    },
+    {
+      "id": "concept.score-verbatim",
+      "parent": "concept.scoring",
+      "type": "concept",
+      "title": "verbatim · Дословность",
+      "status": "current",
+      "summary": "Ищет текст каждой цитаты на заявленной странице.",
+      "technical": "Используется выбранный текстовый слой, native или OCR. Текст сравнивается после нормализации. Оценщик передаёт результат этой проверки в support.",
+      "deep": "Заголовок раздела 1 в sds_04 найден дословно. Support для утверждения SUBSTANCE остаётся undecidable.",
+      "sources": [
+        "scorer",
+        "textlayer",
+        "form-score"
+      ]
+    },
+    {
+      "id": "concept.score-joint",
+      "parent": "concept.scoring",
+      "type": "concept",
+      "title": "joint · Общий итог",
+      "status": "current",
+      "summary": "Общий итог проходит, если все применимые оси прошли.",
+      "technical": "В исходном строгом S4 joint = true, когда каждая из семи осей имеет satisfied или n/a. Любая violated или undecidable приводит к joint = false.",
+      "deep": "В примере с массой sds_04 шесть осей прошли. Одна нарушенная ось bbox дала joint = false. В примере с отсутствующим flash_point у sds_02 state и value совпали, остальные оси были пропущены, joint = true.",
+      "sources": [
+        "scorer",
+        "mass-score",
+        "absence-score"
+      ]
+    },
+    {
+      "id": "concept.score-status",
+      "parent": "concept.scoring",
+      "type": "concept",
+      "title": "Статусы осей оценки",
+      "status": "current",
+      "summary": "satisfied означает, что проверка пройдена. violated означает, что проверка провалена.",
+      "technical": "undecidable означает, что текущие правила не могут вынести вердикт по этой оси. n/a означает, что проверка не применяется. В строгом joint проходят satisfied и n/a.",
+      "deep": "У sds_04 в примере с формой продукта support = undecidable. У sds_02 в примере с отсутствующим flash_point support = n/a.",
+      "sources": [
+        "scorer",
+        "form-score",
+        "absence-score"
+      ]
+    },
+    {
+      "id": "concept.score-derivation",
+      "parent": "concept.scoring",
+      "type": "concept",
+      "title": "derivation · Способ получения ответа",
+      "status": "current",
+      "summary": "Сверяет прямой или выводной способ ответа с эталоном.",
+      "technical": "Для выводного ответа сравнивается также название правила rule. Ось пропускается, когда эталон или предсказание имеет состояние NOT_STATED.",
+      "deep": "У M1 в sds_04 состояние и значение SUBSTANCE совпали. Эталон ожидает вывод из состава, а модель указала DIRECT, поэтому derivation получает violated.",
+      "sources": [
+        "scorer",
+        "schema",
+        "form-score",
+        "form-gold"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "link.corpus-answer",
+      "from": "dataset.sds",
+      "to": "concept.answer",
+      "type": "produces",
+      "summary": "Из документа извлекаются ответы заданной структуры.",
+      "sources": [
+        "thesis",
+        "schema"
+      ]
+    },
+    {
+      "id": "link.answer-support",
+      "from": "concept.answer",
+      "to": "concept.support",
+      "type": "depends",
+      "summary": "Для подтверждения ответа оценивается связь claim с evidence.",
+      "sources": [
+        "scorer"
+      ]
+    },
+    {
+      "id": "link.support-exp12",
+      "from": "experiment.exp12",
+      "to": "concept.support",
+      "type": "consumes",
+      "summary": "В EXP‑12 прежний support используется как базовый способ проверить пару claim–evidence.",
+      "sources": [
+        "exp12"
+      ]
+    },
+    {
+      "id": "link.bbox-exp09",
+      "from": "experiment.exp09",
+      "to": "concept.bbox",
+      "type": "tests",
+      "summary": "Меняет слой эталонной рамки, сохраняя предсказания, и проводит отрицательные контроли.",
+      "sources": [
+        "exp09"
+      ]
+    },
+    {
+      "id": "link.mass-bbox",
+      "from": "case.score-mass",
+      "to": "concept.bbox",
+      "type": "illustrates",
+      "summary": "Сохранённый ответ с верной цитатой проваливается на геометрии native-эталона.",
+      "sources": [
+        "mass-score",
+        "mass-ocr"
+      ]
+    },
+    {
+      "id": "link.states-verifier",
+      "from": "question.support",
+      "to": "concept.states",
+      "type": "depends",
+      "summary": "REVIEW и UNSUPPORTED описывают опору. Состояние исходного ответа хранится отдельно.",
+      "sources": [
+        "steering-oct30",
+        "exp13"
+      ]
+    },
+    {
+      "id": "link.premises-derivation",
+      "from": "concept.premises",
+      "to": "concept.derivation",
+      "type": "illustrates",
+      "summary": "В выводных полях проверяется покрытие групп необходимых предпосылок.",
+      "sources": [
+        "registry",
+        "scorer"
+      ]
+    },
+    {
+      "id": "link.forms-kit",
+      "from": "decision.kit-policy",
+      "to": "concept.forms",
+      "type": "revises",
+      "summary": "Для комплекта вводит KIT и определяет отдельные цели по компонентам в рабочем кандидате.",
+      "sources": [
+        "dec009"
+      ]
+    },
+    {
+      "id": "link.claim-states",
+      "from": "concept.answer",
+      "to": "concept.states",
+      "type": "depends",
+      "summary": "Claim кодирует состояние для выбранного поля. Только PRESENT содержит значение.",
+      "sources": [
+        "schema",
+        "ontology"
+      ]
+    },
+    {
+      "id": "link.scoring-support",
+      "from": "concept.scoring",
+      "to": "concept.support",
+      "type": "depends",
+      "summary": "Support — отдельная ось совместной оценки. Она проверяет опору для предсказанного утверждения.",
+      "sources": [
+        "scorer"
+      ]
+    },
+    {
+      "id": "link.scoring-bbox",
+      "from": "concept.scoring",
+      "to": "concept.bbox",
+      "type": "depends",
+      "summary": "BBox — геометрическая ось локализации, отдельно от текста span и смысла support.",
+      "sources": [
+        "scorer",
+        "exp09"
+      ]
+    },
+    {
+      "id": "link.scoring-form",
+      "from": "case.score-form",
+      "to": "concept.support",
+      "type": "illustrates",
+      "summary": "Источник содержит процитированный заголовок, но оценщик не распознаёт в нём форму продукта.",
+      "sources": [
+        "form-score",
+        "scorer"
+      ]
+    },
+    {
+      "id": "link.scoring-absence",
+      "from": "case.score-absence",
+      "to": "concept.scoring",
+      "type": "illustrates",
+      "summary": "Когда эталон и ответ содержат NOT_STATED, эта запись проходит по состоянию и значению, а оси доказательства пропускаются.",
+      "sources": [
+        "absence-score",
+        "scorer"
+      ]
+    },
+    {
+      "id": "link.evidence-localization",
+      "from": "concept.evidence",
+      "to": "concept.scoring",
+      "type": "depends",
+      "summary": "Поля цитаты позволяют проверить страницу, текст, рамку и опору утверждения.",
+      "sources": [
+        "schema",
+        "scorer"
+      ]
+    },
+    {
+      "id": "link.derivation-scoring",
+      "from": "concept.score-derivation",
+      "to": "concept.derivation",
+      "type": "depends",
+      "summary": "Ось derivation сверяет DIRECT или DERIVED и название правила для выводного ответа.",
+      "sources": [
+        "scorer",
+        "registry"
+      ]
+    },
+    {
+      "id": "link.verbatim-support",
+      "from": "concept.support",
+      "to": "concept.score-verbatim",
+      "type": "depends",
+      "summary": "Цитата, отсутствующая на заявленной странице, проваливает support.",
+      "sources": [
+        "scorer"
+      ]
+    },
+    {
+      "id": "link.joint-axis-status",
+      "from": "concept.score-joint",
+      "to": "concept.score-status",
+      "type": "depends",
+      "summary": "satisfied и n/a пропускают отдельную ось в совместной оценке.",
+      "sources": [
+        "scorer"
+      ]
+    }
+  ]
+}

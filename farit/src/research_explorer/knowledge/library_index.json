@@ -1,0 +1,97 @@
+{
+  "atlas": {
+    "signature": "759c364b6ada265227cf6a50e936e395127896be862023039c0318528d6af98c",
+    "run": {
+      "cost": 0,
+      "tokens": {
+        "input": 5209,
+        "output": 131,
+        "reasoning": 460,
+        "cache": {
+          "read": 0,
+          "write": 0
+        }
+      },
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "prompt_sha256": "07f0c5d27768079a59971c7264a55af0414941a18282a31c9f1cde84fc384f69"
+    },
+    "category": "decisions",
+    "heading": "Понимание решений в длительных траекториях агента"
+  },
+  "papertrail": {
+    "signature": "3a8bea0932773611e57cd63a3f3def4b11fdafb2422bbe8c171c49cf5fb9c456",
+    "run": {
+      "cost": 0,
+      "tokens": {
+        "input": 5209,
+        "output": 131,
+        "reasoning": 460,
+        "cache": {
+          "read": 0,
+          "write": 0
+        }
+      },
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "prompt_sha256": "07f0c5d27768079a59971c7264a55af0414941a18282a31c9f1cde84fc384f69"
+    },
+    "category": "claims",
+    "heading": "Связь утверждений с источниками в научных ответах"
+  },
+  "scientistone": {
+    "signature": "25463e97ad35a62e6bfc2fb566924e9e4c2fe0fdcc6ce8e0ff373452b6e2cc49",
+    "run": {
+      "cost": 0,
+      "tokens": {
+        "input": 5209,
+        "output": 131,
+        "reasoning": 460,
+        "cache": {
+          "read": 0,
+          "write": 0
+        }
+      },
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "prompt_sha256": "07f0c5d27768079a59971c7264a55af0414941a18282a31c9f1cde84fc384f69"
+    },
+    "category": "verification",
+    "heading": "Аудит воспроизводимости научных результатов"
+  },
+  "trace": {
+    "signature": "c3bbd90a10ab5e180015a9b612e21f576d42ecd9806b653e8de524760d405df2",
+    "run": {
+      "cost": 0,
+      "tokens": {
+        "input": 5209,
+        "output": 131,
+        "reasoning": 460,
+        "cache": {
+          "read": 0,
+          "write": 0
+        }
+      },
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "prompt_sha256": "07f0c5d27768079a59971c7264a55af0414941a18282a31c9f1cde84fc384f69"
+    },
+    "category": "traces",
+    "heading": "Визуализация следов выполнения научных агентов"
+  },
+  "claude": {
+    "signature": "144a8577aa5bd570c6bc99f9be1d4badcf165c1f0d90af09cebee2a8bc829e39",
+    "run": {
+      "cost": 0,
+      "tokens": {
+        "input": 5209,
+        "output": 131,
+        "reasoning": 460,
+        "cache": {
+          "read": 0,
+          "write": 0
+        }
+      },
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "prompt_sha256": "07f0c5d27768079a59971c7264a55af0414941a18282a31c9f1cde84fc384f69"
+    },
+    "category": "memory",
+    "heading": "Оркестрация и память длительных научных вычислений"
+  }
+}

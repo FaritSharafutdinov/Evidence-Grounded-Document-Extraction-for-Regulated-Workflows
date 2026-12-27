@@ -1,0 +1,7 @@
+{
+  "atlas": {"title":"Atlas: Making Sense of Long Horizon Agent Trajectories","description":"Researchers explore a tree of choices, deferred paths and connected artifacts to understand completed agent runs.","url":"https://arxiv.org/html/2610.30548v1","year":2026},
+  "papertrail": {"title":"PaperTrail: A Claim-Evidence Interface for Grounding Provenance in LLM-based Scholarly Q&A","description":"An interface connects individual claims in generated answers to supporting passages and reveals omissions in scholarly question answering.","url":"https://anmartin94.github.io/files/chi26-828.pdf#page=8","year":2026},
+  "scientistone": {"title":"ScientistOne: Towards Human-Level Autonomous Research via Chain-of-Evidence","description":"Researchers audit whether references exist, reported scores can be reproduced and methods agree with the code that ran.","url":"https://arxiv.org/abs/2605.26340","year":2026},
+  "trace": {"title":"Graph of Trace: Visualizing Execution Traces of Scientific Agents","description":"Execution events are captured as an agent works and rendered as an incrementally updated directed graph.","url":"https://aclanthology.org/2026.acl-demo.29/","year":2026},
+  "claude": {"title":"Long-running Claude for scientific computing","description":"A practical account of persistent progress files, automated checks and orchestration for multi-day scientific computing tasks.","url":"https://www.anthropic.com/research/long-running-claude","year":2026}
+}

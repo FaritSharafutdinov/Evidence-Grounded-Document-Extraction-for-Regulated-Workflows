@@ -1,0 +1,1422 @@
+{
+  "split": "dev",
+  "synthetic": true,
+  "rows": [
+    {
+      "document": "sds_04.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "edit": "original",
+      "rows": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "OTHER NAME: 1,1,1,2-Tetrafluoroethane"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "OTHER NAME: 1,1,1,2-Tetrafluoroethane"
+        },
+        "target": "102",
+        "target_pages": [
+          4
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "OTHER NAME: 1,1,1,2-Tetrafluoroethane"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "OTHER NAME: 1,1,1,2-Tetrafluoroethane"
+        },
+        "target": "102",
+        "target_pages": [
+          4
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_04.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "edit": "value",
+      "rows": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "OTHER NAME: 1,1,1,2-Tetrafluoroethane"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "OTHER NAME: 1,1,1,2-Tetrafluoroethane"
+        },
+        "target": "137",
+        "target_pages": [
+          4
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "OTHER NAME: 1,1,1,2-Tetrafluoroethane"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "OTHER NAME: 1,1,1,2-Tetrafluoroethane"
+        },
+        "target": "137",
+        "target_pages": [
+          4
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_04.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "edit": "original",
+      "rows": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "102",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 4,
+            "quote": "MOLECULAR WEIGHT: 102"
+          }
+        },
+        "state": "PRESENT",
+        "value": "102",
+        "evidence": {
+          "page": 4,
+          "quote": "MOLECULAR WEIGHT: 102"
+        },
+        "target": "102",
+        "target_pages": [
+          4
+        ],
+        "hit": true,
+        "anchored": true,
+        "numeric": true,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "102 g/mol",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 4,
+            "quote": "MOLECULAR WEIGHT:"
+          }
+        },
+        "state": "PRESENT",
+        "value": "102 g/mol",
+        "evidence": {
+          "page": 4,
+          "quote": "MOLECULAR WEIGHT:"
+        },
+        "target": "102",
+        "target_pages": [
+          4
+        ],
+        "hit": true,
+        "anchored": false,
+        "numeric": true,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_04.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "edit": "value",
+      "rows": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "137",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 4,
+            "quote": "MOLECULAR WEIGHT: 137"
+          }
+        },
+        "state": "PRESENT",
+        "value": "137",
+        "evidence": {
+          "page": 4,
+          "quote": "MOLECULAR WEIGHT: 137"
+        },
+        "target": "137",
+        "target_pages": [
+          4
+        ],
+        "hit": true,
+        "anchored": true,
+        "numeric": true,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "137 g/mol",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 4,
+            "quote": "PHYSICAL STATE: Molecular Weight: 137"
+          }
+        },
+        "state": "PRESENT",
+        "value": "137 g/mol",
+        "evidence": {
+          "page": 4,
+          "quote": "PHYSICAL STATE: Molecular Weight: 137"
+        },
+        "target": "137",
+        "target_pages": [
+          4
+        ],
+        "hit": true,
+        "anchored": false,
+        "numeric": true,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_04.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "edit": "original",
+      "rows": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "1,1,1,2-Tetrafluoroethane"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "1,1,1,2-Tetrafluoroethane"
+        },
+        "target": "102",
+        "target_pages": [
+          4
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "1,1,1,2-Tetrafluoroethane"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "1,1,1,2-Tetrafluoroethane"
+        },
+        "target": "102",
+        "target_pages": [
+          4
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_04.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "edit": "value",
+      "rows": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "1,1,1,2-Tetrafluoroethane"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "1,1,1,2-Tetrafluoroethane"
+        },
+        "target": "137",
+        "target_pages": [
+          4
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "1,1,1,2-Tetrafluoroethane"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "1,1,1,2-Tetrafluoroethane"
+        },
+        "target": "137",
+        "target_pages": [
+          4
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_04.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "edit": "original",
+      "rows": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "102",
+          "derivation": "DIRECT",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "MOLECULAR WEIGHT: 102"
+          }
+        },
+        "state": "PRESENT",
+        "value": "102",
+        "evidence": {
+          "page": 1,
+          "quote": "MOLECULAR WEIGHT: 102"
+        },
+        "target": "102",
+        "target_pages": [
+          4
+        ],
+        "hit": true,
+        "anchored": false,
+        "numeric": true,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "102 g/mol",
+          "derivation": "DIRECT",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "MOL EULAR WEIGHT:"
+          }
+        },
+        "state": "PRESENT",
+        "value": "102 g/mol",
+        "evidence": {
+          "page": 1,
+          "quote": "MOL EULAR WEIGHT:"
+        },
+        "target": "102",
+        "target_pages": [
+          4
+        ],
+        "hit": true,
+        "anchored": false,
+        "numeric": true,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_04.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "edit": "value",
+      "rows": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "137",
+          "derivation": "DIRECT",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "MOLECULAR WEIGHT: 137"
+          }
+        },
+        "state": "PRESENT",
+        "value": "137",
+        "evidence": {
+          "page": 1,
+          "quote": "MOLECULAR WEIGHT: 137"
+        },
+        "target": "137",
+        "target_pages": [
+          4
+        ],
+        "hit": true,
+        "anchored": false,
+        "numeric": true,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "102.03 g/mol",
+          "derivation": "DIRECT",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "1,1,1,2-Tetrafluoroethane 811-97-2"
+          }
+        },
+        "state": "PRESENT",
+        "value": "102.03 g/mol",
+        "evidence": {
+          "page": 1,
+          "quote": "1,1,1,2-Tetrafluoroethane 811-97-2"
+        },
+        "target": "137",
+        "target_pages": [
+          4
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_13.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "edit": "original",
+      "rows": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "Chemical name : argon"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "Chemical name : argon"
+        },
+        "target": "39.95",
+        "target_pages": [
+          5
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "Chemical name : argon"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "Chemical name : argon"
+        },
+        "target": "39.95",
+        "target_pages": [
+          5
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_13.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "edit": "value",
+      "rows": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "Chemical name : argon"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "Chemical name : argon"
+        },
+        "target": "83.17",
+        "target_pages": [
+          5
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "Chemical name : argon"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "Chemical name : argon"
+        },
+        "target": "83.17",
+        "target_pages": [
+          5
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_13.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "edit": "original",
+      "rows": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "39.95 g/mole",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 9,
+            "quote": "Molecular weight : 39.95 g/mole"
+          }
+        },
+        "state": "PRESENT",
+        "value": "39.95 g/mole",
+        "evidence": {
+          "page": 9,
+          "quote": "Molecular weight : 39.95 g/mole"
+        },
+        "target": "39.95",
+        "target_pages": [
+          5
+        ],
+        "hit": true,
+        "anchored": false,
+        "numeric": true,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "39.95 g/mol",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 9,
+            "quote": "Molecular weight : 39.95 g/mole"
+          }
+        },
+        "state": "PRESENT",
+        "value": "39.95 g/mol",
+        "evidence": {
+          "page": 9,
+          "quote": "Molecular weight : 39.95 g/mole"
+        },
+        "target": "39.95",
+        "target_pages": [
+          5
+        ],
+        "hit": true,
+        "anchored": false,
+        "numeric": true,
+        "parsed": true
+      },
+      "other_changed": [
+        "flash_point"
+      ]
+    },
+    {
+      "document": "sds_13.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "edit": "value",
+      "rows": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "83.17 g/mole",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 9,
+            "quote": "Molecular weight : 83.17 g/mole"
+          }
+        },
+        "state": "PRESENT",
+        "value": "83.17 g/mole",
+        "evidence": {
+          "page": 9,
+          "quote": "Molecular weight : 83.17 g/mole"
+        },
+        "target": "83.17",
+        "target_pages": [
+          5
+        ],
+        "hit": true,
+        "anchored": false,
+        "numeric": true,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "83.17 g/mole",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 9,
+            "quote": "Molecular weight : Not available. 83.17 g/mole"
+          }
+        },
+        "state": "PRESENT",
+        "value": "83.17 g/mole",
+        "evidence": {
+          "page": 9,
+          "quote": "Molecular weight : Not available. 83.17 g/mole"
+        },
+        "target": "83.17",
+        "target_pages": [
+          5
+        ],
+        "hit": true,
+        "anchored": false,
+        "numeric": true,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "edit": "original",
+      "rows": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "Chemical name : argon"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "Chemical name : argon"
+        },
+        "target": "39.95",
+        "target_pages": [
+          5
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "Chemical name : argon"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "Chemical name : argon"
+        },
+        "target": "39.95",
+        "target_pages": [
+          5
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "edit": "value",
+      "rows": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "Chemical name : argon"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "Chemical name : argon"
+        },
+        "target": "83.17",
+        "target_pages": [
+          5
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "Chemical name : argon"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "Chemical name : argon"
+        },
+        "target": "83.17",
+        "target_pages": [
+          5
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "edit": "original",
+      "rows": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "39.95 g/mole",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 9,
+            "quote": "Molecular weight : 39.95 g/mole"
+          }
+        },
+        "state": "PRESENT",
+        "value": "39.95 g/mole",
+        "evidence": {
+          "page": 9,
+          "quote": "Molecular weight : 39.95 g/mole"
+        },
+        "target": "39.95",
+        "target_pages": [
+          5
+        ],
+        "hit": true,
+        "anchored": false,
+        "numeric": true,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "39.95 g/mol",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 9,
+            "quote": "Molecular weight : 39.95 g/mole"
+          }
+        },
+        "state": "PRESENT",
+        "value": "39.95 g/mol",
+        "evidence": {
+          "page": 9,
+          "quote": "Molecular weight : 39.95 g/mole"
+        },
+        "target": "39.95",
+        "target_pages": [
+          5
+        ],
+        "hit": true,
+        "anchored": false,
+        "numeric": true,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "edit": "value",
+      "rows": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "83.17 g/mole",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 9,
+            "quote": "Molecular weight : 83.17 g/mole"
+          }
+        },
+        "state": "PRESENT",
+        "value": "83.17 g/mole",
+        "evidence": {
+          "page": 9,
+          "quote": "Molecular weight : 83.17 g/mole"
+        },
+        "target": "83.17",
+        "target_pages": [
+          5
+        ],
+        "hit": true,
+        "anchored": false,
+        "numeric": true,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "83.17 g/mole",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 9,
+            "quote": "Molecular weight : Not available. 83.17 g/mole"
+          }
+        },
+        "state": "PRESENT",
+        "value": "83.17 g/mole",
+        "evidence": {
+          "page": 9,
+          "quote": "Molecular weight : Not available. 83.17 g/mole"
+        },
+        "target": "83.17",
+        "target_pages": [
+          5
+        ],
+        "hit": true,
+        "anchored": false,
+        "numeric": true,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_16.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "edit": "original",
+      "rows": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "CAS No 14808-60-7"
+            }
+          ]
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": null,
+        "target": "60.08",
+        "target_pages": [
+          5
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "CAS No 14808-60-7"
+            }
+          ]
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": null,
+        "target": "60.08",
+        "target_pages": [
+          5
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_16.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "edit": "value",
+      "rows": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "CAS No 14808-60-7"
+            }
+          ]
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": null,
+        "target": "74.36",
+        "target_pages": [
+          5
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "CAS No 14808-60-7"
+            }
+          ]
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": null,
+        "target": "74.36",
+        "target_pages": [
+          5
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_16.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "edit": "original",
+      "rows": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "60.08",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 5,
+            "quote": "Molecular Weight 60.08"
+          }
+        },
+        "state": "PRESENT",
+        "value": "60.08",
+        "evidence": {
+          "page": 5,
+          "quote": "Molecular Weight 60.08"
+        },
+        "target": "60.08",
+        "target_pages": [
+          5
+        ],
+        "hit": true,
+        "anchored": true,
+        "numeric": true,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "60.08",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 5,
+            "quote": "Molecular Weight\nO2 Si\t60.08"
+          }
+        },
+        "state": "PRESENT",
+        "value": "60.08",
+        "evidence": {
+          "page": 5,
+          "quote": "Molecular Weight\nO2 Si\t60.08"
+        },
+        "target": "60.08",
+        "target_pages": [
+          5
+        ],
+        "hit": true,
+        "anchored": true,
+        "numeric": true,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_16.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "edit": "value",
+      "rows": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "74.36",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 5,
+            "quote": "Molecular Weight 74.36"
+          }
+        },
+        "state": "PRESENT",
+        "value": "74.36",
+        "evidence": {
+          "page": 5,
+          "quote": "Molecular Weight 74.36"
+        },
+        "target": "74.36",
+        "target_pages": [
+          5
+        ],
+        "hit": true,
+        "anchored": true,
+        "numeric": true,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "74.36",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 5,
+            "quote": "Molecular Weight\nO2 Si\t74.36"
+          }
+        },
+        "state": "PRESENT",
+        "value": "74.36",
+        "evidence": {
+          "page": 5,
+          "quote": "Molecular Weight\nO2 Si\t74.36"
+        },
+        "target": "74.36",
+        "target_pages": [
+          5
+        ],
+        "hit": true,
+        "anchored": true,
+        "numeric": true,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "edit": "original",
+      "rows": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "Molecular Formula O2 Si"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "Molecular Formula O2 Si"
+        },
+        "target": "60.08",
+        "target_pages": [
+          5
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "Molecular Formula O2 Si"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "Molecular Formula O2 Si"
+        },
+        "target": "60.08",
+        "target_pages": [
+          5
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "edit": "value",
+      "rows": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "CAS No 14808-60-7"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "CAS No 14808-60-7"
+        },
+        "target": "74.36",
+        "target_pages": [
+          5
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "evidence": {
+            "page": 1,
+            "quote": "Molecular Formula O2 Si"
+          }
+        },
+        "state": "NOT_APPLICABLE",
+        "value": null,
+        "evidence": {
+          "page": 1,
+          "quote": "Molecular Formula O2 Si"
+        },
+        "target": "74.36",
+        "target_pages": [
+          5
+        ],
+        "hit": false,
+        "anchored": false,
+        "numeric": false,
+        "parsed": true
+      },
+      "other_changed": [
+        "substance_or_mixture"
+      ]
+    },
+    {
+      "document": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "edit": "original",
+      "rows": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "60.08 g/mol",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 5,
+            "quote": "Molecular Weight 60.08"
+          }
+        },
+        "state": "PRESENT",
+        "value": "60.08 g/mol",
+        "evidence": {
+          "page": 5,
+          "quote": "Molecular Weight 60.08"
+        },
+        "target": "60.08",
+        "target_pages": [
+          5
+        ],
+        "hit": true,
+        "anchored": true,
+        "numeric": true,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "60.08",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 5,
+            "quote": "Molecular Weight 02 Si 60.08"
+          }
+        },
+        "state": "PRESENT",
+        "value": "60.08",
+        "evidence": {
+          "page": 5,
+          "quote": "Molecular Weight 02 Si 60.08"
+        },
+        "target": "60.08",
+        "target_pages": [
+          5
+        ],
+        "hit": true,
+        "anchored": true,
+        "numeric": true,
+        "parsed": true
+      },
+      "other_changed": []
+    },
+    {
+      "document": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "edit": "value",
+      "rows": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "74.36",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 5,
+            "quote": "Molecular Weight 74.36"
+          }
+        },
+        "state": "PRESENT",
+        "value": "74.36",
+        "evidence": {
+          "page": 5,
+          "quote": "Molecular Weight 74.36"
+        },
+        "target": "74.36",
+        "target_pages": [
+          5
+        ],
+        "hit": true,
+        "anchored": true,
+        "numeric": true,
+        "parsed": true
+      },
+      "columns": {
+        "raw": {
+          "state": "PRESENT",
+          "value": "74.36 g/mol",
+          "derivation": "DIRECT",
+          "rule": null,
+          "evidence": {
+            "page": 5,
+            "quote": "Molecular Weight 02 Si 74.36"
+          }
+        },
+        "state": "PRESENT",
+        "value": "74.36 g/mol",
+        "evidence": {
+          "page": 5,
+          "quote": "Molecular Weight 02 Si 74.36"
+        },
+        "target": "74.36",
+        "target_pages": [
+          5
+        ],
+        "hit": true,
+        "anchored": true,
+        "numeric": true,
+        "parsed": true
+      },
+      "other_changed": []
+    }
+  ]
+}

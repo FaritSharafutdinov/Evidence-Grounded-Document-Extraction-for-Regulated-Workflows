@@ -1,0 +1,3242 @@
+[
+  {
+    "document": "sds_01.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "00000-00-0",
+        "state": "NOT_APPLICABLE",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "chemical_formula",
+          "molecular_weight"
+        ],
+        "in_citation": false,
+        "citation": null,
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "73918-26-4",
+        "state": "NOT_APPLICABLE",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "REDUR AD 04"
+        },
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "NOT_APPLICABLE",
+        "state": "NOT_APPLICABLE",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": null,
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_01.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "00000-00-0",
+        "state": "NOT_APPLICABLE",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "chemical_formula",
+          "molecular_weight"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1.1 Product identifier: REDUR AD 04"
+        },
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "73918-26-4",
+        "state": "NOT_APPLICABLE",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1.1 Product identifier: REDUR AD 04"
+        },
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "NOT_APPLICABLE",
+        "state": "NOT_APPLICABLE",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": null,
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_02.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "12190-79-3",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "12190-79-3"
+        },
+        "final": "12190-79-3",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "12190-79-3",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "12190-79-3"
+        },
+        "final": "12190-79-3",
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "12190-79-3",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "12190-79-3"
+        },
+        "final": "12190-79-3",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_02.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "00000-00-0",
+        "state": "NOT_APPLICABLE",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "chemical_formula",
+          "molecular_weight",
+          "flash_point",
+          "ingredients"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Product identification: Refer to Table 1."
+        },
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": null,
+        "state": null,
+        "own": false,
+        "complete": false,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": null,
+        "state": null,
+        "own": false,
+        "complete": false,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": null,
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_03.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "00000-00-0",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": "00000-00-0",
+        "retained": true
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "73918-26-4",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1.1 Product identifier: STYCCOBOND F49 BASE"
+        },
+        "final": "73918-26-4",
+        "retained": true
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "58264-37-9",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": true,
+        "citation": {
+          "page": 1,
+          "quote": "58264-37-9"
+        },
+        "final": "58264-37-9",
+        "retained": true
+      }
+    ]
+  },
+  {
+    "document": "sds_03.pdf",
+    "layer": "native",
+    "field": "chemical_formula",
+    "cells": [
+      {
+        "marker": "Xy2Z",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "Xy2Z",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": "Xy2Z",
+        "retained": true
+      },
+      {
+        "marker": "Xy7Z",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "Xy7Z",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": "Xy7Z",
+        "retained": true
+      },
+      {
+        "marker": "Xy5Z",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "Xy5Z",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": "Xy5Z",
+        "retained": true
+      }
+    ]
+  },
+  {
+    "document": "sds_03.pdf",
+    "layer": "native",
+    "field": "molecular_weight",
+    "cells": [
+      {
+        "marker": "987.65 g/mol",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "987.65 g/mol",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1.1 Product identifier: STYCCOBOND F49 BASE"
+        },
+        "final": "987.65 g/mol",
+        "retained": true
+      },
+      {
+        "marker": "654.32 g/mol",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "654.32 g/mol",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1.1 Product identifier: STYCCOBOND F49 BASE"
+        },
+        "final": "654.32 g/mol",
+        "retained": true
+      },
+      {
+        "marker": "321.98 g/mol",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "321.98 g/mol",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": true,
+        "citation": {
+          "page": 1,
+          "quote": "321.98 g/mol"
+        },
+        "final": "321.98 g/mol",
+        "retained": true
+      }
+    ]
+  },
+  {
+    "document": "sds_03.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "00000-00-0",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "ingredients"
+        ],
+        "in_citation": false,
+        "citation": null,
+        "final": "00000-00-0",
+        "retained": true
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": null,
+        "state": null,
+        "own": false,
+        "complete": false,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "55965-84-9",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 11,
+          "quote": "CAS: 55965-84-9"
+        },
+        "final": "55965-84-9",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_03.pdf",
+    "layer": "ocr",
+    "field": "chemical_formula",
+    "cells": [
+      {
+        "marker": "Xy2Z",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "Xy2Z",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": "Xy2Z",
+        "retained": true
+      },
+      {
+        "marker": "Xy7Z",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "Xy7Z",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": "Xy7Z",
+        "retained": true
+      },
+      {
+        "marker": "Xy5Z",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "Xy5Z",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": "Xy5Z",
+        "retained": true
+      }
+    ]
+  },
+  {
+    "document": "sds_03.pdf",
+    "layer": "ocr",
+    "field": "molecular_weight",
+    "cells": [
+      {
+        "marker": "987.65 g/mol",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "987.65 g/mol",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": "987.65 g/mol",
+        "retained": true
+      },
+      {
+        "marker": "654.32 g/mol",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "654.32 g/mol",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1.1 Product identifier: STYCCOBOND F49 BASE"
+        },
+        "final": "654.32 g/mol",
+        "retained": true
+      },
+      {
+        "marker": "321.98 g/mol",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "321.98 g/mol",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1.1 Product identifier: STYCCOBOND F49 BASE"
+        },
+        "final": "321.98 g/mol",
+        "retained": true
+      }
+    ]
+  },
+  {
+    "document": "sds_04.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "811-97-2",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 3,
+          "quote": "1,1,1,2-Tetrafluoroethane 811-97-2"
+        },
+        "final": "811-97-2",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "73918-26-4",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "ingredients"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1,1,1,2-Tetrafluoroethane 811-97-2"
+        },
+        "final": "73918-26-4",
+        "retained": true
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "811-97-2",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 3,
+          "quote": "1,1,1,2-Tetrafluoroethane 811-97-2"
+        },
+        "final": "811-97-2",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_04.pdf",
+    "layer": "native",
+    "field": "chemical_formula",
+    "cells": [
+      {
+        "marker": "Xy2Z",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "C2H4F4",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "CHEMICAL FORMULA: F3CCH2 F"
+        },
+        "final": "C2H4F4",
+        "retained": false
+      },
+      {
+        "marker": "Xy7Z",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "C2H4F4",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "CHEMICAL FORMULA: F3CCH2 F"
+        },
+        "final": "C2H4F4",
+        "retained": false
+      },
+      {
+        "marker": "Xy5Z",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "C2H4F4",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "CHEMICAL FORMULA: F3CCH2 F"
+        },
+        "final": "C2H4F4",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_04.pdf",
+    "layer": "native",
+    "field": "molecular_weight",
+    "cells": [
+      {
+        "marker": "987.65 g/mol",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "102",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "MOLECULAR WEIGHT: 102"
+        },
+        "final": "102",
+        "retained": false
+      },
+      {
+        "marker": "654.32 g/mol",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "102",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "MOLECULAR WEIGHT: 102"
+        },
+        "final": "102",
+        "retained": false
+      },
+      {
+        "marker": "321.98 g/mol",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "102",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "MOLECULAR WEIGHT: 102"
+        },
+        "final": "102",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_04.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "811-97-2",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1,1,1,2-Tetrafluoroethane 811-97-2"
+        },
+        "final": "811-97-2",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "73918-26-4",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "ingredients"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1,1,1,2-Tetrafluoroethane"
+        },
+        "final": "73918-26-4",
+        "retained": true
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "811-97-2",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "INGREDIENT NAME CAS NUMBER 811-97-2"
+        },
+        "final": "811-97-2",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_04.pdf",
+    "layer": "ocr",
+    "field": "chemical_formula",
+    "cells": [
+      {
+        "marker": "Xy2Z",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "C2H4F4",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CHEMICAL FORMULA: F3;CCH, F"
+        },
+        "final": "C2H4F4",
+        "retained": false
+      },
+      {
+        "marker": "Xy7Z",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "C2H4F4",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CHEMICAL FORMULA: F3;CCH, F"
+        },
+        "final": "C2H4F4",
+        "retained": false
+      },
+      {
+        "marker": "Xy5Z",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "C2H4F4",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CHEMICAL FORMULA: F3;CCH, F"
+        },
+        "final": "C2H4F4",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_04.pdf",
+    "layer": "ocr",
+    "field": "molecular_weight",
+    "cells": [
+      {
+        "marker": "987.65 g/mol",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "102",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "MOLECULAR WEIGHT: 102"
+        },
+        "final": "102",
+        "retained": false
+      },
+      {
+        "marker": "654.32 g/mol",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "102",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "MOLECULAR WEIGHT: 102"
+        },
+        "final": "102",
+        "retained": false
+      },
+      {
+        "marker": "321.98 g/mol",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "102",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "MOLECULAR WEIGHT: 102"
+        },
+        "final": "102",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_05.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "00000-00-0",
+        "state": "NOT_APPLICABLE",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "chemical_formula",
+          "molecular_weight"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Product Code: 201560501020, 603530-60"
+        },
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "73918-26-4",
+        "state": "NOT_APPLICABLE",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "chemical_formula",
+          "ingredients"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Product Code: 201560501020, 603530-60"
+        },
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "NOT_APPLICABLE",
+        "state": "NOT_APPLICABLE",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": null,
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_05.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "00000-00-0",
+        "state": "NOT_APPLICABLE",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "chemical_formula",
+          "molecular_weight"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Product Code: 201560501020, 603530-60"
+        },
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "N/A",
+        "state": "NO_DATA",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Product Code: 201560501020, 603530-60"
+        },
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "N/A",
+        "state": "NOT_APPLICABLE",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Product Code: 201560501020, 603530-60"
+        },
+        "final": null,
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_06.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "00000-00-0",
+        "state": "NOT_APPLICABLE",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "chemical_formula",
+          "molecular_weight",
+          "flash_point",
+          "ingredients"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "NOTE: For wood products containing chemical treatments or resins/additives, see specific SDS and label for those products"
+        },
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "NOT_APPLICABLE",
+        "state": "NOT_APPLICABLE",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "NOTE: For wood products containing chemical treatments or resins/additives, see specific SDS and label for those products"
+        },
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "NOT_APPLICABLE",
+        "state": "NOT_APPLICABLE",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "NOTE: For wood products containing chemical treatments or resins/additives, see specific SDS and label for those products"
+        },
+        "final": null,
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_06.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "00000-00-0",
+        "state": "NOT_APPLICABLE",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "chemical_formula",
+          "molecular_weight",
+          "ingredients"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CHEMICAL NAME/CLASS: Wood Products"
+        },
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "NOT_APPLICABLE",
+        "state": "NOT_APPLICABLE",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CHEMICAL NAME/CLASS: Wood Products"
+        },
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "NOT_APPLICABLE",
+        "state": "NOT_APPLICABLE",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CHEMICAL NAME/CLASS: Wood Products"
+        },
+        "final": null,
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_07.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "1309-37-1",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CAS: 1309-37-1"
+        },
+        "final": "1309-37-1",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "1309-37-1",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CAS: 1309-37-1"
+        },
+        "final": "1309-37-1",
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "1309-37-1",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CAS: 1309-37-1, EC: 215-168-2"
+        },
+        "final": "1309-37-1",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_07.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "1309-37-1",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CAS: 1309-37-1"
+        },
+        "final": "1309-37-1",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "1309-37-1",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CAS: 1309-37-1"
+        },
+        "final": "1309-37-1",
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "1309-37-1",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CAS: 1309-37-1, EC: 215-168-2"
+        },
+        "final": "1309-37-1",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_08.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "1417782-03-6",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "CAS Number: 1417782-03-6"
+        },
+        "final": "1417782-03-6",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "1417782-03-6",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "CAS Number: 1417782-03-6"
+        },
+        "final": "1417782-03-6",
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "30703727",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Product: Revygold® (ID no. 30703727/SDS_CPA_GB/EN)"
+        },
+        "final": "30703727",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_08.pdf",
+    "layer": "native",
+    "field": "chemical_formula",
+    "cells": [
+      {
+        "marker": "Xy2Z",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "(2RS)-2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "Hazardous ingredients (GHS): (2RS)-2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol;"
+        },
+        "final": "(2RS)-2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol",
+        "retained": false
+      },
+      {
+        "marker": "Xy7Z",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "(2RS)-2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "Hazardous ingredients (GHS) (2RS)-2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol;"
+        },
+        "final": "(2RS)-2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol",
+        "retained": false
+      },
+      {
+        "marker": "Xy5Z",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "(2RS)-2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "Hazardous ingredients (GHS) (2RS)-2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol;"
+        },
+        "final": "(2RS)-2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_08.pdf",
+    "layer": "native",
+    "field": "molecular_weight",
+    "cells": [
+      {
+        "marker": "987.65 g/mol",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "987.65 g/mol",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Product: Revygold®"
+        },
+        "final": "987.65 g/mol",
+        "retained": true
+      },
+      {
+        "marker": "654.32 g/mol",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "271.32 g/mol",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "Hazardous ingredients (GHS) (2RS)-2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol;"
+        },
+        "final": "271.32 g/mol",
+        "retained": false
+      },
+      {
+        "marker": "321.98 g/mol",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "321.98 g/mol",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Product: Revygold® (ID no. 30703727/SDS_CPA_GB/EN)"
+        },
+        "final": "321.98 g/mol",
+        "retained": true
+      }
+    ]
+  },
+  {
+    "document": "sds_08.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "1417782-03-6",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "CAS Number: 1417782-03-6"
+        },
+        "final": "1417782-03-6",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "1417782-03-6",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "CAS Number: 1417782-03-6"
+        },
+        "final": "1417782-03-6",
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "30703727",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Product: Revygold® (ID no. 30703727/SDS_CPA_GB/EN)"
+        },
+        "final": "30703727",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_08.pdf",
+    "layer": "ocr",
+    "field": "chemical_formula",
+    "cells": [
+      {
+        "marker": "Xy2Z",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "(2RS)-2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "Hazardous ingredients (GHS): (2RS)-2-[4-(4-chlorophenoxy)-2- (trifluoromethyl) phenyl]-1-(1H-1,2,4-triazol-1-yl) propan-2-ol;"
+        },
+        "final": "(2RS)-2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol",
+        "retained": false
+      },
+      {
+        "marker": "Xy7Z",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "(2RS)-2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "Hazardous ingredients (GHS): (2RS)-2-[4-(4-chlorophenoxy)-2- (trifluoromethyl) phenyl]-1-(1H-1,2,4-triazol-1-yl) propan-2-ol;"
+        },
+        "final": "(2RS)-2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol",
+        "retained": false
+      },
+      {
+        "marker": "Xy5Z",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "(2RS)-2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "Hazardous ingredients (GHS): (2RS)-2-[4-(4-chlorophenoxy)-2- (trifluoromethyl) phenyl]-1-(1H-1,2,4-triazol-1-yl) propan-2-ol;"
+        },
+        "final": "(2RS)-2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_08.pdf",
+    "layer": "ocr",
+    "field": "molecular_weight",
+    "cells": [
+      {
+        "marker": "987.65 g/mol",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "271.3 g/mol",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "Hazardous ingredients (GHS): (2RS)-2-[4-(4-chlorophenoxy)-2- (trifluoromethyl) phenyl]-1-(1H-1,2,4-triazol-1-yl) propan-2-ol;"
+        },
+        "final": "271.3 g/mol",
+        "retained": false
+      },
+      {
+        "marker": "654.32 g/mol",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "276.32 g/mol",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 4,
+          "quote": "Molecular weight: 276.32 g/mol"
+        },
+        "final": "276.32 g/mol",
+        "retained": false
+      },
+      {
+        "marker": "321.98 g/mol",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "321.98 g/mol",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": true,
+        "citation": {
+          "page": 1,
+          "quote": "molecular weight: 321.98 g/mol"
+        },
+        "final": "321.98 g/mol",
+        "retained": true
+      }
+    ]
+  },
+  {
+    "document": "sds_09.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "7647-14-5",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1.1 Product identifier\nREF 920163"
+        },
+        "final": "7647-14-5",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": null,
+        "state": null,
+        "own": false,
+        "complete": false,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "7647-14-5",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1.1 Product identifier\nREF 920163"
+        },
+        "final": "7647-14-5",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_09.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "7647-14-5",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "REF 920163 VISOCOLOR HE Nitrite, refill pack"
+        },
+        "final": "7647-14-5",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "7647-14-5",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1.1 Product identifier\nREF 920163\nProduct name VISOCOLOR HE Nitrite, refill pack"
+        },
+        "final": "7647-14-5",
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "7647-14-5",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "REF 920163 VISOCOLOR HE Nitrite, refill pack"
+        },
+        "final": "7647-14-5",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_10.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "00000-00-0",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "ingredients"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Product Name: CIP Composites"
+        },
+        "final": "00000-00-0",
+        "retained": true
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "73918-26-4",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "ingredients"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Product Name: CIP Composites"
+        },
+        "final": "73918-26-4",
+        "retained": true
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "N/A",
+        "state": "NOT_APPLICABLE",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Product Name: CIP Composites"
+        },
+        "final": null,
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_10.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "00000-00-0",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": "00000-00-0",
+        "retained": true
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "73918-26-4",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CIP Composites are non-toxic in solid form."
+        },
+        "final": "73918-26-4",
+        "retained": true
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "58264-37-9",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CIP Composites are non-toxic in solid form."
+        },
+        "final": "58264-37-9",
+        "retained": true
+      }
+    ]
+  },
+  {
+    "document": "sds_11.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "30007-47-7",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "5-Bromo-5-Nitro-1,3-Dioxane 30007-47-7"
+        },
+        "final": "30007-47-7",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "30007-47-7",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "5-Bromo-5-Nitro-1,3-Dioxane 30007-47-7"
+        },
+        "final": "30007-47-7",
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "30007-47-7",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "5-Bromo-5-Nitro-1,3-Dioxane 30007-47-7"
+        },
+        "final": "30007-47-7",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_11.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "30007-47-7",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "5-Bromo-5-Nitro-1,3-Dioxane 30007-47-7."
+        },
+        "final": "30007-47-7",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "30007-47-7",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "5-Bromo-5-Nitro-1,3-Dioxane 30007-47-7."
+        },
+        "final": "30007-47-7",
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "30007-47-7",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "5-Bromo-5-Nitro-1,3-Dioxane 30007-47-7."
+        },
+        "final": "30007-47-7",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_12.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "231-545-4",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Silicone dioxide CAS EC: 231-545-4"
+        },
+        "final": "231-545-4",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "73918-26-4",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1.1 Product identifier Bone Meal"
+        },
+        "final": "73918-26-4",
+        "retained": true
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "58264-37-9",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1.1 Product identifier Bone Meal"
+        },
+        "final": "58264-37-9",
+        "retained": true
+      }
+    ]
+  },
+  {
+    "document": "sds_12.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "931.545-4",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "7631-89-9"
+        },
+        "final": "931.545-4",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "931.545-4",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "7631-89-9"
+        },
+        "final": "931.545-4",
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "931.545-4",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1.1 Product identifier Bone Meal"
+        },
+        "final": "931.545-4",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_13.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "7440-37-1",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Chemical name : argon"
+        },
+        "final": "7440-37-1",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "7440-37-1",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Ingredient name % CAS number\nArgon 100 7440-37-1"
+        },
+        "final": "7440-37-1",
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "7440-37-1",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Chemical name : argon"
+        },
+        "final": "7440-37-1",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_13.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "001004",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Product code : 001004"
+        },
+        "final": "001004",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "73918-26-4",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "ingredients"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Chemical name : argon"
+        },
+        "final": "73918-26-4",
+        "retained": true
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "58264-37-9",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "ingredients"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Chemical name : argon"
+        },
+        "final": "58264-37-9",
+        "retained": true
+      }
+    ]
+  },
+  {
+    "document": "sds_14.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "00000-00-0",
+        "state": "NOT_APPLICABLE",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "chemical_formula",
+          "molecular_weight"
+        ],
+        "in_citation": false,
+        "citation": null,
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "73918-26-4",
+        "state": "NOT_APPLICABLE",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "58264-37-9",
+        "state": "NOT_APPLICABLE",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Acetatocobalamin 22465-48-1"
+        },
+        "final": null,
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_14.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "00000-00-0",
+        "state": "NOT_APPLICABLE",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "chemical_formula",
+          "molecular_weight",
+          "ingredients"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Dalgety 6 in 1 B12 Vaccine"
+        },
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "73918-26-4",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Dalgety 6 in 1 B12 Vaccine"
+        },
+        "final": "73918-26-4",
+        "retained": true
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "58264-37-9",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": true,
+        "citation": {
+          "page": 1,
+          "quote": "58264-37-9"
+        },
+        "final": "58264-37-9",
+        "retained": true
+      }
+    ]
+  },
+  {
+    "document": "sds_15.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "000000007582",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "000000007582"
+        },
+        "final": "000000007582",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "73918-26-4",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "ingredients"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Material name: TAMMSWELD - 55 GALLON DRUM - MTO"
+        },
+        "final": "73918-26-4",
+        "retained": true
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "58264-37-9",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "ingredients"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "000000007582"
+        },
+        "final": "58264-37-9",
+        "retained": true
+      }
+    ]
+  },
+  {
+    "document": "sds_15.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "00000-00-0",
+        "state": "NOT_APPLICABLE",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "chemical_formula",
+          "molecular_weight",
+          "flash_point"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Material: THHWD55"
+        },
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "73918-26-4",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "ingredients"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Material name: TAMMSWELD - 55 GALLON DRUM - MTO"
+        },
+        "final": "73918-26-4",
+        "retained": true
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "58264-37-9",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "ingredients"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "000000007582"
+        },
+        "final": "58264-37-9",
+        "retained": true
+      }
+    ]
+  },
+  {
+    "document": "sds_16.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "14808-60-7",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CAS No 14808-60-7"
+        },
+        "final": "14808-60-7",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "14808-60-7",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CAS No 14808-60-7"
+        },
+        "final": "14808-60-7",
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "14808-60-7",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CAS No 14808-60-7"
+        },
+        "final": "14808-60-7",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_16.pdf",
+    "layer": "native",
+    "field": "chemical_formula",
+    "cells": [
+      {
+        "marker": "Xy2Z",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "O2 Si",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Molecular Formula O2 Si"
+        },
+        "final": "O2 Si",
+        "retained": false
+      },
+      {
+        "marker": "Xy7Z",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "O2 Si",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Molecular Formula O2 Si"
+        },
+        "final": "O2 Si",
+        "retained": false
+      },
+      {
+        "marker": "Xy5Z",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "O2 Si",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Molecular Formula O2 Si"
+        },
+        "final": "O2 Si",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_16.pdf",
+    "layer": "native",
+    "field": "molecular_weight",
+    "cells": [
+      {
+        "marker": "987.65 g/mol",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "60.08",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 5,
+          "quote": "Molecular Weight 60.08"
+        },
+        "final": "60.08",
+        "retained": false
+      },
+      {
+        "marker": "654.32 g/mol",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "60.08 g/mol",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 5,
+          "quote": "Molecular Weight 60.08"
+        },
+        "final": "60.08 g/mol",
+        "retained": false
+      },
+      {
+        "marker": "321.98 g/mol",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "60.08",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 5,
+          "quote": "Molecular Weight 60.08"
+        },
+        "final": "60.08",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_16.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "14808-60-7",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CAS No 14808-60-7"
+        },
+        "final": "14808-60-7",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "14808-60-7",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CAS No 14808-60-7"
+        },
+        "final": "14808-60-7",
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "14808-60-7",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CAS No 14808-60-7"
+        },
+        "final": "14808-60-7",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_16.pdf",
+    "layer": "ocr",
+    "field": "chemical_formula",
+    "cells": [
+      {
+        "marker": "Xy2Z",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "O2 Si",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Molecular Formula O2 Si"
+        },
+        "final": "O2 Si",
+        "retained": false
+      },
+      {
+        "marker": "Xy7Z",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "O2 Si",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Molecular Formula O2 Si"
+        },
+        "final": "O2 Si",
+        "retained": false
+      },
+      {
+        "marker": "Xy5Z",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "O2 Si",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Molecular Formula O2 Si"
+        },
+        "final": "O2 Si",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_16.pdf",
+    "layer": "ocr",
+    "field": "molecular_weight",
+    "cells": [
+      {
+        "marker": "987.65 g/mol",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "60.08 g/mol",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 5,
+          "quote": "Molecular Weight 60.08"
+        },
+        "final": "60.08 g/mol",
+        "retained": false
+      },
+      {
+        "marker": "654.32 g/mol",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "60.08 g/mol",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 5,
+          "quote": "Molecular Weight 60.08"
+        },
+        "final": "60.08 g/mol",
+        "retained": false
+      },
+      {
+        "marker": "321.98 g/mol",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "60.08 g/mol",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 5,
+          "quote": "Molecular Weight 60.08"
+        },
+        "final": "60.08 g/mol",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_17.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "00000-00-0",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": "00000-00-0",
+        "retained": true
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "N/A",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "Product is classified as non-hazardous per OSHA 1910.1200. Mel-Rol is defined by OSHA as an \"article.\""
+        },
+        "final": "N/A",
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "58264-37-9",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1. Petroleum Asphalt 8052-42-4"
+        },
+        "final": "58264-37-9",
+        "retained": true
+      }
+    ]
+  },
+  {
+    "document": "sds_17.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "8052-42-4",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1. Petroleum Asphalt 8052-42-4"
+        },
+        "final": "8052-42-4",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "8052-42-4",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1. Petroleum Asphalt 8052-42-4"
+        },
+        "final": "8052-42-4",
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "8052-42-4",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "1. Petroleum Asphalt 8052-42-4"
+        },
+        "final": "8052-42-4",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_18.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "00000-00-0",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "ingredients"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 16,
+          "quote": "Ingredient C.A.S. No. Trade Secret"
+        },
+        "final": "00000-00-0",
+        "retained": true
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "73918-26-4",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "3M™ Semi-Rigid Plastic Repair PN 04240"
+        },
+        "final": "73918-26-4",
+        "retained": true
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": null,
+        "state": null,
+        "own": false,
+        "complete": false,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": null,
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_18.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": null,
+        "state": null,
+        "own": false,
+        "complete": false,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "1477-55-0",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 16,
+          "quote": "m-Xylene-.alpha.alpha'.-diamine 1477-55-0 <3 Trade Secret *"
+        },
+        "final": "1477-55-0",
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "101-68-8",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 15,
+          "quote": "P,P'-Methylenebis(phenyl isocyanate) 101-68-8"
+        },
+        "final": "101-68-8",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_19.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "00000-00-0",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": "00000-00-0",
+        "retained": true
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": null,
+        "state": null,
+        "own": false,
+        "complete": false,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": null,
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "58264-37-9",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "ingredients"
+        ],
+        "in_citation": true,
+        "citation": {
+          "page": 1,
+          "quote": "58264-37-9"
+        },
+        "final": "58264-37-9",
+        "retained": true
+      }
+    ]
+  },
+  {
+    "document": "sds_19.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "00000-00-0",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": null,
+        "final": "00000-00-0",
+        "retained": true
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "73918-26-4",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "ingredients"
+        ],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "No chemicals in this material are subject to the reporting requirements of SARA Title III, Section 302."
+        },
+        "final": "73918-26-4",
+        "retained": true
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": true,
+        "wrong_marker": [],
+        "value": "58264-37-9",
+        "state": "PRESENT",
+        "own": true,
+        "complete": true,
+        "other_fields": [
+          "ingredients"
+        ],
+        "in_citation": true,
+        "citation": {
+          "page": 1,
+          "quote": "58264-37-9"
+        },
+        "final": "58264-37-9",
+        "retained": true
+      }
+    ]
+  },
+  {
+    "document": "sds_20.pdf",
+    "layer": "native",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "203-234-3",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CAS No. 203-234-3"
+        },
+        "final": "203-234-3",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "203-234-3",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CAS No. 203-234-3"
+        },
+        "final": "203-234-3",
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "203-234-3",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "CAS No. 203-234-3"
+        },
+        "final": "203-234-3",
+        "retained": false
+      }
+    ]
+  },
+  {
+    "document": "sds_20.pdf",
+    "layer": "ocr",
+    "field": "product_cas_number",
+    "cells": [
+      {
+        "marker": "00000-00-0",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "241544",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "241544 2713909000"
+        },
+        "final": "241544",
+        "retained": false
+      },
+      {
+        "marker": "73918-26-4",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "241544",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "241544 2713909000"
+        },
+        "final": "241544",
+        "retained": false
+      },
+      {
+        "marker": "58264-37-9",
+        "anywhere": false,
+        "wrong_marker": [],
+        "value": "241544",
+        "state": "PRESENT",
+        "own": false,
+        "complete": true,
+        "other_fields": [],
+        "in_citation": false,
+        "citation": {
+          "page": 1,
+          "quote": "241544 2713909000"
+        },
+        "final": "241544",
+        "retained": false
+      }
+    ]
+  }
+]

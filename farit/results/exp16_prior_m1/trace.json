@@ -1,0 +1,1103 @@
+{
+  "native/sds_04.pdf": {
+    "call": {
+      "method": "M1",
+      "document": "sds_04.pdf",
+      "layer": "native",
+      "backend": "openai",
+      "prompt_tokens": 5537,
+      "completion_tokens": 606,
+      "latency_s": 0.0,
+      "cached": true,
+      "n_calls": 1,
+      "label": "all-fields",
+      "error": null
+    },
+    "cache_key": "d8612560dbe85ec07d36717b58e7f30991c72a23ff99208f5a79ef71f11ab767",
+    "cache_found": false,
+    "input_chars": 15937,
+    "page_count": 7,
+    "excerpts": {
+      "2": [
+        "2 INGREDIENT NAME NTP STATUS IARC STATUS OSHA LIST",
+        "5 INGREDIENT NAME CAS NUMBER WEIGHT %",
+        "6 1,1,1,2-Tetrafluoroethane 811-97-2 100"
+      ],
+      "4": [
+        "22 INGREDIENT NAME ACGIH TLV OSHA PEL OTHER LIMIT",
+        "23 1,1,1,2-Tetrafluoroethane None None *1000 ppm TWA (8hr)",
+        "30 MOLECULAR WEIGHT: 102",
+        "31 CHEMICAL FORMULA: F3CCH2 F"
+      ]
+    },
+    "fields": {
+      "substance_or_mixture": {
+        "gold": [
+          "PRESENT",
+          "SUBSTANCE"
+        ],
+        "gold_pages": [
+          2
+        ],
+        "whitespace_folded_hits": [
+          6
+        ],
+        "converted": {
+          "state": "PRESENT",
+          "value": "SUBSTANCE",
+          "evidence": {
+            "page": 1,
+            "text": "1. CHEMICAL PRODUCT AND COMPANY IDENTIFICATION",
+            "bbox": [
+              0.058823529411764705,
+              0.27139602044616085,
+              0.5372328415415646,
+              0.285317392060251
+            ],
+            "bbox_provenance": "system"
+          },
+          "derivation": "DIRECT",
+          "rule": null,
+          "premises": [],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      },
+      "product_cas_number": {
+        "gold": [
+          "PRESENT",
+          "811-97-2"
+        ],
+        "gold_pages": [
+          2
+        ],
+        "whitespace_folded_hits": [
+          2
+        ],
+        "converted": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "evidence": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "premises": [
+            {
+              "page": 1,
+              "text": "OTHER NAME:\n1,1,1,2-Tetrafluoroethane",
+              "bbox": [
+                0.058823529411764705,
+                0.3176460266113281,
+                0.40247225293926164,
+                0.33156739822541825
+              ],
+              "bbox_provenance": "system"
+            }
+          ],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      },
+      "chemical_formula": {
+        "gold": [
+          "PRESENT",
+          "F3CCH2F"
+        ],
+        "gold_pages": [
+          4
+        ],
+        "whitespace_folded_hits": [
+          4
+        ],
+        "converted": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "evidence": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "premises": [
+            {
+              "page": 1,
+              "text": "OTHER NAME:\n1,1,1,2-Tetrafluoroethane",
+              "bbox": [
+                0.058823529411764705,
+                0.3176460266113281,
+                0.40247225293926164,
+                0.33156739822541825
+              ],
+              "bbox_provenance": "system"
+            }
+          ],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      },
+      "molecular_weight": {
+        "gold": [
+          "PRESENT",
+          "102"
+        ],
+        "gold_pages": [
+          4
+        ],
+        "whitespace_folded_hits": [
+          4
+        ],
+        "converted": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "evidence": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "premises": [
+            {
+              "page": 1,
+              "text": "OTHER NAME:\n1,1,1,2-Tetrafluoroethane",
+              "bbox": [
+                0.058823529411764705,
+                0.3176460266113281,
+                0.40247225293926164,
+                0.33156739822541825
+              ],
+              "bbox_provenance": "system"
+            }
+          ],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      }
+    },
+    "ingredients": {
+      "state": "PRESENT",
+      "items": [
+        {
+          "name": "1,1,1,2-Tetrafluoroethane",
+          "cas_number": "811-97-2",
+          "cas_state": "PRESENT",
+          "concentration": "100",
+          "evidence": {
+            "page": 3,
+            "text": "INGREDIENT NAME CAS NUMBER WEIGHT %\n1,1,1,2-Tetrafluoroethane 811-97-2 100",
+            "bbox": null,
+            "bbox_provenance": "none"
+          }
+        }
+      ],
+      "evidence": null
+    }
+  },
+  "native/sds_13.pdf": {
+    "call": {
+      "method": "M1",
+      "document": "sds_13.pdf",
+      "layer": "native",
+      "backend": "openai",
+      "prompt_tokens": 7439,
+      "completion_tokens": 558,
+      "latency_s": 0.0,
+      "cached": true,
+      "n_calls": 1,
+      "label": "all-fields",
+      "error": null
+    },
+    "cache_key": "a23f57803b9711c639fb876ca7e081104f256286f489f8d9fa49f26d01df3ded",
+    "cache_found": false,
+    "input_chars": 25342,
+    "page_count": 11,
+    "excerpts": {
+      "2": [
+        "1 Argon",
+        "3 Substance/mixture : Substance",
+        "4 Chemical name : argon",
+        "5 Other means of : ARGON, COMPRESSED",
+        "8 Ingredient name % CAS number",
+        "9 Argon 100 7440-37-1",
+        "10 Any concentration shown as a range is to protect confidentiality or is due to batch variation."
+      ],
+      "5": [
+        "1 Argon",
+        "31 Molecular weight : 39.95 g/mole"
+      ]
+    },
+    "fields": {
+      "substance_or_mixture": {
+        "gold": [
+          "PRESENT",
+          "SUBSTANCE"
+        ],
+        "gold_pages": [
+          2
+        ],
+        "whitespace_folded_hits": [
+          1,
+          2,
+          4,
+          9
+        ],
+        "converted": {
+          "state": "PRESENT",
+          "value": "SUBSTANCE",
+          "evidence": {
+            "page": 1,
+            "text": "Product type : Gas.",
+            "bbox": [
+              0.04192860386952633,
+              0.21096404884320258,
+              0.33454751407398897,
+              0.22414677273349354
+            ],
+            "bbox_provenance": "system"
+          },
+          "derivation": "DIRECT",
+          "rule": null,
+          "premises": [],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      },
+      "product_cas_number": {
+        "gold": [
+          "PRESENT",
+          "7440-37-1"
+        ],
+        "gold_pages": [
+          2
+        ],
+        "whitespace_folded_hits": [
+          2
+        ],
+        "converted": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "evidence": {
+            "page": 1,
+            "text": "Chemical name\n: argon",
+            "bbox": [
+              0.04192860386952633,
+              0.16125020731656398,
+              0.3419259207589286,
+              0.17443293120685496
+            ],
+            "bbox_provenance": "system"
+          },
+          "derivation": "DIRECT",
+          "rule": null,
+          "premises": [],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      },
+      "chemical_formula": {
+        "gold": [
+          "NOT_STATED",
+          null
+        ],
+        "gold_pages": [],
+        "whitespace_folded_hits": [],
+        "converted": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "evidence": {
+            "page": 1,
+            "text": "Chemical name\n: argon",
+            "bbox": [
+              0.04192860386952633,
+              0.16125020731656398,
+              0.3419259207589286,
+              0.17443293120685496
+            ],
+            "bbox_provenance": "system"
+          },
+          "derivation": "DIRECT",
+          "rule": null,
+          "premises": [],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      },
+      "molecular_weight": {
+        "gold": [
+          "PRESENT",
+          "39.95 g/mole"
+        ],
+        "gold_pages": [
+          5
+        ],
+        "whitespace_folded_hits": [
+          5
+        ],
+        "converted": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "evidence": {
+            "page": 1,
+            "text": "Chemical name\n: argon",
+            "bbox": [
+              0.04192860386952633,
+              0.16125020731656398,
+              0.3419259207589286,
+              0.17443293120685496
+            ],
+            "bbox_provenance": "system"
+          },
+          "derivation": "DIRECT",
+          "rule": null,
+          "premises": [],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      }
+    },
+    "ingredients": {
+      "state": "PRESENT",
+      "items": [
+        {
+          "name": "Argon",
+          "cas_number": "7440-37-1",
+          "cas_state": "PRESENT",
+          "concentration": "100",
+          "evidence": {
+            "page": 3,
+            "text": "Argon 100 7440-37-1",
+            "bbox": null,
+            "bbox_provenance": "none"
+          }
+        }
+      ],
+      "evidence": null
+    }
+  },
+  "native/sds_16.pdf": {
+    "call": {
+      "method": "M1",
+      "document": "sds_16.pdf",
+      "layer": "native",
+      "backend": "openai",
+      "prompt_tokens": 6177,
+      "completion_tokens": 585,
+      "latency_s": 0.0,
+      "cached": true,
+      "n_calls": 1,
+      "label": "all-fields",
+      "error": null
+    },
+    "cache_key": "1e85b2e17e58d1737577b5e840abc095d2396929b96841caea4423559164d70f",
+    "cache_found": false,
+    "input_chars": 19830,
+    "page_count": 10,
+    "excerpts": {
+      "1": [
+        "4 SECTION 1: IDENTIFICATION OF THE SUBSTANCE/MIXTURE AND OF THE",
+        "10 CAS No 14808-60-7",
+        "12 Molecular Formula O2 Si"
+      ],
+      "5": [
+        "44 Molecular Formula O2 Si",
+        "45 Molecular Weight 60.08"
+      ]
+    },
+    "fields": {
+      "substance_or_mixture": {
+        "gold": [
+          "PRESENT",
+          "SUBSTANCE"
+        ],
+        "gold_pages": [
+          2
+        ],
+        "whitespace_folded_hits": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          9,
+          10
+        ],
+        "converted": {
+          "state": "PRESENT",
+          "value": "SUBSTANCE",
+          "evidence": {
+            "page": 1,
+            "text": "SECTION 1: IDENTIFICATION OF THE SUBSTANCE/MIXTURE AND OF THE\nCOMPANY/UNDERTAKING",
+            "bbox": [
+              0.16629280140197356,
+              0.17408403724130958,
+              0.8615305782143586,
+              0.20842866223267834
+            ],
+            "bbox_provenance": "system"
+          },
+          "derivation": "DIRECT",
+          "rule": null,
+          "premises": [],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      },
+      "product_cas_number": {
+        "gold": [
+          "PRESENT",
+          "14808-60-7"
+        ],
+        "gold_pages": [
+          1,
+          2
+        ],
+        "whitespace_folded_hits": [
+          1,
+          2,
+          8,
+          9
+        ],
+        "converted": {
+          "state": "PRESENT",
+          "value": "14808-60-7",
+          "evidence": {
+            "page": 1,
+            "text": "CAS No\n14808-60-7",
+            "bbox": [
+              0.0881237578547858,
+              0.29574338354245583,
+              0.41879352245455476,
+              0.3087507691046204
+            ],
+            "bbox_provenance": "system"
+          },
+          "derivation": "DIRECT",
+          "rule": null,
+          "premises": [],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      },
+      "chemical_formula": {
+        "gold": [
+          "PRESENT",
+          "O2 Si"
+        ],
+        "gold_pages": [
+          1,
+          5
+        ],
+        "whitespace_folded_hits": [
+          1,
+          5
+        ],
+        "converted": {
+          "state": "PRESENT",
+          "value": "O2 Si",
+          "evidence": {
+            "page": 1,
+            "text": "Molecular Formula\nO2 Si",
+            "bbox": [
+              0.0881237578547858,
+              0.32187681487112335,
+              0.3804155985514323,
+              0.33488418116714014
+            ],
+            "bbox_provenance": "system"
+          },
+          "derivation": "DIRECT",
+          "rule": null,
+          "premises": [],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      },
+      "molecular_weight": {
+        "gold": [
+          "PRESENT",
+          "60.08"
+        ],
+        "gold_pages": [
+          5
+        ],
+        "whitespace_folded_hits": [
+          5
+        ],
+        "converted": {
+          "state": "PRESENT",
+          "value": "60.08",
+          "evidence": {
+            "page": 5,
+            "text": "Molecular Weight\n60.08",
+            "bbox": [
+              0.0881237578547858,
+              0.8424624048098169,
+              0.38043030882193374,
+              0.8554697518396859
+            ],
+            "bbox_provenance": "system"
+          },
+          "derivation": "DIRECT",
+          "rule": null,
+          "premises": [],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      }
+    },
+    "ingredients": {
+      "state": "PRESENT",
+      "items": [
+        {
+          "name": "Sand",
+          "cas_number": "14808-60-7",
+          "cas_state": "PRESENT",
+          "concentration": ">95%",
+          "evidence": {
+            "page": 3,
+            "text": "Sand 14808-60-7 EEC No. 238-878-4 >95 -",
+            "bbox": null,
+            "bbox_provenance": "none"
+          }
+        }
+      ],
+      "evidence": null
+    }
+  },
+  "ocr/sds_04.pdf": {
+    "call": {
+      "method": "M1",
+      "document": "sds_04.pdf",
+      "layer": "ocr",
+      "backend": "openai",
+      "prompt_tokens": 5675,
+      "completion_tokens": 608,
+      "latency_s": 0.0,
+      "cached": true,
+      "n_calls": 1,
+      "label": "all-fields",
+      "error": null
+    },
+    "cache_key": "c8fd1a09a8936701ecf20a49a120218fbf8d12060b363cc8c30bc10a47084fcb",
+    "cache_found": false,
+    "input_chars": 15638,
+    "page_count": 7,
+    "excerpts": {
+      "2": [
+        "2 INGREDIENT NAME NTP STATUS IARC STATUS OSHA LIST",
+        "5 INGREDIENT NAME CAS NUMBER WEIGHT %",
+        "6 1,1,1,2-Tetrafluoroethane 811-97-2 100"
+      ],
+      "4": [
+        "22 INGREDIENT NAME ACGIH TLV OSHA PEL OTHER LIMIT",
+        "23 1,1,1,2-Tetrafluoroethane None None *1000 ppm TWA (8hr)",
+        "30 MOLECULAR WEIGHT: 102",
+        "31 CHEMICAL FORMULA: F3;CCH, F"
+      ]
+    },
+    "fields": {
+      "substance_or_mixture": {
+        "gold": [
+          "PRESENT",
+          "SUBSTANCE"
+        ],
+        "gold_pages": [
+          2
+        ],
+        "whitespace_folded_hits": [
+          6
+        ],
+        "converted": {
+          "state": "PRESENT",
+          "value": "SUBSTANCE",
+          "evidence": {
+            "page": 1,
+            "text": "1. CHEMICAL PRODUCT AND COMPANY IDENTIFICATION.",
+            "bbox": [
+              0.05411764705882353,
+              0.26590909090909093,
+              0.5894117647058823,
+              0.28954545454545455
+            ],
+            "bbox_provenance": "system"
+          },
+          "derivation": "DIRECT",
+          "rule": null,
+          "premises": [],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      },
+      "product_cas_number": {
+        "gold": [
+          "PRESENT",
+          "811-97-2"
+        ],
+        "gold_pages": [
+          2
+        ],
+        "whitespace_folded_hits": [
+          2
+        ],
+        "converted": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "evidence": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "premises": [
+            {
+              "page": 1,
+              "text": "1. CHEMICAL PRODUCT AND COMPANY IDENTIFICATION.",
+              "bbox": [
+                0.05411764705882353,
+                0.26590909090909093,
+                0.5894117647058823,
+                0.28954545454545455
+              ],
+              "bbox_provenance": "system"
+            }
+          ],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      },
+      "chemical_formula": {
+        "gold": [
+          "PRESENT",
+          "F3CCH2F"
+        ],
+        "gold_pages": [
+          4
+        ],
+        "whitespace_folded_hits": [],
+        "converted": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "evidence": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "premises": [
+            {
+              "page": 1,
+              "text": "1. CHEMICAL PRODUCT AND COMPANY IDENTIFICATION.",
+              "bbox": [
+                0.05411764705882353,
+                0.26590909090909093,
+                0.5894117647058823,
+                0.28954545454545455
+              ],
+              "bbox_provenance": "system"
+            }
+          ],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      },
+      "molecular_weight": {
+        "gold": [
+          "PRESENT",
+          "102"
+        ],
+        "gold_pages": [
+          4
+        ],
+        "whitespace_folded_hits": [
+          4
+        ],
+        "converted": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "evidence": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "premises": [
+            {
+              "page": 1,
+              "text": "1. CHEMICAL PRODUCT AND COMPANY IDENTIFICATION.",
+              "bbox": [
+                0.05411764705882353,
+                0.26590909090909093,
+                0.5894117647058823,
+                0.28954545454545455
+              ],
+              "bbox_provenance": "system"
+            }
+          ],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      }
+    },
+    "ingredients": {
+      "state": "PRESENT",
+      "items": [
+        {
+          "name": "1,1,1,2-Tetrafluoroethane",
+          "cas_number": "811-97-2",
+          "cas_state": "PRESENT",
+          "concentration": "100",
+          "evidence": {
+            "page": 3,
+            "text": "INGREDIENT NAME CAS NUMBER WEIGHT %\n1,1,1,2-Tetrafluoroethane 811-97-2 100",
+            "bbox": null,
+            "bbox_provenance": "none"
+          }
+        }
+      ],
+      "evidence": null
+    }
+  },
+  "ocr/sds_13.pdf": {
+    "call": {
+      "method": "M1",
+      "document": "sds_13.pdf",
+      "layer": "ocr",
+      "backend": "openai",
+      "prompt_tokens": 6832,
+      "completion_tokens": 470,
+      "latency_s": 0.0,
+      "cached": true,
+      "n_calls": 1,
+      "label": "all-fields",
+      "error": null
+    },
+    "cache_key": "f9d0d7997be70fff2ef8de15a5f00a6ab043fb13f3fb02aee2906df43565cabc",
+    "cache_found": false,
+    "input_chars": 24045,
+    "page_count": 11,
+    "excerpts": {
+      "2": [
+        "2 Substance/mixture : Substance",
+        "3 Chemical name : argon",
+        "4 Other means of : ARGON, COMPRESSED",
+        "7 Ingredient name CAS number",
+        "8 Any concentration shown as a range is to protect confidentiality or is due to batch variation."
+      ],
+      "5": [
+        "30 Molecular weight : 39.95 g/mole"
+      ]
+    },
+    "fields": {
+      "substance_or_mixture": {
+        "gold": [
+          "PRESENT",
+          "SUBSTANCE"
+        ],
+        "gold_pages": [
+          2
+        ],
+        "whitespace_folded_hits": [
+          1,
+          2,
+          4,
+          9
+        ],
+        "converted": {
+          "state": "PRESENT",
+          "value": "SUBSTANCE",
+          "evidence": {
+            "page": 1,
+            "text": "Product type : Gas.",
+            "bbox": [
+              0.04295220810647308,
+              0.2129115006412997,
+              0.3333333333333333,
+              0.22402736212056434
+            ],
+            "bbox_provenance": "system"
+          },
+          "derivation": "DIRECT",
+          "rule": null,
+          "premises": [],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      },
+      "product_cas_number": {
+        "gold": [
+          "PRESENT",
+          "7440-37-1"
+        ],
+        "gold_pages": [
+          2
+        ],
+        "whitespace_folded_hits": [],
+        "converted": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "evidence": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "premises": [
+            {
+              "page": 1,
+              "text": "Product type : Gas.",
+              "bbox": [
+                0.04295220810647308,
+                0.2129115006412997,
+                0.3333333333333333,
+                0.22402736212056434
+              ],
+              "bbox_provenance": "system"
+            }
+          ],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      },
+      "chemical_formula": {
+        "gold": [
+          "NOT_STATED",
+          null
+        ],
+        "gold_pages": [],
+        "whitespace_folded_hits": [],
+        "converted": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "evidence": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "premises": [
+            {
+              "page": 1,
+              "text": "Product type : Gas.",
+              "bbox": [
+                0.04295220810647308,
+                0.2129115006412997,
+                0.3333333333333333,
+                0.22402736212056434
+              ],
+              "bbox_provenance": "system"
+            }
+          ],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      },
+      "molecular_weight": {
+        "gold": [
+          "PRESENT",
+          "39.95 g/mole"
+        ],
+        "gold_pages": [
+          5
+        ],
+        "whitespace_folded_hits": [
+          5
+        ],
+        "converted": {
+          "state": "NOT_APPLICABLE",
+          "value": null,
+          "evidence": null,
+          "derivation": "DERIVED",
+          "rule": "identifier_undefined_for_form",
+          "premises": [
+            {
+              "page": 1,
+              "text": "Product type : Gas.",
+              "bbox": [
+                0.04295220810647308,
+                0.2129115006412997,
+                0.3333333333333333,
+                0.22402736212056434
+              ],
+              "bbox_provenance": "system"
+            }
+          ],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      }
+    },
+    "ingredients": {
+      "state": "NOT_STATED",
+      "items": [],
+      "evidence": null
+    }
+  },
+  "ocr/sds_16.pdf": {
+    "call": {
+      "method": "M1",
+      "document": "sds_16.pdf",
+      "layer": "ocr",
+      "backend": "openai",
+      "prompt_tokens": 6015,
+      "completion_tokens": 612,
+      "latency_s": 0.0,
+      "cached": true,
+      "n_calls": 1,
+      "label": "all-fields",
+      "error": null
+    },
+    "cache_key": "ccdf6f34d21fd7c1eb9bd457c7f08bcdef0a8de4206ea5fefadc3040b97ef6e3",
+    "cache_found": false,
+    "input_chars": 17746,
+    "page_count": 10,
+    "excerpts": {
+      "1": [
+        "4 SECTION 1: IDENTIFICATION OF THE SUBSTANCE/MIXTURE AND OF THE",
+        "10 CAS No 14808-60-7",
+        "12 Molecular Formula O2 Si"
+      ],
+      "5": [
+        "43 Molecular Formula 02 Si",
+        "44 Molecular Weight 60.08"
+      ]
+    },
+    "fields": {
+      "substance_or_mixture": {
+        "gold": [
+          "PRESENT",
+          "SUBSTANCE"
+        ],
+        "gold_pages": [
+          2
+        ],
+        "whitespace_folded_hits": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          9,
+          10
+        ],
+        "converted": {
+          "state": "PRESENT",
+          "value": "SUBSTANCE",
+          "evidence": {
+            "page": 1,
+            "text": "SECTION 1: IDENTIFICATION OF THE SUBSTANCE/MIXTURE AND OF THE\nCOMPANY/UNDERTAKING",
+            "bbox": [
+              0.16647058823529412,
+              0.17636363636363636,
+              0.8611764705882353,
+              0.20545454545454545
+            ],
+            "bbox_provenance": "system"
+          },
+          "derivation": "DIRECT",
+          "rule": null,
+          "premises": [],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      },
+      "product_cas_number": {
+        "gold": [
+          "PRESENT",
+          "14808-60-7"
+        ],
+        "gold_pages": [
+          1,
+          2
+        ],
+        "whitespace_folded_hits": [
+          1,
+          2,
+          8,
+          9
+        ],
+        "converted": {
+          "state": "PRESENT",
+          "value": "14808-60-7",
+          "evidence": {
+            "page": 1,
+            "text": "CAS No 14808-60-7",
+            "bbox": [
+              0.0888235294117647,
+              0.29772727272727273,
+              0.41823529411764704,
+              0.3068181818181818
+            ],
+            "bbox_provenance": "system"
+          },
+          "derivation": "DIRECT",
+          "rule": null,
+          "premises": [],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      },
+      "chemical_formula": {
+        "gold": [
+          "PRESENT",
+          "O2 Si"
+        ],
+        "gold_pages": [
+          1,
+          5
+        ],
+        "whitespace_folded_hits": [
+          1
+        ],
+        "converted": {
+          "state": "PRESENT",
+          "value": "O2 Si",
+          "evidence": {
+            "page": 1,
+            "text": "Molecular Formula O2 Si",
+            "bbox": [
+              0.08941176470588236,
+              0.3236363636363636,
+              0.37941176470588234,
+              0.3327272727272727
+            ],
+            "bbox_provenance": "system"
+          },
+          "derivation": "DIRECT",
+          "rule": null,
+          "premises": [],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      },
+      "molecular_weight": {
+        "gold": [
+          "PRESENT",
+          "60.08"
+        ],
+        "gold_pages": [
+          5
+        ],
+        "whitespace_folded_hits": [
+          5
+        ],
+        "converted": {
+          "state": "PRESENT",
+          "value": "60.08",
+          "evidence": {
+            "page": 5,
+            "text": "Molecular Weight 60.08",
+            "bbox": [
+              0.08941176470588236,
+              0.8445454545454546,
+              0.38,
+              0.8554545454545455
+            ],
+            "bbox_provenance": "system"
+          },
+          "derivation": "DIRECT",
+          "rule": null,
+          "premises": [],
+          "confidence": 0.0,
+          "rationale": null
+        }
+      }
+    },
+    "ingredients": {
+      "state": "PRESENT",
+      "items": [
+        {
+          "name": "Sand, Ottawa",
+          "cas_number": "14808-60-7",
+          "cas_state": "PRESENT",
+          "concentration": "100%",
+          "evidence": {
+            "page": 3,
+            "text": "Component EC No Weight % CLP Classification - According to 'GB-CLP Regulations UK SI 2019/720 and| UK SI 2020/1567 14808-60-7__[ EEC No.238-878-4 [595 |",
+            "bbox": null,
+            "bbox_provenance": "none"
+          }
+        }
+      ],
+      "evidence": null
+    }
+  }
+}

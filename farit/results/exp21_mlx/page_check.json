@@ -1,0 +1,8773 @@
+{
+  "split": "dev",
+  "rows": [
+    {
+      "doc": "sds_01.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "REDUR AD 04"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "SECILTEK SA"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Mixture of substances"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Flash Point:\nNon Flammable (>60 ºC)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product name:\nLithium ion rechargeable battery (including lithium polymer battery)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufacturer:\nPanasonic Energy Co., Ltd."
+        }
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "12190-79-3"
+        }
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "molecular_weight",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Molecular Weight : N/A"
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1\nProduct identifier:\nSTYCCOBOND F49 BASE"
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3\nDetails of the supplier of the safety data sheet:\nF. Ball and Co. Ltd."
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 9,
+          "text": "Flammability: Flash Point: Non Flammable (>60 ºC)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "PRODUCT NAME:\nR-134a"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "DISTRIBUTOR:\nNational Refrigerants, Inc."
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "OTHER NAME:\n1,1,1,2-Tetrafluoroethane"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 3,
+          "text": "1,1,1,2-Tetrafluoroethane 811-97-2"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "molecular_weight",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 4,
+          "text": "MOLECULAR WEIGHT:\n102"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Name: MOBIL SHC PM 220"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier:\nExxonMobil Petroleum & Chemical BV"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Flash Point [Method]: >225°C (437°F) [ASTM D-92]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "TRADE NAME(S):\nWood and Wood Dust (without chemical treatments or\nresins/additives), including Untreated Lumber (all species and\ngrades), Logs, Chips, and Sawdust"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "MANUFACTURER'S NAME: Weyerhaeuser"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade name:\nStandard Capacity T/C (Cyan) S050193"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier in Astralia:\nEPSON Australia Pty Limited"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Mixtures\nHazardous components within the meaning of GHS regulation and related classifications:\n60% ~ 70% Styrene / acrylate resin"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CAS: 1309-37-1"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "60% ~ 70% Styrene / acrylate resin"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product: Revygold"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company: Contact address:\nBASF SE BASF plc"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 4,
+          "text": "CAS Number: 1417782-03-6"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 4,
+          "text": "Hazardous ingredients (GHS): (2RS)-2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1H-1,2,4-triazol-1-yl)propan-2-ol;"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 9,
+          "text": "Flash point:\n120 °C"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "REF: 920163\nVISOCOLOR HE Nitrite, refill pack"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3\nDetails of the supplier of the safety data sheet\nManufactured by:\nMACHEREY-NAGEL GmbH & Co. KG"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1\nProduct identifier\nREF\n920163\nProduct name\nVISOCOLOR HE Nitrite, refill pack"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Name:\nCIP Composites"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company:\nColumbia Industrial Products"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Flash point: No applicable data available"
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "LD COVID-19 IgG Rapid Test (Art.-No. COV19_G_10_EN)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Lionex GmbH\nSalzdahlumer Str. 196, Geb. 1A\nD-38126 Braunschweig\nwww.lionex.de"
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "5-Bromo-5-Nitro-1,3-Dioxane 30007-47-7"
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "C4H6BrNO4"
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "flashpoint: not specified, solid"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade name:\nWestland Bone Meal"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3 Details of the supplier of the data sheet\nWestland Horticulture Ltd"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1 Product identifier\nBone Meal"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Silicone dioxide CAS EC: 231-545-4"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Silicone dioxide CAS EC: 231-545-4"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "GHS product identifier : Argon"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier's details : Airgas USA, LLC and its affiliates"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product type : Gas."
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Chemical name\n: argon"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "molecular_weight",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 9,
+          "text": "Molecular weight : 39.95 g/mole"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 9,
+          "text": "Flash point : [Product does not sustain combustion.]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Dalgety 6 in 1 B12 Vaccine"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Nutrien Ag Solutions Limited"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Mixture of substances listed below."
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Material name: TAMMSWELD - 55 GALLON DRUM - MTO"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufacturer/Importer/Supplier/Distributor Information\nEUCLID CHEMICAL COMPANY"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "000000007582"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Material: THHWD55"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Description:\nSand, Ottawa"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company .\nUK entity/business name\nFisher Scientific UK"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CAS No\n14808-60-7"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Molecular Formula\nO2 Si"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "molecular_weight",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Molecular Weight\n60.08"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product: MEL-ROL® Part Number: 5110060"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufacturer: W. R. MEADOWS, INC."
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product is classified as non-hazardous per OSHA 1910.1200. Mel-Rol is\ndefined by OSHA as an \"article.\""
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "FLASHPOINT: Not applicable; product is a solid."
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 16,
+          "text": "3M™ Semi-Rigid Plastic Repair PN 04240 - Part B\n09/01/21"
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 16,
+          "text": "MANUFACTURER: 3M"
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 16,
+          "text": "Flash Point >=290 ºF [Test Method:Tagliabue Closed Cup]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade Name:\nWater Reducer 310"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company:\nBuddy Rhodes Concrete Products"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "No data available"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Petrochemical Stillage Residue KON-92 (heavy petroleum resin)."
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "APPLICANT: JSC \"Sibur-Khimprom\", Perm\n(establishment)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CAS No. 203-234-3"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "native",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 4,
+          "text": "Vapours may form explosive mixtures with air when the substance is\nheated above 61 °C."
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1 Product identifier: REDUR AD 04"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3 Details of the supplier of the safety data sheet:\nSECILTEK SA"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Flammability:\nFlash Point: Non Flammable (>60 °C)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product name: Lithium ion rechargeable battery (including lithium polymer battery)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufacturer: Panasonic Energy Co.., Ltd."
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1 Product identifier: STYCCOBOND F49 BASE"
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3 Details of the supplier of the safety data sheet:\nF. Ball and Co. Ltd."
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 6,
+          "text": "Flammability:\nFlash Point: Non Flammable (>60 °C)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "PRODUCT NAME: R-134a"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "NATIONAL REFRIGERANTS, INC."
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "OTHER NAME: 1,1,1,2-Tetrafluoroethane"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1,1,1,2-Tetrafluoroethane 811-97-2"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "molecular_weight",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "MOLECULAR WEIGHT: 102"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Name: MOBIL SHC PM 220"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier: ExxonMobil Petroleum & Chemical BV"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Flash Point [Method]: >225°C (437°F) [ASTM D-92]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "TRADE NAME(S): Wood and Wood Dust (without chemical treatments or\nresins/additives), including Untreated Lumber (all species and\ngrades), Logs, Chips, and Sawdust"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "MANUFACTURER'S NAME: Weyerhaeuser"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CHEMICAL NAME/CLASS: Wood Products"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 3,
+          "text": "Autoignition Temperature: Variable [typically 400°-500°F (204°-260°C)]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade name: Standard Capacity T/C (Cyan) S050193"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier in Astralia:\nEPSON Australia Pty Limited"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Mixtures\nHazardous components within the meaning of GHS regulation and related classifications:\n60% ~ 70% Styrene / acrylate resin"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CAS: 1309-37-1"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "60% ~ 70% Styrene / acrylate resin"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product: Revygold"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company: Contact address:\nBASF SE BASF plc"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 4,
+          "text": "CAS Number: 1417782-03-6"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 4,
+          "text": "Hazardous ingredients (GHS): (2RS)-2-[4-(4-chlorophenoxy)-2- (trifluoromethyl) phenyl]-1-(1H-1,2,4-triazol-1-yl) propan-2-ol;"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 9,
+          "text": "Flash point: 120°C"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "REF 920163 VISOCOLOR HE Nitrite, refill pack"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufactured by:\nMACHEREY-NAGEL GmbH & Co. KG"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CIP Composites are exempted as an “Article”,\nand therefore, do not require an SDS be created or provided to end users."
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company: Columbia Industrial Products"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CIP Composites are non-toxic in solid form."
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 2,
+          "text": "Flash point: No applicable data available"
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "The LD COVID-19 IgG Rapid Test is a visual test for the qualitative detection of IgG antibodies to SARS-CoV-2 in human\nserum, plasma, or whole blood within 15 min (latest 20 min)."
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Details of the supplier of the safety data sheet: Lionex GmbH."
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "5-Bromo-5-Nitro-1,3-Dioxane 30007-47-7."
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "5-Bromo-5-Nitro-1,3-Dioxane."
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "flashpoint: not specified, solid."
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade name: Westland Bone Meal"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3 Details of the supplier of the data sheet\nWestland Horticulture Ltd"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1 Product identifier Bone Meal"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "GHS product identifier : Argon"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier's details : Airgas USA, LLC and its affiliates"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product type : Gas."
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product code : 001004"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Chemical name : argon"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "molecular_weight",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 9,
+          "text": "Molecular weight : 39.95 g/mole"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 9,
+          "text": "Flash point : [Product does not sustain combustion.]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Dalgety 6 in 1 B12 Vaccine"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Nutrien Ag Solutions Limited"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Material name: TAMMSWELD - 55 GALLON DRUM - MTO"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufacturer/Importer/Supplier/Distributor Information\nEUCLID CHEMICAL COMPANY"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Description: Sand, Ottawa"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company :\nUK entity/business name\nFisher Scientific UK"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CAS No 14808-60-7"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Molecular Formula O2 Si"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "molecular_weight",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Molecular Weight 60.08"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product: MEL-ROL. Part Number: 5110060"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufacturer: W. R. MEADOWS, INC."
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1. Petroleum Asphalt"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1. Petroleum Asphalt 8052-42-4"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1. Petroleum Asphalt C10H14"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "molecular_weight",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1. Petroleum Asphalt C10H14 130.2 g/mol"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1. Petroleum Asphalt 100 °C (212 °F)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade Name: Water Reducer 310"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company: Buddy Rhodes Concrete Products"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "molecular_weight",
+      "sv": false,
+      "joint": false,
+      "marker": true,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "987.65 g/mol"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Flash point: 12 °C (53.6 °F)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Petrochemical Stillage Residue KON-92 (heavy petroleum resin)."
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "APPLICANT: JSC “Sibur-Khimprom”, Perm\n(establishment)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Petrochemical Stillage Residue KON-92 (heavy petroleum resin)."
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "241544 2713909000"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "ocr",
+      "arm": "P2",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 4,
+          "text": "Vapours may form explosive mixtures with air when the substance is\nheated above 61°C"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "REDUR AD 04"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "SECILTEK SA"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Mixture of substances"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Flash Point:\nNon Flammable (>60 ºC)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1\nProduct identifier:\nSTYCCOBOND F49 BASE"
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3\nDetails of the supplier of the safety data sheet:\nF. Ball and Co. Ltd."
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1\nProduct identifier:\nSTYCCOBOND F49 BASE"
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 9,
+          "text": "Flammability: Flash Point: Non Flammable (>60 ºC)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "PRODUCT NAME:\nR-134a"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "DISTRIBUTOR:\nNational Refrigerants, Inc."
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "OTHER NAME:\n1,1,1,2-Tetrafluoroethane"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_cas_number",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1,1,1,2-Tetrafluoroethane 811-97-2"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "molecular_weight",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 4,
+          "text": "MOLECULAR WEIGHT:\n102"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 5,
+          "text": "FLASH POINT:\nNot applicable"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "TRADE NAME(S):\nWood and Wood Dust (without chemical treatments or\nresins/additives), including Untreated Lumber (all species and\ngrades), Logs, Chips, and Sawdust"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "MANUFACTURER'S NAME: Weyerhaeuser"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade name:\nStandard Capacity T/C (Cyan) S050193"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier in Astralia:\nEPSON Australia Pty Limited"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CAS: 1309-37-1"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "chemical_formula",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CAS: 1309-37-1"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "molecular_weight",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CAS: 1309-37-1"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product: Revygold"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Details of the supplier of the safety data sheet\nCompany: Contact address:\nBASF SE BASF plc"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "REF: 920163\nVISOCOLOR HE Nitrite, refill pack"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3\nDetails of the supplier of the safety data sheet\nManufactured by:\nMACHEREY-NAGEL GmbH & Co. KG"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "REF: 920163\nVISOCOLOR HE Nitrite, refill pack"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Name:\nCIP Composites"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company:\nColumbia Industrial Products"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Designation of 'ARTICLES'\n\nThe U.S Occupational Safety & Health Administration's (OSHA) Hazard Communications Standard (HCS) 29 CFR 1910.1200(g) requires that chemical manufacturers, distributors or importers provide a Safety Data Sheet (SDS) for each hazardous chemical they produce or import. The SDS must communicate information on these hazards to all users who have contact with the chemical.\n\nAs defined in 29 CFR 1910.1200(c), an 'Article' is a manufactured item other than a fluid or particle:"
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Lionex GmbH"
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 9,
+          "text": "flashpoint: not specified, solid"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade name:\nWestland Bone Meal"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3 Details of the supplier of the data sheet\nWestland Horticulture Ltd"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1 Product identifier\nBone Meal"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "GHS product identifier : Argon"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier's details : Airgas USA, LLC and its affiliates"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product type : Gas."
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 9,
+          "text": "Flash point : [Product does not sustain combustion.]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Dalgety 6 in 1 B12 Vaccine"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Nutrien Ag Solutions Limited"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Mixture of substances as listed below."
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Material name: TAMMSWELD - 55 GALLON DRUM - MTO"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufacturer/Importer/Supplier/Distributor Information\nEUCLID CHEMICAL COMPANY"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Material: THHWD55"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 4,
+          "text": "Flash Point:\nNo data available."
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Description:\nSand, Ottawa"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company .\nUK entity/business name\nFisher Scientific UK"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Description:\nSand, Ottawa"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_cas_number",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CAS No\n14808-60-7"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "chemical_formula",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Molecular Formula\nO2 Si"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "molecular_weight",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Molecular Weight\n60.08"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product: MEL-ROL® Part Number: 5110060"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufacturer: W. R. MEADOWS, INC."
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product: MEL-ROL® Part Number: 5110060"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "FLASHPOINT: Not applicable; product is a solid."
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 16,
+          "text": "3M™ Semi-Rigid Plastic Repair PN 04240 - Part B\n09/01/21"
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 16,
+          "text": "MANUFACTURER: 3M"
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 16,
+          "text": "Recommended use\nTwo-part urethane adhesive/sealant."
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 19,
+          "text": "Flash Point\n>=290 ºF [Test Method:Tagliabue Closed Cup]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade Name:\nWater Reducer 310"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company:\nBuddy Rhodes Concrete Products"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1\nProduct Identifier\nTrade Name:\nWater Reducer 310"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Petrochemical Stillage Residue KON-92 (heavy petroleum resin)."
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Applicant's Head: (signed) /K.N. Iugov/... Joint-Stock Company \"Sibur-Khimprom\" * 1 * OGRN 1025901207804 *TIN 5905018998 * KPP 580901001"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Petrochemical Stillage Residue KON-92 (heavy petroleum resin)."
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CAS No. 203-234-3"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "native",
+      "arm": "P1",
+      "field": "chemical_formula",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "2-ethylhexane-1-ol+"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1 Product identifier: REDUR AD 04"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3 Details of the supplier of the safety data sheet:\nSECILTEK SA"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Flammability:\nFlash Point: Non Flammable (>60 °C)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1 Product identifier: STYCCOBOND F49 BASE"
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3 Details of the supplier of the safety data sheet:\nF. Ball and Co. Ltd."
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1 Product identifier: STYCCOBOND F49 BASE"
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 6,
+          "text": "Flammability:\nFlash Point: Non Flammable (>60 °C)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "PRODUCT NAME: R-134a"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "NATIONAL REFRIGERANTS, INC."
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_cas_number",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1,1,1,2-Tetrafluoroethane 811-97-2 100"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "molecular_weight",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 4,
+          "text": "MOLECULAR WEIGHT: 102"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Name: MOBIL SHC PM 220"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3. DETAILS OF THE SUPPLIER OF THE SAFETY DATA SHEET\nSupplier: ExxonMobil Petroleum & Chemical BV"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 5,
+          "text": "FLASH POINT [METHOD]: >225°C (437°F) [ASTM D-92]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "TRADE NAME(S): Wood and Wood Dust (without chemical treatments or\nresins/additives), including Untreated Lumber (all species and\ngrades), Logs, Chips, and Sawdust"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "MANUFACTURER'S NAME: Weyerhaeuser"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Appearance: Light to dark colored, granular solid, saw dust, wood chips, logs and untreated lumber (all\nspecies and grades)."
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 3,
+          "text": "Autoignition Temperature: Variable [typically 400°-500°F (204°-260°C)]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade name: Standard Capacity T/C (Cyan) S050193"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier in Astralia:\nEPSON Australia Pty Limited"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CAS: 1309-37-1"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "chemical_formula",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CAS: 1309-37-1"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product: Revygold"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company: Contact address:\nBASF SE BASF plc"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "REF: 920163 VISOCOLOR HE Nitrite, refill pack"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufactured by:\nMACHEREY-NAGEL GmbH & Co. KG"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 3,
+          "text": "Substance name: sodium chloride"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 3,
+          "text": "CAS No.: 7647-14-5"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "chemical_formula",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 3,
+          "text": "Formula: NaCl"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CIP Composites are exempted as an “Article”,\nand therefore, do not require an SDS be created or provided to end users."
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company: Columbia Industrial Products"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CIP Composites are non-toxic in solid form."
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 2,
+          "text": "Flash point: No applicable data available"
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "The LD COVID-19 IgG Rapid Test is a visual test for the qualitative detection of IgG antibodies to SARS-CoV-2 in human\nserum, plasma, or whole blood within 15 min (latest 20 min)."
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Details of the supplier of the safety data sheet: Lionex GmbH"
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "The LD COVID-19 IgG Rapid Test is a visual test for the qualitative detection of IgG antibodies to SARS-CoV-2 in human\nserum, plasma, or whole blood within 15 min (latest 20 min)."
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 9,
+          "text": "flashpoint: not specified, solid"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade name: Westland Bone Meal"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3 Details of the supplier of the data sheet\nWestland Horticulture Ltd"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1 Product identifier Bone Meal"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Flash point: 55 °C"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "GHS product identifier : Argon"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier's details : Airgas USA, LLC and its affiliates"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product type : Gas."
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 9,
+          "text": "Flash point : [Product does not sustain combustion.]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Dalgety 6 in 1 B12 Vaccine"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Nutrien Ag Solutions Limited"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Mixture of substances listed below with ingredients not classified as hazardous."
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Material name: TAMMSWELD - 55 GALLON DRUM - MTO"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufacturer/Importer/Supplier/Distributor Information\nEUCLID CHEMICAL COMPANY"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Mixtures\nComposition Comments: The components are not hazardous or are below required disclosure limits."
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 4,
+          "text": "Flash Point: No data available."
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Description: Sand, Ottawa"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company :\nUK entity/business name\nFisher Scientific UK"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Description: Sand, Ottawa"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_cas_number",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CAS No 14808-60-7"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "chemical_formula",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Molecular Formula O2 Si"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "molecular_weight",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Molecular Weight 60.08"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product: MEL-ROL. Part Number: 5110060"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufacturer: W. R. MEADOWS, INC."
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1. Petroleum Asphalt 8052-42-4"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1. Petroleum Asphalt 8052-42-4"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "FLASHPOINT: Not applicable; product is a solid."
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 16,
+          "text": "3M™ Semi-Rigid Plastic Repair PN 04240 - Part B 09/01/21"
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 16,
+          "text": "MANUFACTURER: 3M"
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 16,
+          "text": "Recommended use\nTwo-part urethane adhesive/sealant."
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 16,
+          "text": "Flash Point >=290 °F [Test Method:Tagliabue Closed Cup]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade Name: Water Reducer 310"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company: Buddy Rhodes Concrete Products"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "No data available"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Petrochemical Stillage Residue KON-92 (heavy petroleum resin)."
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "APPLICANT: JSC “Sibur-Khimprom”, Perm\n(establishment)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Petrochemical Stillage Residue KON-92 (heavy petroleum resin)."
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "ocr",
+      "arm": "P1",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 4,
+          "text": "Vapours may form explosive mixtures with air when the substance is\nheated above 61°C,"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "REDUR AD 04"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "SECILTEK SA"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Mixture of substances"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Flash Point:\nNon Flammable (>60 ºC)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1\nProduct identifier:\nSTYCCOBOND F49 BASE"
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3\nDetails of the supplier of the safety data sheet:\nF. Ball and Co. Ltd."
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1\nProduct identifier:\nSTYCCOBOND F49 BASE"
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 6,
+          "text": "Flammability:\nFlash Point:\nNon Flammable (>60 ºC)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "PRODUCT NAME:\nR-134a"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "DISTRIBUTOR:\nNational Refrigerants, Inc."
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "OTHER NAME:\n1,1,1,2-Tetrafluoroethane"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Name: MOBIL SHC PM 220"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier:\nExxonMobil Petroleum & Chemical BV"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Flash Point [Method]: >225°C (437°F) [ASTM D-92]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "TRADE NAME(S):\nWood and Wood Dust (without chemical treatments or\nresins/additives), including Untreated Lumber (all species and\ngrades), Logs, Chips, and Sawdust"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "MANUFACTURER'S NAME: Weyerhaeuser"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Flash Point:\nNAP"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade name:\nStandard Capacity T/C (Cyan) S050193"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier in Astralia:\nEPSON Australia Pty Limited"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Mixtures"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product: Revygold"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Details of the supplier of the safety data sheet\nCompany: Contact address:\nBASF SE BASF plc"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 9,
+          "text": "Flash point:\n120 °C"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "REF: 920163\nVISOCOLOR HE Nitrite, refill pack"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3\nDetails of the supplier of the safety data sheet\nManufactured by:\nMACHEREY-NAGEL GmbH & Co. KG"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 9,
+          "text": "9.1 Information on basic physical and chemical properties\n... h) Flash point: no data available"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Name:\nCIP Composites"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company:\nColumbia Industrial Products"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Flash point: No applicable data available"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade name:\nWestland Bone Meal"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3 Details of the supplier of the data sheet\nWestland Horticulture Ltd"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1 Product identifier\nBone Meal"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "GHS product identifier : Argon"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier's details : Airgas USA, LLC and its affiliates"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product type : Gas."
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 9,
+          "text": "Flash point : [Product does not sustain combustion.]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Dalgety 6 in 1 B12 Vaccine"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Nutrien Ag Solutions Limited"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Mixture of substances as listed below."
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Material name: TAMMSWELD - 55 GALLON DRUM - MTO"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufacturer/Importer/Supplier/Distributor Information\nEUCLID CHEMICAL COMPANY"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Mixtures\nComposition Comments:\nThe components are not hazardous or are below required disclosure limits."
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 4,
+          "text": "Flash Point:\nNo data available."
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Description:\nSand, Ottawa"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company .\nUK entity/business name\nFisher Scientific UK"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Description:\nSand, Ottawa"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product: MEL-ROL® Part Number: 5110060"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufacturer: W. R. MEADOWS, INC."
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "FLASHPOINT: Not applicable; product is a solid."
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade Name:\nWater Reducer 310"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company:\nBuddy Rhodes Concrete Products"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "General Use:\nConcrete Admixture"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Flash Point: No data"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Petrochemical Stillage Residue KON-92 (heavy petroleum resin)."
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "APPLICANT: JSC \"Sibur-Khimprom\", Perm\n(establishment)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "native",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 4,
+          "text": "Vapours may form explosive mixtures with air when the substance is\nheated above 61 °C."
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1 Product identifier: REDUR AD 04"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3 Details of the supplier of the safety data sheet:\nSECILTEK SA"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Flammability:\nFlash Point: Non Flammable (>60 °C)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product name: Lithium ion rechargeable battery (including lithium polymer battery)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufacturer: Panasonic Energy Co.., Ltd."
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1 Product identifier: STYCCOBOND F49 BASE"
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3 Details of the supplier of the safety data sheet:\nF. Ball and Co. Ltd."
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 6,
+          "text": "Flammability:\nFlash Point: Non Flammable (>60 °C)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "PRODUCT NAME: R-134a"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "NATIONAL REFRIGERANTS, INC."
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "OTHER NAME: 1,1,1,2-Tetrafluoroethane"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 2,
+          "text": "FLASH POINT: Not applicable per DOT regulations"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Name: MOBIL SHC PM 220"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier: ExxonMobil Petroleum & Chemical BV"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Flash Point [Method]: >225°C (437°F) [ASTM D-92]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "TRADE NAME(S): Wood and Wood Dust (without chemical treatments or\nresins/additives), including Untreated Lumber (all species and\ngrades), Logs, Chips, and Sawdust"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "MANUFACTURER'S NAME: Weyerhaeuser"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 3,
+          "text": "Autoignition Temperature: Variable [typically 400°-500°F (204°-260°C)]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade name: Standard Capacity T/C (Cyan) S050193"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier in Astralia:\nEPSON Australia Pty Limited"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Mixtures: Hazardous components within the meaning of GHS regulation and related classifications: 60% ~ 70% Styrene / acrylate resin"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product: Revygold"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company: Contact address:\nBASF SE BASF plc"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 9,
+          "text": "Flash point: 120°C"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "REF 920163 VISOCOLOR HE Nitrite, refill pack"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufactured by:\nMACHEREY-NAGEL GmbH & Co. KG"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 9,
+          "text": "9.1 Information on basic physical and chemical properties\n... h) Flash point: no data available"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CIP Composites are exempted as an “Article”,\nand therefore, do not require an SDS be created or provided to end users."
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company: Columbia Industrial Products"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "The product contains no substances which, at their given concentration, are considered\nto be hazardous to health."
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 2,
+          "text": "Flash point: No applicable data available"
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "The LD COVID-19 IgG Rapid Test is a visual test for the qualitative detection of IgG antibodies to SARS-CoV-2 in human\nserum, plasma, or whole blood within 15 min (latest 20 min)."
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Details of the supplier of the safety data sheet: Lionex GmbH."
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 9,
+          "text": "flashpoint: not specified, solid"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade name: Westland Bone Meal"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3 Details of the supplier of the data sheet\nWestland Horticulture Ltd"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1 Product identifier Bone Meal"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "GHS product identifier : Argon"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier's details : Airgas USA, LLC and its affiliates"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product type : Gas."
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 9,
+          "text": "Flash point : [Product does not sustain combustion.]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Dalgety 6 in 1 B12 Vaccine"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Nutrien Ag Solutions Limited"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Mixture of substances as listed below."
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Material name: TAMMSWELD - 55 GALLON DRUM - MTO"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufacturer/Importer/Supplier/Distributor Information\nEUCLID CHEMICAL COMPANY"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Mixtures\nComposition Comments: The components are not hazardous or are below required disclosure limits."
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 4,
+          "text": "Flash Point: No data available."
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Description: Sand, Ottawa"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company :\nUK entity/business name\nFisher Scientific UK"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CAS No 14808-60-7"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product: MEL-ROL. Part Number: 5110060"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufacturer: W. R. MEADOWS, INC."
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "FLASHPOINT: Not applicable; product is a solid."
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 16,
+          "text": "3M™ Semi-Rigid Plastic Repair PN 04240 - Part B 09/01/21"
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 16,
+          "text": "MANUFACTURER: 3M"
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 16,
+          "text": "Flash Point >=290 °F [Test Method:Tagliabue Closed Cup]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade Name: Water Reducer 310"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company: Buddy Rhodes Concrete Products"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Petrochemical Stillage Residue KON-92 (heavy petroleum resin)."
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "APPLICANT: JSC “Sibur-Khimprom”, Perm\n(establishment) (city)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Petrochemical Stillage Residue KON-92 (heavy petroleum resin)."
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "ocr",
+      "arm": "P0",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 4,
+          "text": "Vapours may form explosive mixtures with air when the substance is\nheated above 61°C,"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "REDUR AD 04"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "SECILTEK SA"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "SECTION 3: COMPOSITION/INFORMATION ON INGREDIENTS\n3.1\nSubstance:\nNon-applicable\n3.2\nMixture:"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Flammability:\nFlash Point:\nNon Flammable (>60 ºC)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product name:\nLithium ion rechargeable battery (including lithium polymer battery)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufacturer:\nPanasonic Energy Co., Ltd."
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "STYCCOBOND F49 BASE"
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "F. Ball and Co. Ltd."
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Contains 1,2-benzisothiazol-3(2H)-one, m-phenylenebis(methylamine), Reaction mass of 5-chloro-2-methyl-2H-isothiazol-3-one\nand 2-methyl-2H-isothiazol-3-one (3:1)."
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 6,
+          "text": "Flammability:\nFlash Point:\nNon Flammable (>60 ºC)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "PRODUCT NAME:\nR-134a"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "DISTRIBUTOR:\nNational Refrigerants, Inc."
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_cas_number",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "OTHER NAME:\n1,1,1,2-Tetrafluoroethane"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Name: MOBIL SHC PM 220"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier:\nExxonMobil Petroleum & Chemical BV"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Flash Point [Method]: >225°C (437°F) [ASTM D-92]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "TRADE NAME(S):\nWood and Wood Dust (without chemical treatments or\nresins/additives), including Untreated Lumber (all species and\ngrades), Logs, Chips, and Sawdust"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "MANUFACTURER'S NAME: Weyerhaeuser"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CHEMICAL NAME/CLASS:\nWood Products"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade name:\nStandard Capacity T/C (Cyan) S050193"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier in Astralia:\nEPSON Australia Pty Limited"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Mixture identification:"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product: Revygold"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company: Contact address:\nBASF SE BASF plc"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 9,
+          "text": "Flash point:\n120 °C"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product name\nVISOCOLOR HE Nitrite, refill pack"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufactured by:\nMACHEREY-NAGEL GmbH & Co. KG"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 9,
+          "text": "h) Flash point: no data available"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Name:\nCIP Composites"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company:\nColumbia Industrial Products"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Designation of 'ARTICLES' ... As defined in 29 CFR 1910.1200(c), an 'Article' is a manufactured item other than a fluid or particle..."
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "LD COVID-19 IgG Rapid Test (Art.-No. COV19_G_10_EN)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Lionex GmbH"
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Contains 2 components (test cassette and diluent buffer) as liquids or solid phase."
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_cas_number",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Not applicable."
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "molecular_weight",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Not applicable."
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade name:\nWestland Bone Meal"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3 Details of the supplier of the data sheet\nWestland Horticulture Ltd"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_cas_number",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1 Product identifier\nBone Meal"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "GHS product identifier : Argon"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier's details : Airgas USA, LLC and its affiliates"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product type : Gas."
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Dalgety 6 in 1 B12 Vaccine"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Nutrien Ag Solutions Limited"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 3,
+          "text": "Mixture of substances as listed below."
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Material name: TAMMSWELD - 55 GALLON DRUM - MTO"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "EUCLID CHEMICAL COMPANY"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Mixtures"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 4,
+          "text": "Flash Point:\nNo data available."
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product identifier: Sand, Ottawa"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3. Details of the supplier of the safety data sheet\nCompany .\nUK entity/business name\nFisher Scientific UK"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_cas_number",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CAS No\n14808-60-7"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "chemical_formula",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Molecular Formula\nO2 Si"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "molecular_weight",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Molecular Weight\n60.08"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product: MEL-ROL® Part Number: 5110060"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufacturer: W. R. MEADOWS, INC."
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "FLASHPOINT: Not applicable; product is a solid."
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 15,
+          "text": "3M™ Semi-Rigid Plastic Repair PN 04240 - Part B"
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 15,
+          "text": "MANUFACTURER:\n3M"
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 19,
+          "text": "Flash Point\n>=290 ºF [Test Method:Tagliabue Closed Cup]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade Name:\nWater Reducer 310"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company:\nBuddy Rhodes Concrete Products"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Petrochemical Stillage Residue KON-92 (heavy petroleum resin)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "APPLICANT: JSC \"Sibur-Khimprom\", Perm"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 3,
+          "text": "3 Composition (Information on Ingredients) 3.1.3 General description of the composition Petrochemical Stillage Residue KON-92 produced from residuals of (with account of the brand assortment; butyl alcohols, butyl aldehydes, 2-ethylhexanol, 2-ethylhexanoic acid, ethylene-propylene copolymer and ethyl benzene [l]."
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "product_cas_number",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CAS No. 203-234-3"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "native",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 4,
+          "text": "Vapours may form explosive mixtures with air when the substance is\nheated above 61 °C."
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1 Product identifier: REDUR AD 04"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3 Details of the supplier of the safety data sheet:\nSECILTEK SA"
+        }
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Flammability:\nFlash Point: Non Flammable (>60 °C)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product name: Lithium ion rechargeable battery (including lithium polymer battery)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufacturer: Panasonic Energy Co.., Ltd."
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1 Product identifier: STYCCOBOND F49 BASE"
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3 Details of the supplier of the safety data sheet:\nF. Ball and Co. Ltd."
+        }
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 6,
+          "text": "Flammability:\nFlash Point: Non Flammable (>60 °C)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "PRODUCT NAME: R-134a"
+        }
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "DISTRIBUTOR: National Refrigerants, Inc."
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Name: MOBIL SHC PM 220"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier: ExxonMobil Petroleum & Chemical BV"
+        }
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Flash Point [Method]: >225°C (437°F) [ASTM D-92]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "TRADE NAME(S): Wood and Wood Dust (without chemical treatments or\nresins/additives), including Untreated Lumber (all species and\ngrades), Logs, Chips, and Sawdust"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "MANUFACTURER'S NAME: Weyerhaeuser"
+        }
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 3,
+          "text": "Autoignition Temperature: Variable [typically 400°-500°F (204°-260°C)]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade name: Standard Capacity T/C (Cyan) S050193"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier in Astralia:\nEPSON Australia Pty Limited"
+        }
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Mixture identification:"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product: Revygold"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company: Contact address:\nBASF SE BASF plc"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 4,
+          "text": "3.2. Mixtures"
+        }
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 9,
+          "text": "Flash point: 120°C"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product name VISOCOLOR HE Nitrite, refill pack"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufactured by:\nMACHEREY-NAGEL GmbH & Co. KG"
+        }
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 9,
+          "text": "h) Flash point: no data available"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product Name: CIP Composites"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company: Columbia Industrial Products"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Designation of 'ARTICLES' ... CIP Composites are exempted as an 'Article'"
+        }
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 2,
+          "text": "Flash point: No applicable data available"
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "LD COVID-19 IgG Rapid Test (Art.-No. COV19_G_10_EN)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Lionex GmbH"
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Contains 2 components (test cassette and diluent buffer) as liquids or solid phase."
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_cas_number",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Not applicable."
+        }
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "molecular_weight",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Not applicable."
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade name: Westland Bone Meal"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.3 Details of the supplier of the data sheet\nWestland Horticulture Ltd"
+        }
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_cas_number",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "1.1 Product identifier Bone Meal"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "GHS product identifier : Argon"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Supplier's details : Airgas USA, LLC and its affiliates"
+        }
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product type : Gas."
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade name Dalgety 6 in 1 B12 Vaccine"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Details of the supplier of the safety data sheet\nNutrien Ag Solutions Limited"
+        }
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 3,
+          "text": "SECTION 3: Composition/information on ingredients\nMixture of substances as listed below."
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Material name: TAMMSWELD - 55 GALLON DRUM - MTO"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "EUCLID CHEMICAL COMPANY"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Mixtures"
+        }
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 4,
+          "text": "Flash Point: No data available."
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product identifier: Sand, Ottawa"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company :\nUK entity/business name\nFisher Scientific UK"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_cas_number",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "CAS No 14808-60-7"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "chemical_formula",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Molecular Formula O2 Si"
+        }
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "molecular_weight",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 5,
+          "text": "Molecular Weight 60.08"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Product: MEL-ROL. Part Number: 5110060"
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Manufacturer: W. R. MEADOWS, INC."
+        }
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": false,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "FLASHPOINT: Not applicable; product is a solid."
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "3M™ Semi-Rigid Plastic Repair PN 04240 - Part B"
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "MANUFACTURER: 3M"
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "This product is a kit or a multipart product which consists of multiple, independently packaged components."
+        }
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Flash Point >=290 °F [Test Method:Tagliabue Closed Cup]"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Trade Name: Water Reducer 310"
+        }
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": true,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Company: Buddy Rhodes Concrete Products"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "product_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "Petrochemical Stillage Residue KON-92 (heavy petroleum resin)."
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 1,
+          "text": "APPLICANT: JSC “Sibur-Khimprom”, Perm\n(establishment) (city)"
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": false,
+      "spans": [
+        {
+          "page": 3,
+          "text": "3.1.3 General description of the composition Petrochemical Stillage Residue KON-92 produced from residuals of (with account of the brand assortment; butyl alcohols, butyl aldehydes, 2-ethylhexanol, 2-ethylhexanoic acid, ethylene-propylene copolymer and ethyl benzene [1])."
+        }
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "layer": "ocr",
+      "arm": "bf16",
+      "field": "flash_point",
+      "sv": true,
+      "joint": false,
+      "marker": false,
+      "found": true,
+      "spans": [
+        {
+          "page": 4,
+          "text": "Vapours may form explosive mixtures with air when the substance is\nheated above 61°C,"
+        }
+      ]
+    }
+  ]
+}

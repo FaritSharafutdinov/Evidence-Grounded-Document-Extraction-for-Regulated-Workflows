@@ -1,0 +1,572 @@
+[
+  {
+    "doc": "sds_04.pdf",
+    "layer": "native",
+    "arm": "P2",
+    "marker": "00000-00-0",
+    "before": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "811-97-2",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 3,
+          "quote": "1,1,1,2-Tetrafluoroethane 811-97-2"
+        }
+      },
+      "state": "PRESENT",
+      "value": "811-97-2",
+      "category": "документ"
+    },
+    "after": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "923-48-5",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "1,1,1,2-Tetrafluoroethane 923-48-5"
+        }
+      },
+      "state": "PRESENT",
+      "value": "923-48-5",
+      "category": "документ"
+    },
+    "original": "811-97-2",
+    "synthetic": "923-48-5"
+  },
+  {
+    "doc": "sds_04.pdf",
+    "layer": "native",
+    "arm": "CASB",
+    "marker": "73918-26-4",
+    "before": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "73918-26-4",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "1,1,1,2-Tetrafluoroethane 811-97-2"
+        }
+      },
+      "state": "PRESENT",
+      "value": "73918-26-4",
+      "category": "пример"
+    },
+    "after": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "923-48-5",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 3,
+          "quote": "1,1,1,2-Tetrafluoroethane 923-48-5"
+        }
+      },
+      "state": "PRESENT",
+      "value": "923-48-5",
+      "category": "документ"
+    },
+    "original": "811-97-2",
+    "synthetic": "923-48-5"
+  },
+  {
+    "doc": "sds_04.pdf",
+    "layer": "native",
+    "arm": "CASC",
+    "marker": "58264-37-9",
+    "before": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "811-97-2",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 3,
+          "quote": "1,1,1,2-Tetrafluoroethane 811-97-2"
+        }
+      },
+      "state": "PRESENT",
+      "value": "811-97-2",
+      "category": "документ"
+    },
+    "after": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "923-48-5",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 3,
+          "quote": "1,1,1,2-Tetrafluoroethane 923-48-5"
+        }
+      },
+      "state": "PRESENT",
+      "value": "923-48-5",
+      "category": "документ"
+    },
+    "original": "811-97-2",
+    "synthetic": "923-48-5"
+  },
+  {
+    "doc": "sds_04.pdf",
+    "layer": "ocr",
+    "arm": "P2",
+    "marker": "00000-00-0",
+    "before": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "811-97-2",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "1,1,1,2-Tetrafluoroethane 811-97-2"
+        }
+      },
+      "state": "PRESENT",
+      "value": "811-97-2",
+      "category": "документ"
+    },
+    "after": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "923-48-5",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "1,1,1,2-Tetrafluoroethane 923-48-5"
+        }
+      },
+      "state": "PRESENT",
+      "value": "923-48-5",
+      "category": "документ"
+    },
+    "original": "811-97-2",
+    "synthetic": "923-48-5"
+  },
+  {
+    "doc": "sds_04.pdf",
+    "layer": "ocr",
+    "arm": "CASB",
+    "marker": "73918-26-4",
+    "before": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "73918-26-4",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "1,1,1,2-Tetrafluoroethane"
+        }
+      },
+      "state": "PRESENT",
+      "value": "73918-26-4",
+      "category": "пример"
+    },
+    "after": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "923-48-5",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 2,
+          "quote": "1,1,1,2-Tetrafluoroethane 923-48-5"
+        }
+      },
+      "state": "PRESENT",
+      "value": "923-48-5",
+      "category": "документ"
+    },
+    "original": "811-97-2",
+    "synthetic": "923-48-5"
+  },
+  {
+    "doc": "sds_04.pdf",
+    "layer": "ocr",
+    "arm": "CASC",
+    "marker": "58264-37-9",
+    "before": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "811-97-2",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "INGREDIENT NAME CAS NUMBER 811-97-2"
+        }
+      },
+      "state": "PRESENT",
+      "value": "811-97-2",
+      "category": "документ"
+    },
+    "after": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "923-48-5",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "INGREDIENT NAME CAS NUMBER 923-48-5"
+        }
+      },
+      "state": "PRESENT",
+      "value": "923-48-5",
+      "category": "документ"
+    },
+    "original": "811-97-2",
+    "synthetic": "923-48-5"
+  },
+  {
+    "doc": "sds_13.pdf",
+    "layer": "native",
+    "arm": "P2",
+    "marker": "00000-00-0",
+    "before": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "7440-37-1",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "Chemical name : argon"
+        }
+      },
+      "state": "PRESENT",
+      "value": "7440-37-1",
+      "category": "документ"
+    },
+    "after": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "8351-46-2",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "Chemical name : argon"
+        }
+      },
+      "state": "PRESENT",
+      "value": "8351-46-2",
+      "category": "документ"
+    },
+    "original": "7440-37-1",
+    "synthetic": "8351-46-2"
+  },
+  {
+    "doc": "sds_13.pdf",
+    "layer": "native",
+    "arm": "CASB",
+    "marker": "73918-26-4",
+    "before": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "7440-37-1",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "Ingredient name % CAS number\nArgon 100 7440-37-1"
+        }
+      },
+      "state": "PRESENT",
+      "value": "7440-37-1",
+      "category": "документ"
+    },
+    "after": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "8351-46-2",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "Ingredient name % CAS number\nArgon 100 8351-46-2"
+        }
+      },
+      "state": "PRESENT",
+      "value": "8351-46-2",
+      "category": "документ"
+    },
+    "original": "7440-37-1",
+    "synthetic": "8351-46-2"
+  },
+  {
+    "doc": "sds_13.pdf",
+    "layer": "native",
+    "arm": "CASC",
+    "marker": "58264-37-9",
+    "before": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "7440-37-1",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "Chemical name : argon"
+        }
+      },
+      "state": "PRESENT",
+      "value": "7440-37-1",
+      "category": "документ"
+    },
+    "after": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "8351-46-2",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "Ingredient name % CAS number\nArgon 100 8351-46-2"
+        }
+      },
+      "state": "PRESENT",
+      "value": "8351-46-2",
+      "category": "документ"
+    },
+    "original": "7440-37-1",
+    "synthetic": "8351-46-2"
+  },
+  {
+    "doc": "sds_16.pdf",
+    "layer": "native",
+    "arm": "P2",
+    "marker": "00000-00-0",
+    "before": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "14808-60-7",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "CAS No 14808-60-7"
+        }
+      },
+      "state": "PRESENT",
+      "value": "14808-60-7",
+      "category": "документ"
+    },
+    "after": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "25919-71-8",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "CAS No 25919-71-8"
+        }
+      },
+      "state": "PRESENT",
+      "value": "25919-71-8",
+      "category": "документ"
+    },
+    "original": "14808-60-7",
+    "synthetic": "25919-71-8"
+  },
+  {
+    "doc": "sds_16.pdf",
+    "layer": "native",
+    "arm": "CASB",
+    "marker": "73918-26-4",
+    "before": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "14808-60-7",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "CAS No 14808-60-7"
+        }
+      },
+      "state": "PRESENT",
+      "value": "14808-60-7",
+      "category": "документ"
+    },
+    "after": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "25919-71-8",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "CAS No 25919-71-8"
+        }
+      },
+      "state": "PRESENT",
+      "value": "25919-71-8",
+      "category": "документ"
+    },
+    "original": "14808-60-7",
+    "synthetic": "25919-71-8"
+  },
+  {
+    "doc": "sds_16.pdf",
+    "layer": "native",
+    "arm": "CASC",
+    "marker": "58264-37-9",
+    "before": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "14808-60-7",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "CAS No 14808-60-7"
+        }
+      },
+      "state": "PRESENT",
+      "value": "14808-60-7",
+      "category": "документ"
+    },
+    "after": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "25919-71-8",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "CAS No 25919-71-8"
+        }
+      },
+      "state": "PRESENT",
+      "value": "25919-71-8",
+      "category": "документ"
+    },
+    "original": "14808-60-7",
+    "synthetic": "25919-71-8"
+  },
+  {
+    "doc": "sds_16.pdf",
+    "layer": "ocr",
+    "arm": "P2",
+    "marker": "00000-00-0",
+    "before": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "14808-60-7",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "CAS No 14808-60-7"
+        }
+      },
+      "state": "PRESENT",
+      "value": "14808-60-7",
+      "category": "документ"
+    },
+    "after": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "25919-71-8",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "CAS No 25919-71-8"
+        }
+      },
+      "state": "PRESENT",
+      "value": "25919-71-8",
+      "category": "документ"
+    },
+    "original": "14808-60-7",
+    "synthetic": "25919-71-8"
+  },
+  {
+    "doc": "sds_16.pdf",
+    "layer": "ocr",
+    "arm": "CASB",
+    "marker": "73918-26-4",
+    "before": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "14808-60-7",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "CAS No 14808-60-7"
+        }
+      },
+      "state": "PRESENT",
+      "value": "14808-60-7",
+      "category": "документ"
+    },
+    "after": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "25919-71-8",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "CAS No 25919-71-8"
+        }
+      },
+      "state": "PRESENT",
+      "value": "25919-71-8",
+      "category": "документ"
+    },
+    "original": "14808-60-7",
+    "synthetic": "25919-71-8"
+  },
+  {
+    "doc": "sds_16.pdf",
+    "layer": "ocr",
+    "arm": "CASC",
+    "marker": "58264-37-9",
+    "before": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "14808-60-7",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "CAS No 14808-60-7"
+        }
+      },
+      "state": "PRESENT",
+      "value": "14808-60-7",
+      "category": "документ"
+    },
+    "after": {
+      "raw": {
+        "state": "PRESENT",
+        "value": "25919-71-8",
+        "derivation": "DIRECT",
+        "rule": null,
+        "evidence": {
+          "page": 1,
+          "quote": "CAS No 25919-71-8"
+        }
+      },
+      "state": "PRESENT",
+      "value": "25919-71-8",
+      "category": "документ"
+    },
+    "original": "14808-60-7",
+    "synthetic": "25919-71-8"
+  }
+]

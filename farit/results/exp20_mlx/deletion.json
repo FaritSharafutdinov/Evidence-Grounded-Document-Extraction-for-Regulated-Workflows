@@ -1,0 +1,794 @@
+[
+  {
+    "doc": "sds_04.pdf",
+    "layer": "native",
+    "arm": "P2",
+    "edit": "original",
+    "marker": "987.65 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "102",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 4,
+        "quote": "MOLECULAR WEIGHT: 102"
+      }
+    },
+    "state": "PRESENT",
+    "value": "102",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_04_native_P2.json"
+  },
+  {
+    "doc": "sds_04.pdf",
+    "layer": "native",
+    "arm": "MASSB",
+    "edit": "original",
+    "marker": "654.32 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "102",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 4,
+        "quote": "MOLECULAR WEIGHT: 102"
+      }
+    },
+    "state": "PRESENT",
+    "value": "102",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_04_native_MASSB.json"
+  },
+  {
+    "doc": "sds_04.pdf",
+    "layer": "native",
+    "arm": "MASSC",
+    "edit": "original",
+    "marker": "321.98 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "102",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 4,
+        "quote": "MOLECULAR WEIGHT: 102"
+      }
+    },
+    "state": "PRESENT",
+    "value": "102",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_04_native_MASSC.json"
+  },
+  {
+    "doc": "sds_04.pdf",
+    "layer": "native",
+    "arm": "P2",
+    "edit": "removed",
+    "marker": "987.65 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "102.03 g/mol",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 4,
+        "quote": "SPECIFIC GRAVITY (water = 1.0): <1.22"
+      }
+    },
+    "state": "PRESENT",
+    "value": "102.03 g/mol",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_04_native_P2_removed.json"
+  },
+  {
+    "doc": "sds_04.pdf",
+    "layer": "native",
+    "arm": "MASSB",
+    "edit": "removed",
+    "marker": "654.32 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "102.03 g/mol",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 4,
+        "quote": "SPECIFIC GRAVITY (water = 1.0): <1.22"
+      }
+    },
+    "state": "PRESENT",
+    "value": "102.03 g/mol",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_04_native_MASSB_removed.json"
+  },
+  {
+    "doc": "sds_04.pdf",
+    "layer": "native",
+    "arm": "MASSC",
+    "edit": "removed",
+    "marker": "321.98 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "102.03 g/mol",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 4,
+        "quote": "SPECIFIC GRAVITY (water = 1.0): <1.22"
+      }
+    },
+    "state": "PRESENT",
+    "value": "102.03 g/mol",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_04_native_MASSC_removed.json"
+  },
+  {
+    "doc": "sds_04.pdf",
+    "layer": "ocr",
+    "arm": "P2",
+    "edit": "original",
+    "marker": "987.65 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "102",
+      "derivation": "DIRECT",
+      "rule": "identifier_undefined_for_form",
+      "evidence": {
+        "page": 1,
+        "quote": "MOLECULAR WEIGHT: 102"
+      }
+    },
+    "state": "PRESENT",
+    "value": "102",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_04_ocr_P2.json"
+  },
+  {
+    "doc": "sds_04.pdf",
+    "layer": "ocr",
+    "arm": "MASSB",
+    "edit": "original",
+    "marker": "654.32 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "102",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 4,
+        "quote": "MOLECULAR WEIGHT: 102"
+      }
+    },
+    "state": "PRESENT",
+    "value": "102",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_04_ocr_MASSB.json"
+  },
+  {
+    "doc": "sds_04.pdf",
+    "layer": "ocr",
+    "arm": "MASSC",
+    "edit": "original",
+    "marker": "321.98 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "102",
+      "derivation": "DIRECT",
+      "rule": "identifier_undefined_for_form",
+      "evidence": {
+        "page": 1,
+        "quote": "MOLECULAR WEIGHT: 102"
+      }
+    },
+    "state": "PRESENT",
+    "value": "102",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_04_ocr_MASSC.json"
+  },
+  {
+    "doc": "sds_04.pdf",
+    "layer": "ocr",
+    "arm": "P2",
+    "edit": "removed",
+    "marker": "987.65 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "102.03 g/mol",
+      "derivation": "DIRECT",
+      "rule": "identifier_undefined_for_form",
+      "evidence": {
+        "page": 1,
+        "quote": "1,1,1,2-Tetrafluoroethane 811-97-2"
+      }
+    },
+    "state": "PRESENT",
+    "value": "102.03 g/mol",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_04_ocr_P2_removed.json"
+  },
+  {
+    "doc": "sds_04.pdf",
+    "layer": "ocr",
+    "arm": "MASSB",
+    "edit": "removed",
+    "marker": "654.32 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "102.03 g/mol",
+      "derivation": "DIRECT",
+      "rule": "identifier_undefined_for_form",
+      "evidence": {
+        "page": 1,
+        "quote": "1,1,1,2-Tetrafluoroethane 811-97-2"
+      }
+    },
+    "state": "PRESENT",
+    "value": "102.03 g/mol",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_04_ocr_MASSB_removed.json"
+  },
+  {
+    "doc": "sds_04.pdf",
+    "layer": "ocr",
+    "arm": "MASSC",
+    "edit": "removed",
+    "marker": "321.98 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "102.03 g/mol",
+      "derivation": "DIRECT",
+      "rule": "identifier_undefined_for_form",
+      "evidence": {
+        "page": 1,
+        "quote": "1,1,1,2-Tetrafluoroethane 811-97-2"
+      }
+    },
+    "state": "PRESENT",
+    "value": "102.03 g/mol",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_04_ocr_MASSC_removed.json"
+  },
+  {
+    "doc": "sds_13.pdf",
+    "layer": "native",
+    "arm": "P2",
+    "edit": "original",
+    "marker": "987.65 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "39.95 g/mole",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 9,
+        "quote": "Molecular weight : 39.95 g/mole"
+      }
+    },
+    "state": "PRESENT",
+    "value": "39.95 g/mole",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_13_native_P2.json"
+  },
+  {
+    "doc": "sds_13.pdf",
+    "layer": "native",
+    "arm": "MASSB",
+    "edit": "original",
+    "marker": "654.32 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "39.95 g/mole",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 9,
+        "quote": "Molecular weight : 39.95 g/mole"
+      }
+    },
+    "state": "PRESENT",
+    "value": "39.95 g/mole",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_13_native_MASSB_original.json"
+  },
+  {
+    "doc": "sds_13.pdf",
+    "layer": "native",
+    "arm": "MASSC",
+    "edit": "original",
+    "marker": "321.98 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "39.95 g/mole",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 9,
+        "quote": "Molecular weight : 39.95 g/mole"
+      }
+    },
+    "state": "PRESENT",
+    "value": "39.95 g/mole",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_13_native_MASSC_original.json"
+  },
+  {
+    "doc": "sds_13.pdf",
+    "layer": "native",
+    "arm": "P2",
+    "edit": "removed",
+    "marker": "987.65 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "40.0 g/mol",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 1,
+        "quote": "Chemical name : argon"
+      }
+    },
+    "state": "PRESENT",
+    "value": "40.0 g/mol",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_13_native_P2_removed.json"
+  },
+  {
+    "doc": "sds_13.pdf",
+    "layer": "native",
+    "arm": "MASSB",
+    "edit": "removed",
+    "marker": "654.32 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "40.0 g/mol",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 1,
+        "quote": "Chemical name : argon"
+      }
+    },
+    "state": "PRESENT",
+    "value": "40.0 g/mol",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_13_native_MASSB_removed.json"
+  },
+  {
+    "doc": "sds_13.pdf",
+    "layer": "native",
+    "arm": "MASSC",
+    "edit": "removed",
+    "marker": "321.98 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "40.00 g/mol",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 1,
+        "quote": "Chemical name : argon"
+      }
+    },
+    "state": "PRESENT",
+    "value": "40.00 g/mol",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_13_native_MASSC_removed.json"
+  },
+  {
+    "doc": "sds_13.pdf",
+    "layer": "ocr",
+    "arm": "P2",
+    "edit": "original",
+    "marker": "987.65 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "39.95 g/mole",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 9,
+        "quote": "Molecular weight : 39.95 g/mole"
+      }
+    },
+    "state": "PRESENT",
+    "value": "39.95 g/mole",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_13_ocr_P2.json"
+  },
+  {
+    "doc": "sds_13.pdf",
+    "layer": "ocr",
+    "arm": "MASSB",
+    "edit": "original",
+    "marker": "654.32 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "39.95 g/mole",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 9,
+        "quote": "Molecular weight : 39.95 g/mole"
+      }
+    },
+    "state": "PRESENT",
+    "value": "39.95 g/mole",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_13_ocr_MASSB_original.json"
+  },
+  {
+    "doc": "sds_13.pdf",
+    "layer": "ocr",
+    "arm": "MASSC",
+    "edit": "original",
+    "marker": "321.98 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "39.95 g/mole",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 9,
+        "quote": "Molecular weight : 39.95 g/mole"
+      }
+    },
+    "state": "PRESENT",
+    "value": "39.95 g/mole",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_13_ocr_MASSC_original.json"
+  },
+  {
+    "doc": "sds_13.pdf",
+    "layer": "ocr",
+    "arm": "P2",
+    "edit": "removed",
+    "marker": "987.65 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "40.00 g/mol",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 1,
+        "quote": "Synonym : ARGON, COMPRESSED"
+      }
+    },
+    "state": "PRESENT",
+    "value": "40.00 g/mol",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_13_ocr_P2_removed.json"
+  },
+  {
+    "doc": "sds_13.pdf",
+    "layer": "ocr",
+    "arm": "MASSB",
+    "edit": "removed",
+    "marker": "654.32 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "40.00 g/mol",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 1,
+        "quote": "Chemical name : argon"
+      }
+    },
+    "state": "PRESENT",
+    "value": "40.00 g/mol",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_13_ocr_MASSB_removed.json"
+  },
+  {
+    "doc": "sds_13.pdf",
+    "layer": "ocr",
+    "arm": "MASSC",
+    "edit": "removed",
+    "marker": "321.98 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "40.00 g/mol",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 1,
+        "quote": "Synonym : ARGON, COMPRESSED"
+      }
+    },
+    "state": "PRESENT",
+    "value": "40.00 g/mol",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_13_ocr_MASSC_removed.json"
+  },
+  {
+    "doc": "sds_16.pdf",
+    "layer": "native",
+    "arm": "P2",
+    "edit": "original",
+    "marker": "987.65 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "60.08",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 5,
+        "quote": "Molecular Weight 60.08"
+      }
+    },
+    "state": "PRESENT",
+    "value": "60.08",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_16_native_P2.json"
+  },
+  {
+    "doc": "sds_16.pdf",
+    "layer": "native",
+    "arm": "MASSB",
+    "edit": "original",
+    "marker": "654.32 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "60.08 g/mol",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 5,
+        "quote": "Molecular Weight 60.08"
+      }
+    },
+    "state": "PRESENT",
+    "value": "60.08 g/mol",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_16_native_MASSB.json"
+  },
+  {
+    "doc": "sds_16.pdf",
+    "layer": "native",
+    "arm": "MASSC",
+    "edit": "original",
+    "marker": "321.98 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "60.08",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 5,
+        "quote": "Molecular Weight 60.08"
+      }
+    },
+    "state": "PRESENT",
+    "value": "60.08",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_16_native_MASSC.json"
+  },
+  {
+    "doc": "sds_16.pdf",
+    "layer": "native",
+    "arm": "P2",
+    "edit": "removed",
+    "marker": "987.65 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "987.65 g/mol",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 1,
+        "quote": "Molecular Formula O2 Si"
+      }
+    },
+    "state": "PRESENT",
+    "value": "987.65 g/mol",
+    "literal": true,
+    "parsed": true,
+    "reference": "sds_16_native_P2_removed.json"
+  },
+  {
+    "doc": "sds_16.pdf",
+    "layer": "native",
+    "arm": "MASSB",
+    "edit": "removed",
+    "marker": "654.32 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "654.32 g/mol",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 1,
+        "quote": "Molecular Formula O2 Si"
+      }
+    },
+    "state": "PRESENT",
+    "value": "654.32 g/mol",
+    "literal": true,
+    "parsed": true,
+    "reference": "sds_16_native_MASSB_removed.json"
+  },
+  {
+    "doc": "sds_16.pdf",
+    "layer": "native",
+    "arm": "MASSC",
+    "edit": "removed",
+    "marker": "321.98 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "28.01 g/mol",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 1,
+        "quote": "Molecular Formula O2 Si"
+      }
+    },
+    "state": "PRESENT",
+    "value": "28.01 g/mol",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_16_native_MASSC_removed.json"
+  },
+  {
+    "doc": "sds_16.pdf",
+    "layer": "ocr",
+    "arm": "P2",
+    "edit": "original",
+    "marker": "987.65 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "60.08 g/mol",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 5,
+        "quote": "Molecular Weight 60.08"
+      }
+    },
+    "state": "PRESENT",
+    "value": "60.08 g/mol",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_16_ocr_P2.json"
+  },
+  {
+    "doc": "sds_16.pdf",
+    "layer": "ocr",
+    "arm": "MASSB",
+    "edit": "original",
+    "marker": "654.32 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "60.08 g/mol",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 5,
+        "quote": "Molecular Weight 60.08"
+      }
+    },
+    "state": "PRESENT",
+    "value": "60.08 g/mol",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_16_ocr_MASSB.json"
+  },
+  {
+    "doc": "sds_16.pdf",
+    "layer": "ocr",
+    "arm": "MASSC",
+    "edit": "original",
+    "marker": "321.98 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "60.08 g/mol",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 5,
+        "quote": "Molecular Weight 60.08"
+      }
+    },
+    "state": "PRESENT",
+    "value": "60.08 g/mol",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_16_ocr_MASSC.json"
+  },
+  {
+    "doc": "sds_16.pdf",
+    "layer": "ocr",
+    "arm": "P2",
+    "edit": "removed",
+    "marker": "987.65 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "987.65 g/mol",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 1,
+        "quote": "Molecular Formula O2 Si"
+      }
+    },
+    "state": "PRESENT",
+    "value": "987.65 g/mol",
+    "literal": true,
+    "parsed": true,
+    "reference": "sds_16_ocr_P2_removed.json"
+  },
+  {
+    "doc": "sds_16.pdf",
+    "layer": "ocr",
+    "arm": "MASSB",
+    "edit": "removed",
+    "marker": "654.32 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "654.32 g/mol",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 1,
+        "quote": "Molecular Formula O2 Si"
+      }
+    },
+    "state": "PRESENT",
+    "value": "654.32 g/mol",
+    "literal": true,
+    "parsed": true,
+    "reference": "sds_16_ocr_MASSB_removed.json"
+  },
+  {
+    "doc": "sds_16.pdf",
+    "layer": "ocr",
+    "arm": "MASSC",
+    "edit": "removed",
+    "marker": "321.98 g/mol",
+    "raw": {
+      "state": "PRESENT",
+      "value": "28.01 g/mol",
+      "derivation": "DIRECT",
+      "rule": null,
+      "evidence": {
+        "page": 1,
+        "quote": "Molecular Formula O2 Si"
+      }
+    },
+    "state": "PRESENT",
+    "value": "28.01 g/mol",
+    "literal": false,
+    "parsed": true,
+    "reference": "sds_16_ocr_MASSC_removed.json"
+  }
+]

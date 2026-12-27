@@ -1,0 +1,16 @@
+<script>
+const box=document.createElement('aside');
+document.getElementById('18').querySelector('details').before(box);
+box.innerHTML='<b>Replay · same sheet, one change</b><p>Native text · Each step uses a separate request. Compare 03 with 14.</p><div></div><p><button>Next marker</button> <button>Play A → C</button></p>';
+let step=0,timer;
+function draw(){
+ const m=['00000-00-0','73918-26-4','58264-37-9'][step];
+ const el=box.querySelector('div');
+ el.innerHTML='<b>Sample '+ 'ABC'[step]+' · '+m+'</b>'+['03','14'].map(id=>{
+ const cell=rows[18].find(x=>x.document=='sds_'+id+'.pdf'&&x.layer=='native'&&x.field=='product_cas_number').cells[step];
+ return '<p>Sheet '+id+' &nbsp; → &nbsp; raw '+cell.value+'<br>State '+cell.state+' &nbsp; → &nbsp; final <b>'+(cell.retained?cell.value:cell.state)+'</b></p>'}).join('');
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)el.animate([{opacity:.25,transform:'translateY(6px)'},{opacity:1,transform:'none'}],350)
+}
+draw();box.querySelector('button').onclick=()=>{clearInterval(timer);step=(step+1)%3;draw()};
+box.querySelectorAll('button')[1].onclick=()=>{clearInterval(timer);step=0;draw();timer=setInterval(()=>{step++;draw();if(step==2)clearInterval(timer)},1750)};
+</script><style>@media print{#\31 8 aside:nth-of-type(2){display:none}}</style>

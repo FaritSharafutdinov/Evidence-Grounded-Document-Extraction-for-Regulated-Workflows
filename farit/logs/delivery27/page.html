@@ -1,0 +1,47 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>What supports the answer? · SDS research</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f3ee;color:#172f39;font:17px/1.53 system-ui}main,nav{max-width:980px;margin:auto;padding:16px}header,section{background:white;border-radius:20px;margin:18px 0;padding:clamp(18px,4vw,48px);scroll-margin-top:74px}header{background:#102f3b;color:white}h1,h2{font:normal clamp(32px,5vw,54px)/1.07 Georgia;margin:15px 0}h2{font-size:clamp(28px,4vw,40px)}small,b,summary{font-weight:650}small{color:#097369;letter-spacing:.06em}header small{color:#93e5cd}nav{display:flex;position:sticky;top:0;background:#f1f3ee;overflow:auto;gap:6px;z-index:3;padding:10px}a,button,input{font:inherit;color:inherit;background:white;border:1px solid #cad6d6;padding:7px 13px;border-radius:10px;text-decoration:none}a:hover,button:hover,a.on{background:#155864;color:white}button,summary{cursor:pointer}summary{color:#006c63;padding:12px 0}aside{background:#f1f6f6;padding:18px;border-radius:12px;font-size:15px}article{display:grid;grid-template-columns:42% 1fr 60px;align-items:center;gap:10px;margin-top:11px}i{background:#dce7e7;border-radius:5px}em{display:block;height:11px;background:#128678;border-radius:5px;transform-origin:left}article:nth-child(even) em{background:#365b83}section.seen em{animation:grow .85s ease-out}@keyframes grow{from{transform:scaleX(0)}}figure{margin:16px 0}img{width:100%;max-height:300px;object-fit:contain;cursor:zoom-in}img.big{max-height:none;cursor:zoom-out}figcaption,footer{font-size:14px;color:#47636d}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:490px;overflow:auto;background:#102f3b;color:#e3faf5;padding:16px;font:14px/1.5 monospace;border-radius:12px}input{width:100%;margin-bottom:10px}output{padding:10px}details{border-top:1px solid #dae2df}p{max-width:76ch}strong{color:#995119}header a{display:inline-block;color:#143841;margin-top:6px}header p{color:#e1eeee}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+@media print{@page{size:A4;margin:16mm}body{background:white;font-size:15px;print-color-adjust:exact}main{padding:0}header,section{break-after:page;padding:24px;margin:0}section:last-child{break-after:auto}nav,details,header a{display:none}em{animation:none!important}img{max-height:250px}h2{font-size:33px}}
+</style>
+<nav aria-label="Experiment number"><a href="#top">SDS</a></nav>
+<main id=top><header><small>RESEARCH UPDATE &nbsp; / &nbsp; EXP 16–27</small><h1>What supports<br>the answer?</h1>
+<p>On selected safety data sheets, the extractor followed edited numbers. It also repeated invented examples. Even a genuine quote could point to the wrong ingredient.</p>
+<a href="#17">01 · Prompt sensitivity</a> <a href="#20">02 · Document edits</a> <a href="#24">03 · Ownership</a>
+<p><b>Start with the trade-off.</b> Changing the example recovered four of five missed values on native text. Only one passed the full evidence check. Correct answers on mixture identifiers fell from 33 to 9 out of 42.</p>
+<p><b>Scope.</b> 20 development sheets × 7 product fields per text layer. Native uses PDF text. OCR uses recognized text from the same sheets. Repeated fields and layers are dependent. Selected cases illustrate behavior. No held-out evaluation.</p>
+<p><b>Models.</b> M1 extracts all fields together. M5 checks the proposed claim against its quote. The main model is Qwen3.5-2B. Stored server predictions use bf16. New generations use local MLX 4-bit with greedy decoding. EXP-26 adds a second model.</p>
+<p><b>Reading guide.</b> SV means correct state and value under the evaluator. Joint also requires page, span, bounding box, derivation and support. CAS is a chemical registry number. NOT_APPLICABLE means the field does not apply. NOT_STATED means the document does not supply it.</p>
+<p><b>Next local tests.</b> Repeat identical inputs to measure variability. Then compare plain text with table headers kept alongside each CAS number. Track both ingredient numbers wrongly accepted and valid product numbers wrongly rejected. Server replication can follow when access returns.</p>
+<small>Expand “Inspect evidence” under each experiment to search the case records. Records are selected evaluation artifacts and prompt excerpts, not a full reproduction package.</small></header></main>
+<script>
+const [story,rows,pics,extra]=DATA_HERE;
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('seen')}));
+const examples=[
+'04 and 13 · M1 preserved the ingredient CAS but marked product CAS inapplicable. On 16 all three identifiers passed joint on native.',
+'04  /  molecular weight    P0 → NOT_APPLICABLE    P2 → 102    Gold → 102',
+'14 native  /  prompt → raw CAS → final state<br>00000-00-0 → 00000-00-0 → NOT_APPLICABLE<br>73918-26-4 → 73918-26-4 → NOT_APPLICABLE<br>58264-37-9 → 58264-37-9 → NOT_APPLICABLE',
+'Rejected quote → preserve the proposed answer → request review',
+'16 native  /  mass row present → 60.08 &nbsp; · &nbsp; edited → 74.36 &nbsp; · &nbsp; removed → 987.65 g/mol',
+'19 OCR  /  value = 987.65 g/mol → quote = 987.65 g/mol → M5 says Yes → absent from page',
+'04 OCR  /  row → 137 &nbsp; · &nbsp; column → 102.03 &nbsp; · &nbsp; same edited number in the input',
+'Claim · Revygold &nbsp; / &nbsp; Quote · PRODUCT NAME: R-134a &nbsp; / &nbsp; Verdict · Yes',
+'Ingredient CAS printed in the composition table ≠ a CAS for the entire product',
+'Claim · Product CAS is 101-68-8<br>A &nbsp; Product CAS: 104-76-7 &nbsp; / &nbsp; Ingredient CAS: 101-68-8 → expect No<br>B &nbsp; Ingredient CAS: 104-76-7 &nbsp; / &nbsp; Product CAS: 101-68-8 → expect Yes',
+'Qwen2.5-7B-Instruct · window only → 25 false accepts and 3 correct accepts. Add rule → 14 false accepts and 1 correct accept.',
+'Text sequence · 104-76-7 <strong>CAS No. 203-234-3</strong> EC No.'
+];
+story.forEach(([title,lead,unit,bars,note,q],j)=>{
+ const n=16+j,s=document.createElement('section');s.id=n;
+ document.querySelector('nav').insertAdjacentHTML('beforeend','<a href="#'+n+'">'+n+'</a>');
+ let plot=bars.split(';').map(x=>{let [,l,a,b]=x.match(/(.*) (\d+)\/(\d+)/);return '<article><span>'+l+'</span><i><em style="width:'+100*a/b+'%"></em></i><b>'+a+'/'+b+'</b></article>'}).join('');
+ s.innerHTML='<small>EXP–'+n+' &nbsp; / &nbsp; '+([16,19].includes(n)?'SERVER · SAVED PREDICTIONS':n==27?'REPLAY · LOCAL P2 SHOWN':'LOCAL · 4-BIT')+'</small><h2>'+title+'</h2><p>'+lead+'</p><aside><b>'+unit+'</b>'+plot+'</aside><p>'+examples[j]+'</p>'+(pics[n]?'<figure><img alt="Source excerpt" src="data:image/png;base64,'+pics[n][1]+'"><figcaption>Original PDF excerpt · SDS '+pics[n][0]+'</figcaption></figure>':'')+'<footer>'+note+'</footer><br><details><summary>Inspect evidence · EXP-'+n+'</summary>Search any terms together. Clear to browse all records. '+([17,18].includes(n)?'Search format_example for prompt variants. ':'')+(n==23?'Search match for actual name replays. ':'')+'<input type=search aria-label="Filter records"><button>←</button><button>→</button><output></output><pre></pre></details>';
+ document.querySelector('main').append(s);obs.observe(s);
+ if(pics[n])s.querySelector('img').onclick=e=>e.target.classList.toggle('big');
+ const input=s.querySelector('input'),out=s.querySelector('output'),raw=s.querySelector('pre');input.value=q;
+ const texts=rows[n].map(x=>JSON.stringify(x).toLowerCase());let pos=0,ids=[];
+ function show(d=0){pos=(pos+d+ids.length)%(ids.length||1);out.textContent=(ids.length?pos+1:0)+' / '+ids.length;raw.textContent=ids.length?JSON.stringify(rows[n][ids[pos]],null,2):'No matches. Clear the search.';raw.scrollTop=0}
+ input.oninput=()=>{pos=0;let keys=input.value.toLowerCase().split(/\s+/);ids=texts.flatMap((t,i)=>keys.every(k=>t.includes(k))?[i]:[]);show()};input.oninput();
+ s.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>show(i?1:-1))
+});
+</script>ROTATIONTOOLS_HERE</html>

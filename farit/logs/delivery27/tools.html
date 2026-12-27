@@ -1,0 +1,142 @@
+<style>
+details[open]{padding-bottom:18px}details[open]>summary{color:#144559}summary:hover{text-decoration:underline}select{font:inherit;background:white;border:1px solid #b5c8ca;color:inherit;padding:8px;max-width:100%;border-radius:8px}label{display:inline-grid;font-size:14px;gap:4px;margin:6px 8px 8px 0;max-width:100%}.panel{font-size:15px;overflow-wrap:anywhere}.panel pre{max-height:370px}.panel button{margin:4px}.panel a{display:inline-block;margin:4px;padding:4px 9px}.panel table{border-collapse:collapse;width:100%;text-align:left}.panel td,.panel th{padding:9px;border-bottom:1px solid #dfe6e4}.scroll{overflow:auto}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:10px}.grid>*{min-width:0}.panel mark{background:#ffda8b;color:#172f39}.line{background:#e8f4ee;padding:12px;border-left:4px solid #108675;margin:12px 0;white-space:pre-wrap}.matrix{display:grid;grid-template-columns:repeat(21,1fr);min-width:575px;gap:2px;text-align:center;font:12px/24px monospace}.matrix button{padding:0;margin:0;border:0;border-radius:4px;background:#dfe9eb}.matrix .bad{background:#a13d25;color:white}.matrix .good{background:#007569;color:white}.matrix button:focus,.matrix button:hover{outline:2px solid #112833}.range{background:#e6eeef;height:12px;margin:12px 0 24px}.range div{height:100%;background:#7cbfc0}.range b{display:block;width:4px;height:20px;transform:translateY(-16px);background:#102f3b}.panel img{max-height:270px}.panel img.big{max-height:none}.panel h3{margin-bottom:5px}.panel code{overflow-wrap:anywhere}button:focus-visible,select:focus-visible{outline:3px solid #d08b37}#guide{background:white;border-radius:12px;padding:12px 20px;scroll-margin-top:70px}.panel .marked{outline:3px solid #d08b37}#guide details:first-child{border:0}.panel svg{width:100%}.panel .fit{max-height:none}.panel svg path{stroke-dasharray:6 3;animation:travel 2s linear 2}@keyframes travel{to{stroke-dashoffset:-45}}@media(prefers-reduced-motion:reduce){.panel svg path{animation:none}}
+</style>
+<script>
+const by=id=>document.getElementById(id),esc=v=>String(v??'—').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),json=v=>'<pre>'+esc(JSON.stringify(v,null,2))+'</pre>',more=(name,v)=>'<details><summary>'+name+'</summary>'+json(v)+'</details>',line=v=>'<div class="line">'+esc(v)+'</div>',tab=(heads,body)=>'<div class="scroll"><table><thead><tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+body.map(r=>'<tr>'+r.map(t=>'<td>'+t+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>',pic=(k)=>'<img loading="lazy" alt="Source SDS '+k+'" src="data:image/png;base64,'+extra.clips[k]+'"><footer>Original PDF · '+k.replace('-p',' · page ')+' · click to enlarge</footer>',doc=d=>'sds_'+d+'.pdf';
+const guide=document.createElement('div');guide.id='guide';document.querySelector('header').after(guide);
+document.querySelector('nav').insertAdjacentHTML('beforeend','<a href="#guide">Guide</a><a href="#methods">Methods</a>');
+function panel(n,name,id){
+ let d=document.createElement('details');d.id=id;d.className='panel';d.style.scrollMarginTop='74px';d.innerHTML='<summary>'+name+'</summary><div></div>';
+ if(n==='guide')guide.append(d);else if(n==='end')document.querySelector('main').append(d);else by(n).querySelector('.records').before(d);
+ return d.lastChild
+}
+for(let n=16;n<=27;n++){
+ let s=by(n),r=s.querySelector('details');r.className='records';r.querySelector('summary').textContent='Inspect evidence · searchable JSON';
+ let p=panel(n,'Read the design, example and limitations','notes'+n);
+ for(let e of [...s.children])if(['FIGURE','FOOTER','P'].includes(e.tagName)&&e!==s.querySelector('p'))p.append(e);
+ s.querySelector('br')?.closest('section')?.querySelector(':scope > br')?.remove();
+ if(n===18)panel(n,'Play the marker rotation · sheets 03 and 14','play').append(box)
+}
+const head=document.querySelector('header'),info=panel('guide','Scope, models and scoring','scope');
+for(let p of [...head.querySelectorAll('p')].slice(2,5)){info.append(p)}
+head.lastElementChild.remove();
+head.insertAdjacentHTML('beforeend','<small>Development set only · new runs on local 4-bit models · SV = correct state and value · joint adds all evidence checks</small>');
+const link=n=>'<a href="#'+n+'">EXP '+n+'</a>';
+guide.prepend(panel('guide','Response to supervisor feedback','map').parentElement);
+by('map').lastChild.innerHTML=tab(['Question','Finding and scope','Evidence'],[
+['Can the prior explain success?','Almost all derived answers in this slice.','16'],
+['Why the misses on 04 and 13?','Sensitive to the example. The underlying mechanism remains open.','16 17 20'],
+['Do placeholders help?','Some recoveries, with losses on mixtures.','17 18'],
+['Should unsupported claims be erased?','Review preserves candidates but leaves work on every sheet.','19 21'],
+['Does the document matter?','Edited digits tracked in selected cases. Layout evidence is limited.','20 22 27'],
+['Does the verifier check ownership?','Constructed cases expose failures. A second model shows different trade-offs.','23 24 25 26']
+].map(([a,b,c])=>[a,b,c.split(' ').map(link).join('')]))+'Fresh-document testing and server replication remain open.';
+document.addEventListener('click',e=>{if(e.target.matches('.panel img')&&!e.target.onclick)e.target.classList.toggle('big')});
+function controls(p,choices,render){
+ const fields=Object.entries(choices).map(([k,opts])=>{let l=document.createElement('label');l.textContent=k;let s=document.createElement('select');for(let v of opts)s.add(new Option(v,v));l.append(s);p.append(l);return s});
+ let v=document.createElement('div');p.append(v);
+ function update(){v.innerHTML=render(...fields.map(s=>s.value));if(!matchMedia('(prefers-reduced-motion: reduce)').matches)v.animate([{opacity:.55},{opacity:1}],220)}
+ fields.forEach(s=>s.onchange=update);update()
+}
+const arms=Object.fromEntries([...rows[17],...rows[18]].filter(x=>x.format_example&&x.format_example!=='REPEAT').map(x=>[x.format_example,x.prompt]));
+function diff(a,b){
+ let x=a.match(/\s+|[\w.-]+|[^\s]/g),y=b.match(/\s+|[\w.-]+|[^\s]/g);
+ if(x.length*y.length>2500000)return [esc(a),esc(b)];
+ let m=Array.from({length:x.length+1},()=>new Uint16Array(y.length+1));
+ for(let i=x.length-1;i>=0;i--)for(let j=y.length-1;j>=0;j--)m[i][j]=x[i]===y[j]?1+m[i+1][j+1]:Math.max(m[i+1][j],m[i][j+1]);
+ let i=0,j=0,u='',v='';while(i<x.length||j<y.length){
+ if(x[i]===y[j]){u+=esc(x[i++]);v+=esc(y[j++])}
+ else if(j===y.length||i<x.length&&m[i+1][j]>=m[i][j+1])u+='<mark>'+esc(x[i++])+'</mark>';else v+='<mark>'+esc(y[j++])+'</mark>'}
+ return [u,v]
+}
+for(let n of [17,18]){
+ let p=panel(n,'Compare prompt examples · highlighted changes','diff'+n);
+ p.innerHTML='Exact format instructions only. P3 supplies a schema. Marker variants change one literal in P2. Highlighting compares text, not model tokens.<br>';
+ controls(p,{From:Object.keys(arms),To:[n===17?'P2':'P4',...Object.keys(arms).filter(x=>x!==(n===17?'P2':'P4'))]},(a,b)=>{
+ let [x,y]=diff(arms[a],arms[b]);return '<div class="grid"><div>'+a+'<pre>'+x+'</pre></div><div>'+b+'<pre>'+y+'</pre></div></div>'+(a==='P0'&&b==='P4'?'Native · 12 of 14 initial MIXTURE answers switched to SUBSTANCE.':a==='P0'&&b==='P5'?'Native · 45 of 48 initially inapplicable identifier fields switched to NOT_STATED.':'See the experiment charts for scored contrasts.')})
+}
+const layers=['native','ocr'],names=['04','13','16'],fields=['product_cas_number','chemical_formula','molecular_weight'],pass=x=>x?'Pass':'Fail',answer=x=>esc(x?.[1]??x?.[0]??'Unparsed');
+for(let n of [16,17]){
+ let p=panel(n,'Compare cases · PDF, input, gold and answers','cases'+n);
+ controls(p,{Sheet:names,Field:fields,Layer:layers},(d,f,l)=>{
+ const same=x=>x.layer===l&&x.field===f&&(x.doc||x.document)===doc(d),a=rows[16].filter(same),b=rows[17].filter(same).sort((x,y)=>x.arm.localeCompare(y.arm)),k=d+'-p'+(f===fields[0]?(d==='16'?1:2):d==='04'?4:5);
+ return pic(k)+'<p>Selected local identifier lines · '+l+' · the PDF above is unchanged. A missing line may reflect OCR loss or absent text.</p>'+line(extra.inputs['sds_'+d+'_'+l+'_P2'].join('\n'))+'Gold · '+answer(b[0].gold)+tab(['Run','Answer','SV','Joint','Offered quote'],[...a.map(x=>[x.method==='LOO'?'Prior':'M1 bf16',answer(x.prediction),pass(x.sv),x.method==='LOO'?'—':pass(x.joint),esc(x.quote||'—')]),...b.map(x=>[x.arm+' local',answer(x.answer),pass(x.sv),pass(x.joint),esc(x.raw_object?.evidence?.quote)])])+'Compare prompts within the local block only. See the JSON for state, normalized values and individual axes.'+more('Saved predictions and local raw fields',{server:a,local:b})
+ })
+}
+for(let n of [20,22]){
+ let p=panel(n,'Replay document edits · input and output','edits'+n);
+ controls(p,{Sheet:n===20?['16','04','13']:names,Layer:n===20?layers:['ocr','native'],Prompt:['P2','P0'],Edit:n===20?['original','value','position','both','removed','unrelated']:['value','original']},(d,l,a,e)=>{
+ const same=x=>x.arm===a&&x.layer===l&&x.edit===e&&(x.name||x.document)===doc(d),r=rows[20].find(same),c=rows[22].find(same);
+ function view(title,t,x){return '<div><b>'+title+'</b>'+line(t)+'Returned mass'+line(x.value??x.state)+'Offered quote'+line(x.raw?.evidence?.quote??x.evidence?.quote??'None')+more('Raw field and score',x)+'</div>'}
+ return '<p>Saved requests, no live inference. Value changes digits. Position moves the row to page one. Both combines those edits. Unrelated changes a date or postal digit outside this excerpt.</p><div class="grid">'+view('Rows · '+e,r.input_excerpt,r.fields.molecular_weight)+(n===22?view('Columns · '+e,c.input_excerpt,c.columns):'')+'</div>'
+ })
+}
+</script>
+<script>
+const trial=rows[21].find(r=>r.marker&&r.verdict==='yes'),own=rows[24].find(r=>r.doc===doc('08')&&!r.rule&&!r.context&&r.value==='1417782-03-6');
+const quiz=panel(21,'Try the verifier · two real decisions','quiz');
+function ask(i){
+ const x=i?own:trial;
+ quiz.innerHTML='<button>01 · Mass</button><button>02 · Product CAS</button><p>Would you accept the claim from the offered evidence alone?</p>'+line(i?'Product CAS · '+x.value+'\nQuote · '+x.quote:'Molecular weight · '+x.answer[1]+'\nQuote · '+x.extractor.evidence.quote)+'<button>Yes</button><button>No</button><button>Reveal</button><div></div>';
+ quiz.querySelectorAll('button').forEach((b,j)=>b.onclick=()=>{
+ if(j<2)return ask(j);
+ quiz.lastChild.innerHTML=line((j===4?'':('Your decision · '+b.textContent+'\n'))+'Recorded M5 decision · '+(i?(x.yes?'Yes':'No'):x.verdict))+(i?'EXP-24 · The number is printed in the ingredient table. It cannot establish the product CAS. See the 6.99% entry on sheet 08, page 4.<img alt="Ingredient table" src="data:image/png;base64,'+pics[24][1]+'">':'EXP-21 · The quoted number exactly matched the example and was absent from the cited OCR page. M5 received the quote without the source page. Compare the original page below.'+pic('19-p1'))+more('Actual verifier request and output',x)
+ })
+}
+ask(0);
+for(let n of [19,23,24,25,26]){
+ const p=panel(n,'Try the verifier · related cases','jump'+n);
+ p.innerHTML='Compare an invented quote with a genuine ingredient quote. '+ '<button>Open simulation</button>';
+ p.querySelector('button').onclick=()=>{ask(n>=24?1:0);by('quiz').closest('.drawer').open=true;by('quiz').open=true;by('quiz').scrollIntoView()}
+}
+let mat=panel(23,'Explore all 400 pairings per field','heat');
+controls(mat,{Field:['product_name','supplier_name']},f=>{
+ const a=rows[23].filter(r=>r.exp===23&&r.field===f),labels=Array.from({length:20},(_,i)=>String(i+1).padStart(2,'0'));
+ const head='<span></span>'+labels.map(x=>'<span>'+x+'</span>').join('');
+ const cells=labels.map(i=>'<span>'+i+'</span>'+labels.map(j=>{
+ const k=a.findIndex(r=>r.donor===doc(i)&&r.doc===doc(j)),r=a[k];
+ return '<button data-cell="'+k+'" title="Claim '+i+' / quote '+j+'" class="'+(r.yes?r.positive?'good':'bad':'')+'">'+(r.yes?r.positive?'✓':'!':'·')+'</button>'}).join('')).join('');
+ function view(b){let x=a[+b.dataset.cell];mat.querySelectorAll('.marked').forEach(t=>t.classList.remove('marked'));b.classList.add('marked');mat.querySelector('.pair').innerHTML=line('Claim from '+x.donor+' · '+x.value+'\nQuote from '+x.doc+' · '+x.quote+'\nM5 · '+(x.yes?'Yes':'No')+'   /   Expected · '+(x.positive?'Yes':'No'))+more('Verifier messages and raw verdict',x)}
+ queueMicrotask(()=>{mat.querySelectorAll('[data-cell]').forEach(b=>b.onclick=()=>view(b));view(mat.querySelector('.bad'))});
+ return '<p>Rows → claim source. Columns → quote source. Select a cell. Teal ✓ same sheet accepted · red ! mismatch accepted · gray dot rejected.</p><div class="scroll"><div class="matrix">'+head+cells+'</div></div><div class="pair"></div>'
+});
+const lay=panel(27,'Trace the reading order on the original table','order');
+controls(lay,{View:['Source columns','Reconstructed sequence','Offered quote']},v=>{
+ const a=v==='Source columns',q=v==='Offered quote';
+ return '<svg viewBox="0 0 1145 158" role="img" aria-label="Sheet 20 page 1. CAS header above 104-76-7, EC above 203-234-3"><image width="1145" height="127" href="data:image/png;base64,'+pics[27][1]+'"/>'+[[810,84,140,27],[810,30,140,54],[950,84,137,27],[950,30,137,54]].map(([x,y,w,h],i)=>q&&![1,2].includes(i)?'':'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" stroke="#144559" stroke-width="2" fill="'+(a?(i<2?'#15ac81':'#599ddd'):'#ff9c40')+'" fill-opacity=".26"/>'+(!a?'<text x="'+(x-22)+'" y="'+(y+18)+'" font-size="21" font-weight="bold">'+(i+1)+'</text>':'')).join('')+(!a?'<path d="M 880 85 V 61 L 1010 94 V 62" fill="none" stroke="#a13719" stroke-width="4"/>':'')+'</svg><img alt="PDF crop of sheet 20" src="data:image/png;base64,'+pics[27][1]+'">'+(a?line('CAS No. → 104-76-7\nEC No. → 203-234-3'):'<div class="line">'+(q?'':'① 104-76-7 ')+'<mark>② CAS No. ③ 203-234-3</mark>'+(q?'':' ④ EC No.')+'</div>')+'The numbered overlay illustrates the local token order. The highlighted adjacency joins two columns. Even the CAS in the correct column belongs to an ingredient.'+more('Saved P2 answer',rows[17].find(x=>x.doc===doc('20')&&x.arm==='P2'&&x.layer==='native'&&x.field===fields[0]))
+});
+const calculations=[
+'20 sheets × 7 fields → 140. Leave out the current sheet. Ties use the first mode in document order. 71 gold disagreements → 31 with a unique mode → 19 explicit PRESENT cases. Exact uses trimmed, lowercased strings. SV allows field-specific equivalents.',
+'Native selected misses → 3 printed identifiers on 04 + 2 on 13. Mixtures → 14 sheets × 3 identifiers. Count correct SV within each group. Separately count joint on the same five targets. P0, P1 and P2 share each input.',
+'CAS → 20 sheets per layer → 17 readable triples each, 15 in common. Match A, B and C in the same field on the same input. Raw → final counts are 2 → 1 native and 4 → 2 OCR. P4 native → 17 paired objects → 14 initial MIXTURE → 12 switches. OCR → 19 → 18 → 15. P5 native → 16 paired sheets × 3 fields → 48 initial NOT_APPLICABLE → 45 switches. OCR → 19 × 3 → 57 → 57. Switches measure sensitivity, not correctness.',
+'140 native fields → 67 released + 73 held. SV passes split into 61 released + 58 held. The original candidate remains available for review.',
+'Three selected sheets per layer. Count one pair only when original and replacement both match. Strip the optional mass unit for digit comparison. Quote tests require both endpoints to pass.',
+'20 sheets × 2 layers × 3 prompts × 7 fields → 840 slots. Exact retained markers → 16 native + 10 OCR. Thirteen had no citation. Of 13 checked, 12 were rejected and one accepted.',
+'Three sheets per layer and layout. Each scored pair requires both the original and the edited number, using decimal equality. 137 and 137.0 count alike.',
+'20 × 20 pairings per field → exclude 20 diagonal controls → 380 mismatches. Count Yes verdicts. The separate replay reuses predictions across prompts and layers.',
+'Per condition, count Yes on 49 ingredient claims separately from Yes on three substance controls. Four conditions reuse these same cases.',
+'51 targets × two positions × two instructions × two role assignments. A pass requires Yes on product and No on ingredient for the same target, position and instruction.',
+'Compare the same 208 real-fragment requests and 88 synthetic requests. The latter cover 11 fixed targets × two orders × two rules × two roles. The two roles form one scored pair.',
+'Filter to native P2 releases. Of 79, 16 matched neither order, 11 pass rows only, one passes reading order only and 51 pass both. Compare SV on the 12 single-order cases.'
+];
+calculations.forEach((v,j)=>{
+ let p=panel(j+16,'How were these numbers calculated?','calc'+(j+16));p.innerHTML='<p>'+v+'</p>';
+ if(!j)p.innerHTML+='<h3>Native SV · document bootstrap</h3>'+[[14,31,23.6,73.9],[12,19,33.3,92.9]].map(([a,b,l,h])=>a+'/'+b+' · '+(100*a/b).toFixed(1)+'% &nbsp; / &nbsp; '+l+'–'+h+'%<div class="range"><div style="margin-left:'+l+'%;width:'+(h-l)+'%"></div><b style="margin-left:'+100*a/b+'%"></b></div>').join('')+'Scale 0–100%. Dark tick = observed score. Teal = central 95% of document resamples holding prior labels and subsets fixed. These nested groups describe dev sensitivity, not population uncertainty or a significance test.'
+});
+const methods=panel('end','Technical appendix · run settings and JSON export','methods');
+by('methods').style.cssText+=';background:white;padding:16px;border-radius:12px';
+methods.innerHTML='<h3>Evidence boundary</h3>Dev gold v1.3. EXP-16 and 19 use saved server predictions (bf16, vLLM 0.19.1). Original completions are unavailable. EXP-27 reuses decisions. Remaining generation tests use local MLX 4-bit. No causal comparison across backends.<h3>Local runs</h3>'+line('mlx-community/Qwen3.5-2B-MLX-4bit\n93760be4f1f69842a46bc13dbdc0f19e291392a3\n\nEXP-26 · mlx-community/Qwen2.5-7B-Instruct-4bit\nc26a38f6a37d0a51b4e9a1eb3026530fa35d9fed')+'Greedy decoding, temperature 0, thinking disabled. M1 limit 3,000 output tokens, M5 limit 200. EXP-17 used mlx-lm 0.32.0. No guided decoding. EXP-17 → 120 attempts, 113 parsed, 11 strict schema passes. The parser extracts a JSON object and repairs field structure. A bare string may become PRESENT without evidence. Inapplicable states drop contradictory values. M5 receives only a claim and offered evidence.<h3>Export embedded records</h3>Each file includes all embedded rows for that experiment, independent of filters. EXP-17 and 18 include prompt examples. EXP-23 includes a separate name replay. EXP-26 includes matched responses. Selected inputs and outputs only. Full PDFs, model weights and complete generation caches are excluded.<br>';
+for(let n=16;n<=27;n++){let b=document.createElement('button');b.textContent='EXP '+n+' ↓';b.onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({experiment:n,split:'dev',records:rows[n]},null,2)],{type:'application/json'}));a.download='EXP-'+n+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)};methods.append(b)}
+document.querySelector('nav a[href="#methods"]').onclick=()=>by('methods').open=true;
+</script>
+<script>
+const summaries=['Prior, cases and bootstrap','Prompt comparison and case inspector','Rotation, prompt comparison and counts','Review routing and evidence','Replay text edits','Try the verifier','Compare rows and columns','Explore the pairing matrix','Ingredient evidence and controls','Role swaps and scoring','Matched model comparison','Trace the PDF reading order'];
+for(let i=16;i<=27;i++){
+ const section=by(i),wrap=document.createElement('details');
+ wrap.innerHTML='<summary>'+summaries[i-16]+' · details</summary>';
+ for(const d of [...section.querySelectorAll(':scope > details')])wrap.append(d);
+ section.append(wrap);wrap.className='drawer'
+}
+by('guide').insertAdjacentHTML('afterbegin','<footer>Open an experiment’s details to inspect the design, calculations and searchable records. The technical appendix includes JSON downloads.</footer>');
+</script>
+<style>.drawer{margin-top:16px}.drawer[open]{border-left:3px solid #b2d8d1;padding-left:14px}.drawer>summary{font-size:16px}.drawer>details>summary{font-size:15px}#methods{margin-bottom:40px}</style>

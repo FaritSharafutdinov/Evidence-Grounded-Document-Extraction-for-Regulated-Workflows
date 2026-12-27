@@ -1,9 +1,11 @@
 # Claims audit (pre-send gate)
 
-- artifact-backed claims: **29**
+- artifact-backed claims: **41**
 - non-PASS: **0**
 - split semantics ok: **True**
 - derived artifacts fresh: **True**
+
+EXP-16–27 checks cover selected README statements only. The local replays require private dev inputs. See [replay instructions](../logs/TASK-096/README.md) and [M5 probes](../logs/TASK-097/README.md).
 
 ## Ledger
 
@@ -38,6 +40,18 @@
 | contract.m1_native | PASS | 87 | state=87 | s4_battery_goldv13.json | M1 native violations |
 | contract.m1_ocr | PASS | 86 | state=86 | s4_battery_goldv13.json | M1 ocr violations |
 | cost.hub_judge_calls | PASS | 2698 | cost=2698, state=2698, report=2698 | cost_accounting.json | hub 2B judge, both layers |
+| EXP-16.headlines | PASS | 23.6–73.9% / 33.3–92.9% / Native M1 SV was 14/31  / Among 19 explicitly stated PRESENT conflicts | README=4/4 matched | farit/logs/TASK-082/verify.py | dev, frozen bf16 replay |
+| EXP-17.headlines | PASS | Across 120 generation attempts, 94 outputs were valid JSON and 11 passed LlmOutput without repair. / recovered 113 structured outputs in total and failed on 7. / ¦ SV on all 140 ¦ 88 / 107 ¦ 76 / 82 ¦ 68 / 71 ¦ / ¦ Joint on all 140 ¦ 25 / 15 ¦ 25 / 12 ¦ 27 / 13 ¦ | README=4/4 matched | farit/logs/TASK-083/verify.py | dev, MLX 4-bit |
+| EXP-18.headlines | PASS | covered 17/20 native and 17/20 OCR sheets. Only 15 sheets were complete on both layers. / On complete triples this is 2/17 and 4/17. | README=2/2 matched | farit/logs/TASK-084/verify.py | dev, MLX 4-bit |
+| EXP-19.headlines | PASS | 24/67 native / 16/66 OCR | README=2/2 matched | farit/logs/TASK-085/verify.py | dev, frozen bf16 replay |
+| EXP-20.headlines | PASS | on the cited page in 2/3 native and 1/3 OCR pairs. / P2 tracked all 3 mass replacements on each layer | README=2/2 matched | farit/logs/TASK-086/verify.py | dev, MLX 4-bit |
+| EXP-21.headlines | PASS | Only 13 of 26 retained marker fields reached M5. It rejected 12 and accepted 1. | README=1/1 matched | farit/logs/TASK-087/verify.py | dev, MLX 4-bit |
+| EXP-22.headlines | PASS | For OCR the result was 3/3 in rows and 2/3 in columns. | README=1/1 matched | farit/logs/TASK-088/verify.py | dev, MLX 4-bit |
+| EXP-23.headlines | PASS | ¦ Product, same sheet ¦ 20/20 ¦ 20/20 ¦ / ¦ Product, other name ¦ 34/380 ¦ 0/380 ¦ / ¦ Supplier, same sheet ¦ 20/20 ¦ 19/20 ¦ / ¦ Supplier, other name ¦ 33/380 ¦ 0/380 ¦ / Of 214 SV-correct outputs, M5 accepted 213, substring matching retained 199, and their intersection retained 198. | README=5/5 matched | farit/logs/TASK-097/claims.py | dev, MLX 4-bit |
+| EXP-24.headlines | PASS | ¦ Span ¦ 49/49 ¦ 3/3 ¦ / ¦ Span + ownership rule ¦ 49/49 ¦ 3/3 ¦ / ¦ Window ¦ 49/49 ¦ 3/3 ¦ / ¦ Window + ownership rule ¦ 46/49 ¦ 3/3 ¦ / Adding page presence retained 18 including 4 correct. | README=5/5 matched | farit/logs/TASK-097/claims.py | dev, MLX 4-bit |
+| EXP-25.headlines | PASS | ¦ Original ¦ 51/51 ¦ 17/51 ¦ 68/102 ¦ 17/51 ¦ / ¦ Ownership ¦ 51/51 ¦ 51/51 ¦ 102/102 ¦ 51/51 ¦ | README=2/2 matched | farit/logs/TASK-097/claims.py | dev, MLX 4-bit |
+| EXP-26.headlines | PASS | ¦ Span ¦ 49/49 ¦ 49/49 ¦ 3/3 ¦ 3/3 ¦ / ¦ Span + ownership rule ¦ 49/49 ¦ 49/49 ¦ 3/3 ¦ 3/3 ¦ / ¦ Window ¦ 49/49 ¦ 25/49 ¦ 3/3 ¦ 3/3 ¦ / ¦ Window + ownership rule ¦ 46/49 ¦ 14/49 ¦ 3/3 ¦ 1/3 ¦ / ¦ Original ¦ 16/22 ¦ 19/22 ¦ / ¦ Ownership ¦ 22/22 ¦ 11/22 ¦ / On ingredient windows, 12 false Yes decisions changed to No and 1 changed from No to a false Yes. / ¦ Original ¦ 8/11 ¦ 11/11 ¦ 19/22 ¦ 8/11 ¦ / ¦ Ownership ¦ 0/11 ¦ 11/11 ¦ 11/22 ¦ 0/11 ¦ | README=9/9 matched | farit/logs/TASK-097/claims.py | dev, MLX 4-bit |
+| EXP-27.headlines | PASS | ¦ P0 ¦ 56 ¦ 51 ¦ 43 ¦ 8 ¦ 6 ¦ / ¦ P1 ¦ 67 ¦ 58 ¦ 49 ¦ 9 ¦ 5 ¦ / ¦ P2 ¦ 79 ¦ 63 ¦ 51 ¦ 12 ¦ 6 ¦ / ¦ Frozen bf16 ¦ 67 ¦ 59 ¦ 50 ¦ 9 ¦ 7 ¦ | README=4/4 matched | farit/logs/TASK-097/claims.py | dev, separate MLX and frozen bf16 |
 
 ## Overclaim language (advisory — each line needs evidence or reword)
 
@@ -83,3 +97,15 @@ _all derived artifacts match the canonical battery_
 - **contract.m1_native** — same
 - **contract.m1_ocr** — same
 - **cost.hub_judge_calls** — a judge rerun changes the call count
+- **EXP-16.headlines** — Replay fails or a registered README statement changes.
+- **EXP-17.headlines** — Replay fails or a registered README statement changes.
+- **EXP-18.headlines** — Replay fails or a registered README statement changes.
+- **EXP-19.headlines** — Replay fails or a registered README statement changes.
+- **EXP-20.headlines** — Replay fails or a registered README statement changes.
+- **EXP-21.headlines** — Replay fails or a registered README statement changes.
+- **EXP-22.headlines** — Replay fails or a registered README statement changes.
+- **EXP-23.headlines** — Raw verification or registered README comparison fails
+- **EXP-24.headlines** — Raw verification or registered README comparison fails
+- **EXP-25.headlines** — Raw verification or registered README comparison fails
+- **EXP-26.headlines** — Raw verification or registered README comparison fails
+- **EXP-27.headlines** — Raw verification or registered README comparison fails

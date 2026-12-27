@@ -1,0 +1,16 @@
+unique 296 time and tokens 656.01 62566 296
+0 0 False accepted 49 Counter({(True, True): 49})
+0 0 True accepted 3 Counter({(True, True): 3})
+0 1 False accepted 49 Counter({(True, True): 49})
+0 1 True accepted 3 Counter({(True, True): 3})
+1 0 False accepted 25 Counter({(True, True): 25, (True, False): 24})
+1 0 True accepted 3 Counter({(True, True): 3})
+1 1 False accepted 14 Counter({(True, False): 33, (True, True): 13, (False, False): 2, (False, True): 1})
+1 1 True accepted 1 Counter({(True, False): 2, (True, True): 1})
+yes 0 Counter({(True, False): 16, (True, True): 6}) both orders 5
+yes 1 Counter({(True, False): 22}) both orders 11
+large 0 Counter({(True, False): 19, (False, False): 3}) both orders 8
+large 1 Counter({(False, False): 11, (True, False): 11}) both orders 0
+PASS paired 7B transfer
+7B false claim window transitions Counter({(False, False): 23, (True, True): 13, (True, False): 12, (False, True): 1})
+7B new false Yes [('sds_18.pdf', '25686-28-6')]

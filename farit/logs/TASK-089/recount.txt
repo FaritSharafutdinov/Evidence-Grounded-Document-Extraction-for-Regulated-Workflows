@@ -1,0 +1,35 @@
+retrieval 125 {'native': [87, 75, 79, 108], 'ocr': [87, 74, 86, 107]}
+retrieval 134 {'native': [96, 82, 84, 93], 'ocr': [96, 82, 90, 88]}
+S4 1 native 26
+S4 1 ocr 16
+S4 2 native 30
+S4 2 ocr 13
+S4 3 native 26
+S4 3 ocr 17
+S4 4 native 77
+S4 4 ocr 43
+S4 5 native 29
+S4 5 ocr 22
+S4 6 native 25
+S4 6 ocr 12
+TAC  10 7 3
+TAC v2/ 10 7 5
+S5 unresolved, bbox 12 7
+EXP-08 31 Counter({True: 30, None: 1})
+EXP-09 native_strict Counter({False: 97, True: 43})
+EXP-09 ocr_strict Counter({True: 73, False: 66, None: 1})
+EXP-09 cohort Counter({True: 31})
+EXP-10 11 6
+EXP-11 legacy Counter({('SUPPORTED', 'SUPPORTED'): 16, ('UNSUPPORTED', 'SUPPORTED'): 9, ('SUPPORTED', 'REVIEW'): 1, ('UNSUPPORTED', 'REVIEW'): 1, ('UNSUPPORTED', 'UNSUPPORTED'): 1})
+EXP-11 rules Counter({('SUPPORTED', 'SUPPORTED'): 17, ('UNSUPPORTED', 'UNSUPPORTED'): 11})
+EXP-11 qwen35_2b Counter({('SUPPORTED', 'SUPPORTED'): 8, ('SUPPORTED', 'UNSUPPORTED'): 5, ('UNSUPPORTED', 'UNSUPPORTED'): 4, ('SUPPORTED', 'REVIEW'): 4, ('UNSUPPORTED', 'REVIEW'): 4, ('UNSUPPORTED', 'SUPPORTED'): 3})
+EXP-11 qwen25_7b Counter({('SUPPORTED', 'SUPPORTED'): 12, ('UNSUPPORTED', 'SUPPORTED'): 7, ('SUPPORTED', 'UNSUPPORTED'): 5, ('UNSUPPORTED', 'UNSUPPORTED'): 3, ('UNSUPPORTED', 'REVIEW'): 1})
+EXP-12/13/14 0 Counter({(False, 'SUPPORTED'): 11, (True, 'SUPPORTED'): 10, (False, 'UNSUPPORTED'): 1})
+EXP-12/13/14 1 Counter({(True, 'SUPPORTED'): 9, (False, 'SUPPORTED'): 8, (False, 'REVIEW'): 2, (False, 'UNSUPPORTED'): 2, (True, 'REVIEW'): 1})
+EXP-12/13/14 2 Counter({(False, 'REVIEW'): 10, (True, 'REVIEW'): 4, (True, 'SUPPORTED'): 4, (True, 'UNSUPPORTED'): 2, (False, 'UNSUPPORTED'): 1, (False, 'SUPPORTED'): 1})
+EXP-12/13/14 3 Counter({(False, 'SUPPORTED'): 11, (True, 'SUPPORTED'): 10, (False, 'UNSUPPORTED'): 1})
+EXP-12/13/14 4 Counter({(False, 'SUPPORTED'): 12, (True, 'SUPPORTED'): 10})
+EXP-12/13/14 5 Counter({(False, 'UNSUPPORTED'): 10, (True, 'UNSUPPORTED'): 5, (True, 'SUPPORTED'): 5, (False, 'REVIEW'): 1, (False, 'SUPPORTED'): 1})
+EXP-15 first_cue Counter({True: 11, False: 3})
+EXP-15 full_document Counter({True: 5})
+EXP-15 reviewed matches [('A03', 'sds_01.pdf'), ('A36', 'sds_12.pdf'), ('A33', 'sds_12.pdf'), ('A34', 'sds_12.pdf')]

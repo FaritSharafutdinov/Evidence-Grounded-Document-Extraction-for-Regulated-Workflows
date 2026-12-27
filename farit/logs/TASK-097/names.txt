@@ -1,0 +1,1 @@
+PASS Counter({('all', True): 214, ('M5', True): 213, ('literal', True): 199, ('both', True): 198, ('all', False): 12, ('M5', False): 12, ('literal', False): 12, ('both', False): 12}) Counter({('sds_08.pdf', 'supplier_name'): 6, ('sds_02.pdf', 'product_name'): 3, ('sds_17.pdf', 'product_name'): 3})

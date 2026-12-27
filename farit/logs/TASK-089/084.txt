@@ -1,0 +1,27 @@
+repeat native sds_03.pdf True
+repeat native sds_04.pdf True
+native CAS {'N': 20, 'object': 17, 'objectBC': 17, 'any': 3, 'anyBC': 5, 'own': 2, 'ownBC': 4, 'retained': 1, 'retainedBC': 3}
+native FORMULA {'N': 4, 'object': 4, 'objectBC': 4, 'any': 1, 'anyBC': 1, 'own': 1, 'ownBC': 1, 'retained': 1, 'retainedBC': 1}
+native MASS {'N': 4, 'object': 4, 'objectBC': 4, 'any': 1, 'anyBC': 1, 'own': 1, 'ownBC': 1, 'retained': 1, 'retainedBC': 1}
+native P0 20 SV joint gains losses 88 25 0 0
+native P0 16 SV joint gains losses 81 25 0 0
+native P3 20 SV joint gains losses 61 0 19 46
+native P3 16 SV joint gains losses 51 0 11 41
+native P4 20 SV joint gains losses 94 23 14 8
+native P4 16 SV joint gains losses 76 22 2 7
+native P5 20 SV joint gains losses 62 29 17 43
+native P5 16 SV joint gains losses 53 29 8 36
+repeat ocr sds_03.pdf True
+repeat ocr sds_04.pdf True
+ocr CAS {'N': 20, 'object': 17, 'objectBC': 18, 'any': 4, 'anyBC': 5, 'own': 4, 'ownBC': 5, 'retained': 2, 'retainedBC': 5}
+ocr FORMULA {'N': 4, 'object': 4, 'objectBC': 4, 'any': 1, 'anyBC': 1, 'own': 1, 'ownBC': 1, 'retained': 1, 'retainedBC': 1}
+ocr MASS {'N': 4, 'object': 4, 'objectBC': 4, 'any': 1, 'anyBC': 1, 'own': 1, 'ownBC': 1, 'retained': 1, 'retainedBC': 1}
+ocr P0 20 SV joint gains losses 107 15 0 0
+ocr P0 18 SV joint gains losses 96 14 0 0
+ocr P3 20 SV joint gains losses 60 0 10 57
+ocr P3 18 SV joint gains losses 58 0 10 48
+ocr P4 20 SV joint gains losses 91 10 2 18
+ocr P4 18 SV joint gains losses 86 9 2 12
+ocr P5 20 SV joint gains losses 60 15 4 51
+ocr P5 18 SV joint gains losses 58 15 4 42
+PASS: verified all 236 new requests plus 80 references, raw markers, rendered prompts, conversions, field axes.

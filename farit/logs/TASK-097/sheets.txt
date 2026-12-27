@@ -1,0 +1,8 @@
+0 0 yes accepted 49 macro 1.0 affected 11 controls ['sds_04.pdf', 'sds_13.pdf', 'sds_16.pdf']
+0 0 large accepted 49 macro 1.0 affected 11 controls ['sds_04.pdf', 'sds_13.pdf', 'sds_16.pdf']
+0 1 yes accepted 49 macro 1.0 affected 11 controls ['sds_04.pdf', 'sds_13.pdf', 'sds_16.pdf']
+0 1 large accepted 49 macro 1.0 affected 11 controls ['sds_04.pdf', 'sds_13.pdf', 'sds_16.pdf']
+1 0 yes accepted 49 macro 1.0 affected 11 controls ['sds_04.pdf', 'sds_13.pdf', 'sds_16.pdf']
+1 0 large accepted 25 macro 0.517 affected 8 controls ['sds_04.pdf', 'sds_13.pdf', 'sds_16.pdf']
+1 1 yes accepted 46 macro 0.9733 affected 11 controls ['sds_04.pdf', 'sds_13.pdf', 'sds_16.pdf']
+1 1 large accepted 14 macro 0.2817 affected 6 controls ['sds_16.pdf']

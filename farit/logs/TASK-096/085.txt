@@ -1,0 +1,5 @@
+native {'yes': 67, ('M1', 'sv'): 119, ('M1', 'joint'): 26, ('M5', 'sv'): 66, ('M5', 'joint'): 29, ('yes', 'sv'): 61, ('yes', 'joint'): 24, ('yes', 'support'): 52, 'lost': 58, 'gained': 5, 'no': 72, ('no', 'sv'): 58, ('no', 'joint'): 2, ('no', 'support'): 11, 'skipped': 1, ('skipped', 'sv'): 0, ('skipped', 'joint'): 0, ('skipped', 'support'): 0}
+ocr {'yes': 66, ('M1', 'sv'): 118, ('M1', 'joint'): 16, ('M5', 'sv'): 67, ('M5', 'joint'): 22, ('yes', 'sv'): 61, ('yes', 'joint'): 16, ('yes', 'support'): 49, 'lost': 57, 'gained': 6, 'no': 73, ('no', 'sv'): 57, ('no', 'joint'): 0, ('no', 'support'): 13, 'skipped': 1, ('skipped', 'sv'): 0, ('skipped', 'joint'): 0, ('skipped', 'support'): 0}
+PASS
+native documents with review 20 support satisfied but SV wrong among automatic 4 gain gold Counter({'ABSENT': 5})
+ocr documents with review 20 support satisfied but SV wrong among automatic 4 gain gold Counter({'ABSENT': 6})

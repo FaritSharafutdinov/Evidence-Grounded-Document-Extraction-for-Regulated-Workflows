@@ -1,0 +1,12 @@
+P2 PRESENT 203-234-3 CAS No. 203-234-3 rows False
+P1 PRESENT 203-234-3 CAS No. 203-234-3 rows False
+bf16 NOT_APPLICABLE None CAS No. 203-234-3 rows True
+P0 native [('both', 43, 37), ('reading', 0, 0), ('rows', 8, 6), ('mixed', 0, 0), ('missing', 5, 2)]
+P0 ocr [('both', 53, 44), ('reading', 0, 0), ('rows', 0, 0), ('mixed', 0, 0), ('missing', 10, 6)]
+P1 native [('both', 49, 35), ('reading', 0, 0), ('rows', 9, 5), ('mixed', 0, 0), ('missing', 9, 5)]
+P1 ocr [('both', 64, 45), ('reading', 0, 0), ('rows', 0, 0), ('mixed', 0, 0), ('missing', 10, 5)]
+P2 native [('both', 51, 40), ('reading', 1, 0), ('rows', 11, 6), ('mixed', 0, 0), ('missing', 16, 6)]
+P2 ocr [('both', 59, 44), ('reading', 0, 0), ('rows', 0, 0), ('mixed', 0, 0), ('missing', 17, 6)]
+bf16 native [('both', 50, 46), ('reading', 0, 0), ('rows', 9, 7), ('mixed', 0, 0), ('missing', 8, 8)]
+bf16 ocr [('both', 56, 51), ('reading', 0, 0), ('rows', 0, 0), ('mixed', 0, 0), ('missing', 10, 10)]
+PASS orders and SV

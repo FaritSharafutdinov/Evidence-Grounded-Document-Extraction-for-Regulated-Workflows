@@ -1,0 +1,32 @@
+P0 native rows parsed 6 numeric 0 anchored 0
+numeric both 0
+anchored both 0
+P0 native columns parsed 6 numeric 0 anchored 0
+numeric both 0
+anchored both 0
+P0 ocr rows parsed 6 numeric 0 anchored 0
+numeric both 0
+anchored both 0
+P0 ocr columns parsed 6 numeric 0 anchored 0
+numeric both 0
+anchored both 0
+P2 native rows parsed 6 numeric 6 anchored 4
+numeric both 3
+anchored both 2
+P2 native columns parsed 6 numeric 6 anchored 2
+numeric both 3
+anchored both 1
+P2 ocr rows parsed 6 numeric 6 anchored 2
+numeric both 3
+anchored both 1
+P2 ocr columns parsed 6 numeric 5 anchored 2
+numeric both 2
+anchored both 1
+PASS 24 fixed-page transpositions
+native original Molecular Weight
+O2 Si	60.08
+native value Molecular Weight
+O2 Si	74.36
+ocr original Molecular Weight 02 Si 60.08
+ocr value Molecular Weight 02 Si 74.36
+length changes Counter({0: 12, 1: 8, -1: 4})

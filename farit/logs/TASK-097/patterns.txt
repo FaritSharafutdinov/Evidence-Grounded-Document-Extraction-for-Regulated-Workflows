@@ -1,0 +1,14 @@
+product_name
+doc 6 [('sds_06.pdf', 10), ('sds_18.pdf', 8), ('sds_09.pdf', 7), ('sds_07.pdf', 4), ('sds_12.pdf', 4)]
+donor 11 [('sds_08.pdf', 6), ('sds_16.pdf', 5), ('sds_17.pdf', 5), ('sds_10.pdf', 4), ('sds_07.pdf', 3)]
+first error [('Revygold', 'PRODUCT NAME: R-134a')]
+yes across literals Counter({(False, False): 346, (True, False): 34})
+by sheet after deleting all pairs involving each sheet
+[32, 34, 33, 31, 32, 24, 27, 28, 27, 30, 34, 30, 34, 34, 32, 29, 29, 26, 32, 34]
+supplier_name
+doc 7 [('sds_11.pdf', 12), ('sds_12.pdf', 9), ('sds_15.pdf', 8), ('sds_06.pdf', 1), ('sds_07.pdf', 1)]
+donor 14 [('sds_18.pdf', 5), ('sds_17.pdf', 3), ('sds_03.pdf', 3), ('sds_04.pdf', 3), ('sds_06.pdf', 3)]
+first error [('W. R. MEADOWS, INC.', "MANUFACTURER'S NAME: Weyerhaeuser")]
+yes across literals Counter({(False, False): 347, (True, False): 33})
+by sheet after deleting all pairs involving each sheet
+[31, 33, 30, 30, 33, 29, 32, 31, 33, 30, 20, 23, 33, 32, 23, 31, 29, 28, 31, 32]

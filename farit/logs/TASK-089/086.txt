@@ -1,0 +1,56 @@
+P0 native value 3 both hit 0 both anchored 0
+P0 native both 3 both hit 0 both anchored 0
+P0 native cas 3 both hit 0 both anchored 0
+deleted Counter({'NOT_APPLICABLE': 3})
+unrelated same 3
+P0 ocr value 3 both hit 0 both anchored 0
+P0 ocr both 3 both hit 0 both anchored 0
+P0 ocr cas 2 both hit 0 both anchored 0
+deleted Counter({'NOT_APPLICABLE': 3})
+unrelated same 3
+P2 native value 3 both hit 3 both anchored 2
+P2 native both 3 both hit 2 both anchored 2
+P2 native cas 3 both hit 3 both anchored 1
+deleted Counter({'PRESENT': 3})
+unrelated same 3
+P2 ocr value 3 both hit 3 both anchored 1
+P2 ocr both 3 both hit 2 both anchored 2
+P2 ocr cas 2 both hit 2 both anchored 1
+deleted Counter({'PRESENT': 3})
+unrelated same 2
+PASS: base and synthetic variants
+CAS paired Counter({('документ', 'документ'): 13, ('пример', 'документ'): 2})
+PASS crossed checks
+sds_04.pdf native original marker hits 0
+sds_04.pdf native removed marker hits 0
+sds_04.pdf ocr original marker hits 0
+sds_04.pdf ocr removed marker hits 0
+sds_13.pdf native original marker hits 0
+sds_13.pdf native removed marker hits 0
+sds_13.pdf ocr original marker hits 0
+sds_13.pdf ocr removed marker hits 0
+sds_16.pdf native original marker hits 0
+sds_16.pdf native removed marker hits 2
+sds_16.pdf ocr original marker hits 0
+sds_16.pdf ocr removed marker hits 2
+PASS deletion rotation
+numeric P0 native original 0
+numeric P0 native value 0
+numeric P0 native position 0
+numeric P0 native both 0
+numeric P0 native unrelated 0
+numeric P0 ocr original 0
+numeric P0 ocr value 0
+numeric P0 ocr position 0
+numeric P0 ocr both 0
+numeric P0 ocr unrelated 0
+numeric P2 native original 3
+numeric P2 native value 3
+numeric P2 native position 3
+numeric P2 native both 3
+numeric P2 native unrelated 3
+numeric P2 ocr original 3
+numeric P2 ocr value 3
+numeric P2 ocr position 3
+numeric P2 ocr both 3
+numeric P2 ocr unrelated 3

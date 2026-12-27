@@ -1,0 +1,10 @@
+native {'conflict': 31, 'correct': 14, 'mode': 14, 'other errors': 3}
+sds_04.pdf SUBSTANCE ['811-97-2'] [('product_cas_number', 'NOT_APPLICABLE', False), ('chemical_formula', 'NOT_APPLICABLE', False), ('molecular_weight', 'NOT_APPLICABLE', False)]
+sds_13.pdf SUBSTANCE ['7440-37-1'] [('product_cas_number', 'NOT_APPLICABLE', False), ('chemical_formula', 'NOT_APPLICABLE', False), ('molecular_weight', 'NOT_APPLICABLE', False)]
+sds_16.pdf SUBSTANCE ['14808-60-7'] [('product_cas_number', 'PRESENT', True), ('chemical_formula', 'PRESENT', True), ('molecular_weight', 'PRESENT', True)]
+ocr {'conflict': 31, 'correct': 13, 'mode': 16, 'other errors': 2}
+sds_04.pdf SUBSTANCE ['811-97-2'] [('product_cas_number', 'NOT_APPLICABLE', False), ('chemical_formula', 'NOT_APPLICABLE', False), ('molecular_weight', 'NOT_APPLICABLE', False)]
+sds_13.pdf SUBSTANCE [] [('product_cas_number', 'NOT_APPLICABLE', False), ('chemical_formula', 'NOT_APPLICABLE', False), ('molecular_weight', 'NOT_APPLICABLE', False)]
+sds_16.pdf SUBSTANCE ['14808-60-7'] [('product_cas_number', 'PRESENT', False), ('chemical_formula', 'PRESENT', False), ('molecular_weight', 'PRESENT', True)]
+PASS: prior, raw answers, legacy axes, all aggregate cells
+PASS: same seven evaluator errors matching the mode on 19 explicit PRESENT conflicts, both layers

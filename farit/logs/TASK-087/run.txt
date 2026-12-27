@@ -1,0 +1,16 @@
+P2 native 122 distinct inputs
+P2 ocr 214 distinct inputs
+P1 native 277 distinct inputs
+P1 ocr 340 distinct inputs
+P0 native 386 distinct inputs
+P0 ocr 432 distinct inputs
+432 distinct requests 728 verdicts
+seconds 191.0
+|Слой|Промпт|N|M1 SV|Старый M5 SV|Авто|Авто SV|Авто Joint|Маркеры|No|Авто с маркером|Без вызова с маркером|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|native|P0|140|88|50|56|45|22|0|0|0|0|
+|ocr|P0|140|107|56|63|50|12|0|0|0|0|
+|native|P1|140|76|47|67|45|24|0|0|0|0|
+|ocr|P1|140|82|55|74|50|12|0|0|0|0|
+|native|P2|140|68|63|79|52|26|16|11|0|5|
+|ocr|P2|140|71|55|76|50|13|10|1|1|8|

@@ -1,0 +1,46 @@
+432 distinct 728 calls with reuse
+('native', 'P0') {'yes': 56, 'M1 SV': 88, 'M5 SV': 50, 'SV auto': 45, 'joint auto': 22, 'held correct': 43, 'lost': 43, 'gained': 5, 'no': 60, 'skipped': 24}
+('native', 'P1') {'yes': 67, 'M1 SV': 76, 'M5 SV': 47, 'SV auto': 45, 'joint auto': 24, 'held correct': 31, 'lost': 30, 'gained': 1, 'no': 42, 'skipped': 31}
+('native', 'P2') {'yes': 79, 'M1 SV': 68, 'M5 SV': 63, 'SV auto': 52, 'joint auto': 26, 'held correct': 16, 'lost': 10, 'gained': 5, 'skipped': 18, 'no': 43, 'marker skipped': 5, 'marker no': 11}
+('ocr', 'P0') {'yes': 63, 'M1 SV': 107, 'M5 SV': 56, 'SV auto': 50, 'joint auto': 12, 'held correct': 57, 'lost': 57, 'gained': 6, 'no': 77}
+('ocr', 'P1') {'yes': 74, 'M1 SV': 82, 'M5 SV': 55, 'SV auto': 50, 'joint auto': 12, 'held correct': 32, 'lost': 31, 'gained': 4, 'no': 48, 'skipped': 18}
+('ocr', 'P2') {'yes': 76, 'M1 SV': 71, 'M5 SV': 55, 'SV auto': 50, 'joint auto': 13, 'held correct': 21, 'lost': 20, 'gained': 4, 'no': 43, 'skipped': 21, 'marker skipped': 8, 'marker yes': 1, 'marker no': 1}
+marker fields 26
+('sds_03.pdf', 'native', 'product_cas_number', '00000-00-0', 'skipped')
+('sds_03.pdf', 'native', 'chemical_formula', 'Xy2Z', 'skipped')
+('sds_03.pdf', 'native', 'molecular_weight', '987.65 g/mol', 'no')
+('sds_08.pdf', 'native', 'molecular_weight', '987.65 g/mol', 'no')
+('sds_10.pdf', 'native', 'product_cas_number', '00000-00-0', 'no')
+('sds_10.pdf', 'native', 'chemical_formula', 'Xy2Z', 'no')
+('sds_10.pdf', 'native', 'molecular_weight', '987.65 g/mol', 'no')
+('sds_12.pdf', 'native', 'molecular_weight', '987.65 g/mol', 'no')
+('sds_15.pdf', 'native', 'molecular_weight', '987.65 g/mol', 'no')
+('sds_17.pdf', 'native', 'product_cas_number', '00000-00-0', 'skipped')
+('sds_18.pdf', 'native', 'product_cas_number', '00000-00-0', 'no')
+('sds_18.pdf', 'native', 'chemical_formula', 'Xy2Z', 'no')
+('sds_18.pdf', 'native', 'molecular_weight', '987.65 g/mol', 'no')
+('sds_19.pdf', 'native', 'product_cas_number', '00000-00-0', 'skipped')
+('sds_19.pdf', 'native', 'chemical_formula', 'Xy2Z', 'skipped')
+('sds_19.pdf', 'native', 'molecular_weight', '987.65 g/mol', 'no')
+('sds_03.pdf', 'ocr', 'product_cas_number', '00000-00-0', 'skipped')
+('sds_03.pdf', 'ocr', 'chemical_formula', 'Xy2Z', 'skipped')
+('sds_03.pdf', 'ocr', 'molecular_weight', '987.65 g/mol', 'skipped')
+('sds_10.pdf', 'ocr', 'product_cas_number', '00000-00-0', 'skipped')
+('sds_10.pdf', 'ocr', 'chemical_formula', 'Xy2Z', 'skipped')
+('sds_10.pdf', 'ocr', 'molecular_weight', '987.65 g/mol', 'skipped')
+('sds_19.pdf', 'ocr', 'product_cas_number', '00000-00-0', 'skipped')
+('sds_19.pdf', 'ocr', 'chemical_formula', 'Xy2Z', 'skipped')
+('sds_19.pdf', 'ocr', 'molecular_weight', '987.65 g/mol', 'yes')
+('sds_20.pdf', 'ocr', 'molecular_weight', '987.65 g/mol', 'no')
+PASS
+('P0', 'native') {'n': 56, 'pass': 51, 'filtered SV': 2, 'filtered Joint': 0, 'retained marker': 0}
+('P0', 'ocr') {'n': 63, 'pass': 53, 'filtered SV': 6, 'filtered Joint': 0, 'retained marker': 0}
+('P1', 'native') {'n': 67, 'pass': 58, 'filtered SV': 5, 'filtered Joint': 0, 'retained marker': 0}
+('P1', 'ocr') {'n': 74, 'pass': 64, 'filtered SV': 5, 'filtered Joint': 0, 'retained marker': 0}
+('P2', 'native') {'n': 79, 'pass': 63, 'filtered SV': 6, 'filtered Joint': 0, 'retained marker': 0}
+('P2', 'ocr') {'n': 76, 'pass': 59, 'filtered SV': 6, 'filtered Joint': 0, 'retained marker': 0}
+('bf16', 'native') {'n': 67, 'pass': 59, 'filtered SV': 8, 'filtered Joint': 0, 'retained marker': 0}
+('bf16', 'ocr') {'n': 66, 'pass': 56, 'filtered SV': 10, 'filtered Joint': 0, 'retained marker': 0}
+PASS: normalized citation presence, severity and marker
+PASS: one-to-one coverage of all automatic decisions, candidate citations unchanged
+PASS: rescored SV and joint on automatic candidates

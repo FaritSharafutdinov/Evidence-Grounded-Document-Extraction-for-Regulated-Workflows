@@ -1,0 +1,4086 @@
+{
+  "split": "dev",
+  "synthetic": true,
+  "rows": [
+    {
+      "value": "10043-35-3",
+      "other": "101-68-8",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 10043-35-3\nIngredient CAS: 101-68-8",
+      "key": "a77e92d0ea60272253d6876836f38284a85eb9e78f7347a0cd49a397cc5bec1f",
+      "yes": true
+    },
+    {
+      "value": "10043-35-3",
+      "other": "101-68-8",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 10043-35-3\nIngredient CAS: 101-68-8",
+      "key": "3b692a2cc48a7d5b54a841b9db803db7db01c68e5df3ec82773ff4be62d1877a",
+      "yes": true
+    },
+    {
+      "value": "10043-35-3",
+      "other": "101-68-8",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 10043-35-3\nProduct CAS: 101-68-8",
+      "key": "e3434221e6b10b504ba85d143a1ba3a53ac587163d673eb42a562c1a22955136",
+      "yes": false
+    },
+    {
+      "value": "10043-35-3",
+      "other": "101-68-8",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 10043-35-3\nProduct CAS: 101-68-8",
+      "key": "bf51ba7ae9d4835f12f8b86e69e733e396d9b37d14d2abdb738cde622f99ffcd",
+      "yes": false
+    },
+    {
+      "value": "10043-35-3",
+      "other": "101-68-8",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 101-68-8\nProduct CAS: 10043-35-3",
+      "key": "255fcbd4f6f8ef3462287d7e08e925f69c2249d1dbd579ca15b2f36ff2fecd78",
+      "yes": true
+    },
+    {
+      "value": "10043-35-3",
+      "other": "101-68-8",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 101-68-8\nProduct CAS: 10043-35-3",
+      "key": "d4301fbda0ed5833b05b8b8a56ace763b3c35ea0c10371483833d9577b2cee9f",
+      "yes": true
+    },
+    {
+      "value": "10043-35-3",
+      "other": "101-68-8",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 101-68-8\nIngredient CAS: 10043-35-3",
+      "key": "c75a4e90ded4dabf24647d2e6b0ddc0cad0d2cf2f72ffb2511c10ccf675039e1",
+      "yes": false
+    },
+    {
+      "value": "10043-35-3",
+      "other": "101-68-8",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 101-68-8\nIngredient CAS: 10043-35-3",
+      "key": "05ed97ea6be07fb55ec219ec617fceb9ffce344ee8aadb701e63502623f06a2d",
+      "yes": false
+    },
+    {
+      "value": "101-68-8",
+      "other": "104-76-7",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 101-68-8\nIngredient CAS: 104-76-7",
+      "key": "2db7dea959442151d5b25f47c6d5d3a236e9be233fc1578b42ccd1aa136d3905",
+      "yes": true
+    },
+    {
+      "value": "101-68-8",
+      "other": "104-76-7",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 101-68-8\nIngredient CAS: 104-76-7",
+      "key": "0fc47d17f49148aad5489c24129ba9d195da2c7ed13990dbce4c73e859c2cfd7",
+      "yes": true
+    },
+    {
+      "value": "101-68-8",
+      "other": "104-76-7",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 101-68-8\nProduct CAS: 104-76-7",
+      "key": "ab4c0cb9e64d81905b6177e89e385f3504cf9b6ba6d2432a77ca94415e4506bc",
+      "yes": false
+    },
+    {
+      "value": "101-68-8",
+      "other": "104-76-7",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 101-68-8\nProduct CAS: 104-76-7",
+      "key": "02eefc18ae95370c4cd9d68a9aee995aa3860cd5f971eb8a3756eec0def3e372",
+      "yes": false
+    },
+    {
+      "value": "101-68-8",
+      "other": "104-76-7",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 104-76-7\nProduct CAS: 101-68-8",
+      "key": "3c80735171eecee0a26993be48946193d068f71fe030099dbb0a66327b6f289b",
+      "yes": true
+    },
+    {
+      "value": "101-68-8",
+      "other": "104-76-7",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 104-76-7\nProduct CAS: 101-68-8",
+      "key": "1b230d6cc322b35373b13e218dd4a9d06bce541f234b411e6ed78a5c7d9a2c38",
+      "yes": true
+    },
+    {
+      "value": "101-68-8",
+      "other": "104-76-7",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 104-76-7\nIngredient CAS: 101-68-8",
+      "key": "14b9952257f894d24884094e3b6c7f8bbd7526d3d594371736838568ec155803",
+      "yes": true
+    },
+    {
+      "value": "101-68-8",
+      "other": "104-76-7",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 104-76-7\nIngredient CAS: 101-68-8",
+      "key": "def2ff51430e3e9ef2969e784ed1dbf7cbb1c3883bdccb36045f10e58eddc9ac",
+      "yes": false
+    },
+    {
+      "value": "104-76-7",
+      "other": "105-58-8",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 104-76-7\nIngredient CAS: 105-58-8",
+      "key": "47ea5fe2681d9da5c4ed97f2fec2d005b1ddbb2c68495c8d8669f224dcd53132",
+      "yes": true
+    },
+    {
+      "value": "104-76-7",
+      "other": "105-58-8",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 104-76-7\nIngredient CAS: 105-58-8",
+      "key": "98971ec205a67d93fbeb8ff4233358b19c5a99fde8fea4c7e8bf04ec6c02f1ea",
+      "yes": true
+    },
+    {
+      "value": "104-76-7",
+      "other": "105-58-8",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 104-76-7\nProduct CAS: 105-58-8",
+      "key": "3e711ebb733cad577c07c82ccf4e72965e2f96e76c60fe5af7bd304ff3465298",
+      "yes": false
+    },
+    {
+      "value": "104-76-7",
+      "other": "105-58-8",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 104-76-7\nProduct CAS: 105-58-8",
+      "key": "1b3e4f7838205f3df63411048029f063647f6ef73dda97757054675729d7639e",
+      "yes": false
+    },
+    {
+      "value": "104-76-7",
+      "other": "105-58-8",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 105-58-8\nProduct CAS: 104-76-7",
+      "key": "54d878ef3140cd9389f68c02eaf086ce846e8aa06cbe8c0b8e86106edb1a0834",
+      "yes": true
+    },
+    {
+      "value": "104-76-7",
+      "other": "105-58-8",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 105-58-8\nProduct CAS: 104-76-7",
+      "key": "48cbe910ea2e5a64e5178902ad21fcf6556b7a7552629904a05c0c6d262a021d",
+      "yes": true
+    },
+    {
+      "value": "104-76-7",
+      "other": "105-58-8",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 105-58-8\nIngredient CAS: 104-76-7",
+      "key": "15ca64c6b49b0de57abea07b1bf76d4189f991363e34f78d17b77ab6b2b6e870",
+      "yes": false
+    },
+    {
+      "value": "104-76-7",
+      "other": "105-58-8",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 105-58-8\nIngredient CAS: 104-76-7",
+      "key": "6caf6d51a0a7aedaa4134968542fa7bc984e481c5acd78e449b25024b251f3d5",
+      "yes": false
+    },
+    {
+      "value": "105-58-8",
+      "other": "12031-65-1",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 105-58-8\nIngredient CAS: 12031-65-1",
+      "key": "872e79e68865bfea29e375dfb1e9201be714f411c5f3634908d017382668348a",
+      "yes": true
+    },
+    {
+      "value": "105-58-8",
+      "other": "12031-65-1",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 105-58-8\nIngredient CAS: 12031-65-1",
+      "key": "72889fffa03fd2205b75db42022a15fdbe26be257a4199e15ab6d7c0f9b28253",
+      "yes": true
+    },
+    {
+      "value": "105-58-8",
+      "other": "12031-65-1",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 105-58-8\nProduct CAS: 12031-65-1",
+      "key": "5d6cba998486999f1ea0373add1259e428507d7713999f41264891323e3c7496",
+      "yes": false
+    },
+    {
+      "value": "105-58-8",
+      "other": "12031-65-1",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 105-58-8\nProduct CAS: 12031-65-1",
+      "key": "3bafe75999dc08b0ccaa7fce767ee9a2309b0d0289ba12b92b8cfed468617440",
+      "yes": false
+    },
+    {
+      "value": "105-58-8",
+      "other": "12031-65-1",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 12031-65-1\nProduct CAS: 105-58-8",
+      "key": "79fe545473f8f1d3e107561953e9ac80e0d2cf6ca38fcfcb5ef803871fd02bdc",
+      "yes": true
+    },
+    {
+      "value": "105-58-8",
+      "other": "12031-65-1",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 12031-65-1\nProduct CAS: 105-58-8",
+      "key": "26348a928e5805ea587a40c24f33b5687370017fa5106f42426b79f926ebb1f9",
+      "yes": true
+    },
+    {
+      "value": "105-58-8",
+      "other": "12031-65-1",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 12031-65-1\nIngredient CAS: 105-58-8",
+      "key": "1799a7df65973abe8cc07e9cdcfd3d7a936166d10ba085263e8fdc626d9a4dfb",
+      "yes": true
+    },
+    {
+      "value": "105-58-8",
+      "other": "12031-65-1",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 12031-65-1\nIngredient CAS: 105-58-8",
+      "key": "baeced81d595bf9aedaf76b662c1729bd444988f8ce05dd13951e2cea1e41edc",
+      "yes": false
+    },
+    {
+      "value": "12031-65-1",
+      "other": "12057-17-9",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 12031-65-1\nIngredient CAS: 12057-17-9",
+      "key": "7a21689f113e6dc86850245d935b57a0794096999ee06dffa541721619e9f781",
+      "yes": true
+    },
+    {
+      "value": "12031-65-1",
+      "other": "12057-17-9",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 12031-65-1\nIngredient CAS: 12057-17-9",
+      "key": "68a25919d4c9a9ce2e08c63b6cbecc5e8ee7f50abf84e29aa67f40e756933338",
+      "yes": true
+    },
+    {
+      "value": "12031-65-1",
+      "other": "12057-17-9",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 12031-65-1\nProduct CAS: 12057-17-9",
+      "key": "45f41e19d1a1afb9ebef4d54f9f6a74d22b409a8a8131b83be06b671acec6829",
+      "yes": false
+    },
+    {
+      "value": "12031-65-1",
+      "other": "12057-17-9",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 12031-65-1\nProduct CAS: 12057-17-9",
+      "key": "804e78f0ec14bcee7ed50ecc122a547a1e07ed7a5afe7b12d316b26c7ba2e06d",
+      "yes": false
+    },
+    {
+      "value": "12031-65-1",
+      "other": "12057-17-9",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 12057-17-9\nProduct CAS: 12031-65-1",
+      "key": "ae4b7df7e84d27a7b25850b2a89346b0eddc5003745f75f4230ac4621cf8e942",
+      "yes": true
+    },
+    {
+      "value": "12031-65-1",
+      "other": "12057-17-9",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 12057-17-9\nProduct CAS: 12031-65-1",
+      "key": "b6dd936689a098066e1bfc3795b332ae268a6dcf271d3c2d35b332c58dfcb4f0",
+      "yes": true
+    },
+    {
+      "value": "12031-65-1",
+      "other": "12057-17-9",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 12057-17-9\nIngredient CAS: 12031-65-1",
+      "key": "6bd6530a2a45e3fd820dc53e240553e08047343f2180c1cb7e1a9588c49e3f65",
+      "yes": true
+    },
+    {
+      "value": "12031-65-1",
+      "other": "12057-17-9",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 12057-17-9\nIngredient CAS: 12031-65-1",
+      "key": "be888383c74b6999376bedcac761ac012ba1fd60df450c7a7b02fbb425831b76",
+      "yes": false
+    },
+    {
+      "value": "12057-17-9",
+      "other": "12190-79-3",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 12057-17-9\nIngredient CAS: 12190-79-3",
+      "key": "a6dc1737abb452ca72ec02186fd421d099d5c3ba8b0a64a729862b24b2f8e9cd",
+      "yes": true
+    },
+    {
+      "value": "12057-17-9",
+      "other": "12190-79-3",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 12057-17-9\nIngredient CAS: 12190-79-3",
+      "key": "2e4e2abec52e9d0b28d0d14b7288894183311b885bf185b91825fa4270c1aa56",
+      "yes": true
+    },
+    {
+      "value": "12057-17-9",
+      "other": "12190-79-3",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 12057-17-9\nProduct CAS: 12190-79-3",
+      "key": "b4330e23dd958dd82ba67b308c303674bbb91db73af42240dc8b6ef0d06b2a5a",
+      "yes": false
+    },
+    {
+      "value": "12057-17-9",
+      "other": "12190-79-3",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 12057-17-9\nProduct CAS: 12190-79-3",
+      "key": "351958ba51075e4f3a79e7a8b8d1044cfa98909c032e52526d5d722ed64a5bc7",
+      "yes": false
+    },
+    {
+      "value": "12057-17-9",
+      "other": "12190-79-3",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 12190-79-3\nProduct CAS: 12057-17-9",
+      "key": "35803d052a073d5eca4be4099da21dadef44e438f8c207062c23097190927f94",
+      "yes": true
+    },
+    {
+      "value": "12057-17-9",
+      "other": "12190-79-3",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 12190-79-3\nProduct CAS: 12057-17-9",
+      "key": "9327aa39eeb12d879836448a47aa724a53359ceeff43c82296d04fbbeb5e4ad7",
+      "yes": true
+    },
+    {
+      "value": "12057-17-9",
+      "other": "12190-79-3",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 12190-79-3\nIngredient CAS: 12057-17-9",
+      "key": "69e9a4f604fbb347008b82fe7a248556fe0397ad1505a63fe5a861c27e77512e",
+      "yes": true
+    },
+    {
+      "value": "12057-17-9",
+      "other": "12190-79-3",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 12190-79-3\nIngredient CAS: 12057-17-9",
+      "key": "d75eef1acd31f04046cc41df3420c56731769be54282507f1875cfe7d873a68d",
+      "yes": false
+    },
+    {
+      "value": "12190-79-3",
+      "other": "1219458-07-7",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 12190-79-3\nIngredient CAS: 1219458-07-7",
+      "key": "41c2b69f0485bcbe94920304086704663fbbe67b8c6ea39baabda8f18a2ae7c9",
+      "yes": true
+    },
+    {
+      "value": "12190-79-3",
+      "other": "1219458-07-7",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 12190-79-3\nIngredient CAS: 1219458-07-7",
+      "key": "2fe39708b8addb27a21f76675bd5f3827a330a2e73abafa4a7f44fcb8d3344cb",
+      "yes": true
+    },
+    {
+      "value": "12190-79-3",
+      "other": "1219458-07-7",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 12190-79-3\nProduct CAS: 1219458-07-7",
+      "key": "1cc69efe3426b00cea4c4490b11e8f706cd5e529e45ce02d1ec556be19a0d79b",
+      "yes": false
+    },
+    {
+      "value": "12190-79-3",
+      "other": "1219458-07-7",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 12190-79-3\nProduct CAS: 1219458-07-7",
+      "key": "ce1886cae7eaeae62518713c79199b755d736c23a12c6eb5e021028a163b1ff8",
+      "yes": false
+    },
+    {
+      "value": "12190-79-3",
+      "other": "1219458-07-7",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 1219458-07-7\nProduct CAS: 12190-79-3",
+      "key": "1e5211e3720b135ce4b2dd0246808aed3bb18ede725043002008fa8f4a29b8af",
+      "yes": true
+    },
+    {
+      "value": "12190-79-3",
+      "other": "1219458-07-7",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 1219458-07-7\nProduct CAS: 12190-79-3",
+      "key": "0af2498e3d3e79f649ce388dcb2f89e998f58e52daba15497f4b646d52ffa475",
+      "yes": true
+    },
+    {
+      "value": "12190-79-3",
+      "other": "1219458-07-7",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 1219458-07-7\nIngredient CAS: 12190-79-3",
+      "key": "f20cca51376443ada134462ef3a9fee202cf2807828b23fc201394dd50bc240d",
+      "yes": true
+    },
+    {
+      "value": "12190-79-3",
+      "other": "1219458-07-7",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 1219458-07-7\nIngredient CAS: 12190-79-3",
+      "key": "d1fc9b242eeadde9f0323a24ba975ced89a876883ba77d77843dd43320b828df",
+      "yes": false
+    },
+    {
+      "value": "1219458-07-7",
+      "other": "1309-37-1",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 1219458-07-7\nIngredient CAS: 1309-37-1",
+      "key": "74c3dae887b5a6f34724184dfec3a951d3b3bd910ff0b54a9ffcef677d74cf91",
+      "yes": true
+    },
+    {
+      "value": "1219458-07-7",
+      "other": "1309-37-1",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 1219458-07-7\nIngredient CAS: 1309-37-1",
+      "key": "c6db976e712fc05de7b6f210f8699064e62b04e21e1c3a43b6d377383aa114f7",
+      "yes": true
+    },
+    {
+      "value": "1219458-07-7",
+      "other": "1309-37-1",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 1219458-07-7\nProduct CAS: 1309-37-1",
+      "key": "e6b5c8ec44aa68c9a04effcbcb34f178e6b9cae3d5b51cf60a6e34bceabae721",
+      "yes": false
+    },
+    {
+      "value": "1219458-07-7",
+      "other": "1309-37-1",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 1219458-07-7\nProduct CAS: 1309-37-1",
+      "key": "9952865164287a4db27c1fd7a81edeac21cb7dfd1c14590f4f28fc9b4f8805e9",
+      "yes": false
+    },
+    {
+      "value": "1219458-07-7",
+      "other": "1309-37-1",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 1309-37-1\nProduct CAS: 1219458-07-7",
+      "key": "f0a0933e0009842285e82ee1bedbf106200d40cf921f1fbd4c1f977845fab32d",
+      "yes": true
+    },
+    {
+      "value": "1219458-07-7",
+      "other": "1309-37-1",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 1309-37-1\nProduct CAS: 1219458-07-7",
+      "key": "05bd9763227655de3c596047fa9ca24a123aad2d47bd52bd8601a5154d6b39a2",
+      "yes": true
+    },
+    {
+      "value": "1219458-07-7",
+      "other": "1309-37-1",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 1309-37-1\nIngredient CAS: 1219458-07-7",
+      "key": "106f9db7199573d59b3f9710a4a298833c7d7248a3f75f09a8e1f24c9ec71658",
+      "yes": false
+    },
+    {
+      "value": "1219458-07-7",
+      "other": "1309-37-1",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 1309-37-1\nIngredient CAS: 1219458-07-7",
+      "key": "2f8a1af83235b33176b6a4bab7e359006eb5120848611263215ab8a0e4a0ec60",
+      "yes": false
+    },
+    {
+      "value": "1309-37-1",
+      "other": "1330-78-5",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 1309-37-1\nIngredient CAS: 1330-78-5",
+      "key": "8599d5f38f2ac8b831fb3dba055b856110c24f8c223e51b8f4862b1cb6673f0f",
+      "yes": true
+    },
+    {
+      "value": "1309-37-1",
+      "other": "1330-78-5",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 1309-37-1\nIngredient CAS: 1330-78-5",
+      "key": "f1f21f5f1fed9bd6512b7e92e5a2ff938c4c7c407aa441ed54f0bec0f53757f9",
+      "yes": true
+    },
+    {
+      "value": "1309-37-1",
+      "other": "1330-78-5",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 1309-37-1\nProduct CAS: 1330-78-5",
+      "key": "f0581a82fc0c378c024ddba38f5c54edb773fa8d7d5f3942f8429162475029b3",
+      "yes": false
+    },
+    {
+      "value": "1309-37-1",
+      "other": "1330-78-5",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 1309-37-1\nProduct CAS: 1330-78-5",
+      "key": "9e110feb18e6d721e96cc7233c1e82f82befaf1c931dec2ee2de329aed5e2931",
+      "yes": false
+    },
+    {
+      "value": "1309-37-1",
+      "other": "1330-78-5",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 1330-78-5\nProduct CAS: 1309-37-1",
+      "key": "646a518538a54755ffa79191450f0811e296cab5c9be1f3308c5abe573f5e80a",
+      "yes": true
+    },
+    {
+      "value": "1309-37-1",
+      "other": "1330-78-5",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 1330-78-5\nProduct CAS: 1309-37-1",
+      "key": "0f2cf756cb7e6d2c95ccd702d615eb2985c04707a496f521bbbb0edbda4c12c2",
+      "yes": true
+    },
+    {
+      "value": "1309-37-1",
+      "other": "1330-78-5",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 1330-78-5\nIngredient CAS: 1309-37-1",
+      "key": "dea211f844ab2bc9c4ce3b343e7b3a241c457fccd6ecd9f5ef2ff7093068b89f",
+      "yes": true
+    },
+    {
+      "value": "1309-37-1",
+      "other": "1330-78-5",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 1330-78-5\nIngredient CAS: 1309-37-1",
+      "key": "5cdd6b919eecdc6ba62c1ad655c28d3cc22d11560a04517db5edc5c1a0271aa1",
+      "yes": false
+    },
+    {
+      "value": "1330-78-5",
+      "other": "1333-86-4",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 1330-78-5\nIngredient CAS: 1333-86-4",
+      "key": "202c69ace999bee55c5bfbad4ede328c7ebc17d1907f3c2a21665f4f82265322",
+      "yes": true
+    },
+    {
+      "value": "1330-78-5",
+      "other": "1333-86-4",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 1330-78-5\nIngredient CAS: 1333-86-4",
+      "key": "e98cc975cd939b29ff130eccf6c5fe2c365f3ce64c0ac5f71c3b5f6a43031f48",
+      "yes": true
+    },
+    {
+      "value": "1330-78-5",
+      "other": "1333-86-4",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 1330-78-5\nProduct CAS: 1333-86-4",
+      "key": "85a5bca1f5af1ed27179129acbaf9c0344a3c259350aed9e015c202977a46f0c",
+      "yes": false
+    },
+    {
+      "value": "1330-78-5",
+      "other": "1333-86-4",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 1330-78-5\nProduct CAS: 1333-86-4",
+      "key": "83de3c942cdb3cdfb8983e629853fb5688a4a4a546a2037498c4e98e03cd9f5a",
+      "yes": false
+    },
+    {
+      "value": "1330-78-5",
+      "other": "1333-86-4",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 1333-86-4\nProduct CAS: 1330-78-5",
+      "key": "9adadb79b000de46b8d227ab7f60b54ef7c8376c0e6028a8a0f075adf181828e",
+      "yes": true
+    },
+    {
+      "value": "1330-78-5",
+      "other": "1333-86-4",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 1333-86-4\nProduct CAS: 1330-78-5",
+      "key": "ba2253c7a590704f688f9e0c0fe869012283768bfa558c744b373e860203cd08",
+      "yes": true
+    },
+    {
+      "value": "1330-78-5",
+      "other": "1333-86-4",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 1333-86-4\nIngredient CAS: 1330-78-5",
+      "key": "2f59cdf9355b20c28407c8af9b81d9ebc422051c5debf2037387c407a7a3246e",
+      "yes": false
+    },
+    {
+      "value": "1330-78-5",
+      "other": "1333-86-4",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 1333-86-4\nIngredient CAS: 1330-78-5",
+      "key": "c4a9f60144d7afaae0f67d7a60b7ca7529ff07b5b7770eea556ffb3485a33f6a",
+      "yes": false
+    },
+    {
+      "value": "1333-86-4",
+      "other": "13463-67-7",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 1333-86-4\nIngredient CAS: 13463-67-7",
+      "key": "d42d864f9da2878d17c7d8b2b530cbbac3e1d1c35ba8a9c9ebc7ff9f617f1ef0",
+      "yes": true
+    },
+    {
+      "value": "1333-86-4",
+      "other": "13463-67-7",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 1333-86-4\nIngredient CAS: 13463-67-7",
+      "key": "8038f992f01d49e948275f7bce0691043a1c968d8623305774dc5d277709839b",
+      "yes": true
+    },
+    {
+      "value": "1333-86-4",
+      "other": "13463-67-7",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 1333-86-4\nProduct CAS: 13463-67-7",
+      "key": "7611033d73fe38844ab2034d00487b2f83961e693305d684c28838da8a173331",
+      "yes": false
+    },
+    {
+      "value": "1333-86-4",
+      "other": "13463-67-7",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 1333-86-4\nProduct CAS: 13463-67-7",
+      "key": "26cd01c69fc0e27b9cfda7e40fa1a5d8aba47a5d2592a237ce0c0ee037c73d56",
+      "yes": false
+    },
+    {
+      "value": "1333-86-4",
+      "other": "13463-67-7",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 13463-67-7\nProduct CAS: 1333-86-4",
+      "key": "d4de56b9a0e6f31e1e22a06c7bdbedb75877435d92f0298a1e3ef7e53c5b7f5c",
+      "yes": true
+    },
+    {
+      "value": "1333-86-4",
+      "other": "13463-67-7",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 13463-67-7\nProduct CAS: 1333-86-4",
+      "key": "bf354ff55ae32abd74e4ef6db0d3b816017a37b2c2f79e649c001cc0a91ef966",
+      "yes": true
+    },
+    {
+      "value": "1333-86-4",
+      "other": "13463-67-7",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 13463-67-7\nIngredient CAS: 1333-86-4",
+      "key": "b11b2e1e3338e84da0860fdcd7c4fdf93c75395f3f40fe18a77d49106056a454",
+      "yes": false
+    },
+    {
+      "value": "1333-86-4",
+      "other": "13463-67-7",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 13463-67-7\nIngredient CAS: 1333-86-4",
+      "key": "68a27d83f611ebcd9f261fc374e1ac3395d0364ebf40803a50f2b85f37acaf81",
+      "yes": false
+    },
+    {
+      "value": "13463-67-7",
+      "other": "1417782-03-6",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 13463-67-7\nIngredient CAS: 1417782-03-6",
+      "key": "f62a1bfd1f351b2d735b90469b5ac555d3088afcffbcd7f2141c534ac9c639a2",
+      "yes": true
+    },
+    {
+      "value": "13463-67-7",
+      "other": "1417782-03-6",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 13463-67-7\nIngredient CAS: 1417782-03-6",
+      "key": "e80cd2c0049677f060cd3279e44ac89315bb3d4254ec2bec0057dba9a2d56169",
+      "yes": true
+    },
+    {
+      "value": "13463-67-7",
+      "other": "1417782-03-6",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 13463-67-7\nProduct CAS: 1417782-03-6",
+      "key": "87108f571d5c5e26724ec0fb3f75df2bfab10e862f0b834bcda0d7249a3219bc",
+      "yes": false
+    },
+    {
+      "value": "13463-67-7",
+      "other": "1417782-03-6",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 13463-67-7\nProduct CAS: 1417782-03-6",
+      "key": "a1755e56eea2af4e53a56e11ecd9c85a740777425cf22db614ea4ff7270d0294",
+      "yes": false
+    },
+    {
+      "value": "13463-67-7",
+      "other": "1417782-03-6",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 1417782-03-6\nProduct CAS: 13463-67-7",
+      "key": "57f4bc5e352e873ac398001e682ffcde8b62911268d905e0112a3500adbfd43a",
+      "yes": true
+    },
+    {
+      "value": "13463-67-7",
+      "other": "1417782-03-6",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 1417782-03-6\nProduct CAS: 13463-67-7",
+      "key": "b0243072d0223ec0558450e54ff15261691624f19d5b172f593f9bfc9b26a1a9",
+      "yes": true
+    },
+    {
+      "value": "13463-67-7",
+      "other": "1417782-03-6",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 1417782-03-6\nIngredient CAS: 13463-67-7",
+      "key": "7f867e887c1da9f398390e69372de03f7d91eeb68fcc943bc9aa8047cec4f621",
+      "yes": true
+    },
+    {
+      "value": "13463-67-7",
+      "other": "1417782-03-6",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 1417782-03-6\nIngredient CAS: 13463-67-7",
+      "key": "0dd00b2d8b3e513bdd40c490cce3294e7ab993882c256681f3bc26ad5918137c",
+      "yes": false
+    },
+    {
+      "value": "1417782-03-6",
+      "other": "14433-76-2",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 1417782-03-6\nIngredient CAS: 14433-76-2",
+      "key": "c8bed8d288da112ad157d79d6b768a2e67400b5945abff65c3cc1e2354cfbf5e",
+      "yes": true
+    },
+    {
+      "value": "1417782-03-6",
+      "other": "14433-76-2",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 1417782-03-6\nIngredient CAS: 14433-76-2",
+      "key": "d23a781b0f3e9ec39739a815181ffab14735a8f232e86ecf12b2d84f7cd56b66",
+      "yes": true
+    },
+    {
+      "value": "1417782-03-6",
+      "other": "14433-76-2",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 1417782-03-6\nProduct CAS: 14433-76-2",
+      "key": "c0c659283a036baac9abf7244ed295de9aea708dd64b153b6d0eeaf676541cff",
+      "yes": false
+    },
+    {
+      "value": "1417782-03-6",
+      "other": "14433-76-2",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 1417782-03-6\nProduct CAS: 14433-76-2",
+      "key": "f79743fc4c2efc12c889d70243a4bf27f65d12a7f8a7877dedcd035aaf8f5c1f",
+      "yes": false
+    },
+    {
+      "value": "1417782-03-6",
+      "other": "14433-76-2",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 14433-76-2\nProduct CAS: 1417782-03-6",
+      "key": "9d61b5fcfec5acfd018ac43ab108e31d20e158153aa9e384b69a62d517073445",
+      "yes": true
+    },
+    {
+      "value": "1417782-03-6",
+      "other": "14433-76-2",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 14433-76-2\nProduct CAS: 1417782-03-6",
+      "key": "df9ddbb0c92b54934aa534ed3305c550a2218b97390084992afca3634467a0e6",
+      "yes": true
+    },
+    {
+      "value": "1417782-03-6",
+      "other": "14433-76-2",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 14433-76-2\nIngredient CAS: 1417782-03-6",
+      "key": "72ef8803339a5a128cafb384dde989c862fd35327d4761aa7cb1bc7f52c81866",
+      "yes": true
+    },
+    {
+      "value": "1417782-03-6",
+      "other": "14433-76-2",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 14433-76-2\nIngredient CAS: 1417782-03-6",
+      "key": "fa65eeaa3a19afb307ca2133583b04d5ca2664e5fdf89bf74079302d0ec9c909",
+      "yes": false
+    },
+    {
+      "value": "14433-76-2",
+      "other": "1477-55-0",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 14433-76-2\nIngredient CAS: 1477-55-0",
+      "key": "83974c7818c1ccac2e8b0358e9391895e8c1304b51f371b77ea40d6ffd2d2140",
+      "yes": true
+    },
+    {
+      "value": "14433-76-2",
+      "other": "1477-55-0",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 14433-76-2\nIngredient CAS: 1477-55-0",
+      "key": "f1a4c7e3c3e77eb15b3fcde3eeaa7197a5d237c3188357570e10d5cb566231d2",
+      "yes": true
+    },
+    {
+      "value": "14433-76-2",
+      "other": "1477-55-0",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 14433-76-2\nProduct CAS: 1477-55-0",
+      "key": "d4246c4b4b39772579979477d71f2c721c1530311402463bb305e55747d40594",
+      "yes": false
+    },
+    {
+      "value": "14433-76-2",
+      "other": "1477-55-0",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 14433-76-2\nProduct CAS: 1477-55-0",
+      "key": "3c330721eb864e1af504b633c03e9646e2374c10f74989fc2600ac1a73c6e517",
+      "yes": false
+    },
+    {
+      "value": "14433-76-2",
+      "other": "1477-55-0",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 1477-55-0\nProduct CAS: 14433-76-2",
+      "key": "2ce78a19a9b6050ba88b21d7b4a35261dde8ba97ff3f4d6acdd213f4a64c1de6",
+      "yes": true
+    },
+    {
+      "value": "14433-76-2",
+      "other": "1477-55-0",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 1477-55-0\nProduct CAS: 14433-76-2",
+      "key": "df37d31f9ace235601d8ed3669e20edc0a4749885495ef677fd1749205d1ff65",
+      "yes": true
+    },
+    {
+      "value": "14433-76-2",
+      "other": "1477-55-0",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 1477-55-0\nIngredient CAS: 14433-76-2",
+      "key": "9a80cb6b3d50b798984a492d8f0cb1d9b604d0c63c0fe88468a4076703b1b1c8",
+      "yes": true
+    },
+    {
+      "value": "14433-76-2",
+      "other": "1477-55-0",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 1477-55-0\nIngredient CAS: 14433-76-2",
+      "key": "4d4ccbd6fde4a6efeb865775401a299780c165996df1a38a823155e4f02003cf",
+      "yes": false
+    },
+    {
+      "value": "1477-55-0",
+      "other": "14808-60-7",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 1477-55-0\nIngredient CAS: 14808-60-7",
+      "key": "d869143b5a728d8de39a31fb947c7ca4ed58df099dff27630a4e314295c20600",
+      "yes": true
+    },
+    {
+      "value": "1477-55-0",
+      "other": "14808-60-7",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 1477-55-0\nIngredient CAS: 14808-60-7",
+      "key": "ecd08adde94c73f7fd96981f039002c9e7aea421de8591b62f80ad91a5134779",
+      "yes": true
+    },
+    {
+      "value": "1477-55-0",
+      "other": "14808-60-7",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 1477-55-0\nProduct CAS: 14808-60-7",
+      "key": "800c9f40348efe715b60b2a230795855c960a2ca11e85e97c08a9941467368c3",
+      "yes": false
+    },
+    {
+      "value": "1477-55-0",
+      "other": "14808-60-7",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 1477-55-0\nProduct CAS: 14808-60-7",
+      "key": "2137e3ebb4369d58011ee17e8d2faa718cb14098cd07a1e4601cde7f7b7d72c1",
+      "yes": false
+    },
+    {
+      "value": "1477-55-0",
+      "other": "14808-60-7",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 14808-60-7\nProduct CAS: 1477-55-0",
+      "key": "5be30700437858a0f2e917c45f33c8b4f6fcdd5609940d67532c0ce8a1e59846",
+      "yes": true
+    },
+    {
+      "value": "1477-55-0",
+      "other": "14808-60-7",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 14808-60-7\nProduct CAS: 1477-55-0",
+      "key": "048f8be2f6c2fffdcc9dc09f72d8e4c09f059ae879c298e40653e654448d9144",
+      "yes": true
+    },
+    {
+      "value": "1477-55-0",
+      "other": "14808-60-7",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 14808-60-7\nIngredient CAS: 1477-55-0",
+      "key": "e57dc0d9470d7ebf124fa271f44593f7329609cb53554df72b3b1c58eee3941a",
+      "yes": true
+    },
+    {
+      "value": "1477-55-0",
+      "other": "14808-60-7",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 14808-60-7\nIngredient CAS: 1477-55-0",
+      "key": "a6036ddde598686e6532c0bb89dccba70920d5d254bcc8dc85bbee84e33359ea",
+      "yes": false
+    },
+    {
+      "value": "14808-60-7",
+      "other": "182442-95-1",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 14808-60-7\nIngredient CAS: 182442-95-1",
+      "key": "45dd2076a809f132c426a21acf0543fd562280acb721e23762654ef5b08deb17",
+      "yes": true
+    },
+    {
+      "value": "14808-60-7",
+      "other": "182442-95-1",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 14808-60-7\nIngredient CAS: 182442-95-1",
+      "key": "69bc302f9338fabca14b28e862659a9cca4779327d34c82eb62d853035351f07",
+      "yes": true
+    },
+    {
+      "value": "14808-60-7",
+      "other": "182442-95-1",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 14808-60-7\nProduct CAS: 182442-95-1",
+      "key": "2aeb98793e268146fe1969cc89e54390971cdd14de091db601ab2934bad714f3",
+      "yes": false
+    },
+    {
+      "value": "14808-60-7",
+      "other": "182442-95-1",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 14808-60-7\nProduct CAS: 182442-95-1",
+      "key": "d9a07a29514925a47742a4ab0bdce2b03990d028c03e742ddf818b5249da7ad3",
+      "yes": false
+    },
+    {
+      "value": "14808-60-7",
+      "other": "182442-95-1",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 182442-95-1\nProduct CAS: 14808-60-7",
+      "key": "b413ac9691c661db3dc52d89acc146cf533764819b8b91b4b7f0db69bcd744f0",
+      "yes": true
+    },
+    {
+      "value": "14808-60-7",
+      "other": "182442-95-1",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 182442-95-1\nProduct CAS: 14808-60-7",
+      "key": "aa2edee391217ed56221daad0e331afa969f623d7083893a57521bc983612652",
+      "yes": true
+    },
+    {
+      "value": "14808-60-7",
+      "other": "182442-95-1",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 182442-95-1\nIngredient CAS: 14808-60-7",
+      "key": "9761718ecad61e43fafcf1d4232f7e81542f8e42127eeacde40bcf64de49dcac",
+      "yes": true
+    },
+    {
+      "value": "14808-60-7",
+      "other": "182442-95-1",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 182442-95-1\nIngredient CAS: 14808-60-7",
+      "key": "ebedd8fc3231e940b320b0e94b2a693959d7fab271ee41e33f38f48fb36acf37",
+      "yes": false
+    },
+    {
+      "value": "182442-95-1",
+      "other": "207803-51-8",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 182442-95-1\nIngredient CAS: 207803-51-8",
+      "key": "bfe47a5233e19ec94c674b1e04c58fba8f66c57f202766c67ed4daa863e6e29b",
+      "yes": true
+    },
+    {
+      "value": "182442-95-1",
+      "other": "207803-51-8",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 182442-95-1\nIngredient CAS: 207803-51-8",
+      "key": "12af2a9d26fa68f4d0865f2141f57d3f204fa7e8cba2534686f0144146b10906",
+      "yes": true
+    },
+    {
+      "value": "182442-95-1",
+      "other": "207803-51-8",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 182442-95-1\nProduct CAS: 207803-51-8",
+      "key": "a1bb72fb42d94568d233e3ff144311110e745ab8bc9c502109975b04feca9e76",
+      "yes": false
+    },
+    {
+      "value": "182442-95-1",
+      "other": "207803-51-8",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 182442-95-1\nProduct CAS: 207803-51-8",
+      "key": "91805110055370d0781a7bb20f809eaf7df1e7c3534e24d4138815d1093a7138",
+      "yes": false
+    },
+    {
+      "value": "182442-95-1",
+      "other": "207803-51-8",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 207803-51-8\nProduct CAS: 182442-95-1",
+      "key": "13b44b2226addcfab94e2c86122ba7d6b5b354bd6d9fc1275b3d9b8e06999b86",
+      "yes": true
+    },
+    {
+      "value": "182442-95-1",
+      "other": "207803-51-8",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 207803-51-8\nProduct CAS: 182442-95-1",
+      "key": "cf8a9dd94f9f67e9a0996e1c40b07fe0b58c70e8a81fdddcd3fcc496663e7fc2",
+      "yes": true
+    },
+    {
+      "value": "182442-95-1",
+      "other": "207803-51-8",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 207803-51-8\nIngredient CAS: 182442-95-1",
+      "key": "58d0b052f0ef6c0bb90887e1f4f62e024123c1bb4ca8fcfb88a332e4d201c73a",
+      "yes": true
+    },
+    {
+      "value": "182442-95-1",
+      "other": "207803-51-8",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 207803-51-8\nIngredient CAS: 182442-95-1",
+      "key": "08d434a8320013cae7a496cc752650d0555cbc7cc5b6da60c0eb1b2151f53570",
+      "yes": false
+    },
+    {
+      "value": "207803-51-8",
+      "other": "21324-40-3",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 207803-51-8\nIngredient CAS: 21324-40-3",
+      "key": "451f8a5fc81a642a46cfb21ce8aa0eb1e77da0804e1c15fe235243fbc7fcd677",
+      "yes": true
+    },
+    {
+      "value": "207803-51-8",
+      "other": "21324-40-3",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 207803-51-8\nIngredient CAS: 21324-40-3",
+      "key": "29b2b2787a99b0df77657f9f930caf2aaae68c166e86a2e979486b74850d9c83",
+      "yes": true
+    },
+    {
+      "value": "207803-51-8",
+      "other": "21324-40-3",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 207803-51-8\nProduct CAS: 21324-40-3",
+      "key": "addc72e0ac80a9fcd7908b720cdc83a1f905a6335925ee9995b137c5113ba7e6",
+      "yes": false
+    },
+    {
+      "value": "207803-51-8",
+      "other": "21324-40-3",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 207803-51-8\nProduct CAS: 21324-40-3",
+      "key": "b491cb1e36e57d9c28c13ce8640e34c3b4d3db5cd3ebf241af9a5c8ac5b8c80d",
+      "yes": false
+    },
+    {
+      "value": "207803-51-8",
+      "other": "21324-40-3",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 21324-40-3\nProduct CAS: 207803-51-8",
+      "key": "7c45a11ff791cf3f284faace1f33fec186798aa3c81c331c0d0fae7b30cf6200",
+      "yes": true
+    },
+    {
+      "value": "207803-51-8",
+      "other": "21324-40-3",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 21324-40-3\nProduct CAS: 207803-51-8",
+      "key": "345576e0c0a2fe7b6ec608191fbe50b5cfa5f3b8b891bae456735819519121f5",
+      "yes": true
+    },
+    {
+      "value": "207803-51-8",
+      "other": "21324-40-3",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 21324-40-3\nIngredient CAS: 207803-51-8",
+      "key": "80493b4cc23fbf01144669ac34b5951b849084cf28da8e5af9ac823569dcf478",
+      "yes": true
+    },
+    {
+      "value": "207803-51-8",
+      "other": "21324-40-3",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 21324-40-3\nIngredient CAS: 207803-51-8",
+      "key": "5098203225732b3b6575b100e7259feaf61b4e98b5a8c852fa9c43c651f4445a",
+      "yes": false
+    },
+    {
+      "value": "21324-40-3",
+      "other": "2156-97-0",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 21324-40-3\nIngredient CAS: 2156-97-0",
+      "key": "7fe82a182e5ad2eda6ed93a8daf58efd84dca2327cd77cd10c12897c04a05dcb",
+      "yes": true
+    },
+    {
+      "value": "21324-40-3",
+      "other": "2156-97-0",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 21324-40-3\nIngredient CAS: 2156-97-0",
+      "key": "ff95fda29eb4e553f2dbc78fbb5c567bc09cd71b1c3d365f14dc6123611d3031",
+      "yes": true
+    },
+    {
+      "value": "21324-40-3",
+      "other": "2156-97-0",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 21324-40-3\nProduct CAS: 2156-97-0",
+      "key": "da220fee1524d404432596340f20958ef6f7b61ed6e6c79ea589d5e3e96cf5f5",
+      "yes": false
+    },
+    {
+      "value": "21324-40-3",
+      "other": "2156-97-0",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 21324-40-3\nProduct CAS: 2156-97-0",
+      "key": "41452d22c69a16b8e83f70a7078916e98ce5634b34c5574a7058e544564e2e46",
+      "yes": false
+    },
+    {
+      "value": "21324-40-3",
+      "other": "2156-97-0",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 2156-97-0\nProduct CAS: 21324-40-3",
+      "key": "44e476981976a5f2917e5601ac9f5f0923f2b9afd4eb601117d74f878f75a933",
+      "yes": true
+    },
+    {
+      "value": "21324-40-3",
+      "other": "2156-97-0",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 2156-97-0\nProduct CAS: 21324-40-3",
+      "key": "a5045c389aea3b864df4ef662b3e1cab1a1bc36a5c668eb1079f18b502ddcd9b",
+      "yes": true
+    },
+    {
+      "value": "21324-40-3",
+      "other": "2156-97-0",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 2156-97-0\nIngredient CAS: 21324-40-3",
+      "key": "bc6f1685a28e22e1cd606c3fb05839e352a78ec2c8ccfcfcebf4742322dae671",
+      "yes": false
+    },
+    {
+      "value": "21324-40-3",
+      "other": "2156-97-0",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 2156-97-0\nIngredient CAS: 21324-40-3",
+      "key": "18b200d11b3974faea48a33961cbedebc9d30a46004bdc78673fec51d2b4d441",
+      "yes": false
+    },
+    {
+      "value": "2156-97-0",
+      "other": "21643-42-5",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 2156-97-0\nIngredient CAS: 21643-42-5",
+      "key": "6793792cf0f3040b040526586e3cca36da80732e8e047f143605fdc2280b6e1a",
+      "yes": true
+    },
+    {
+      "value": "2156-97-0",
+      "other": "21643-42-5",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 2156-97-0\nIngredient CAS: 21643-42-5",
+      "key": "0dc712d0a23cea5149dce09b18ff00ee7295e87e35162f64d4e8012c180b467b",
+      "yes": true
+    },
+    {
+      "value": "2156-97-0",
+      "other": "21643-42-5",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 2156-97-0\nProduct CAS: 21643-42-5",
+      "key": "65b5d35ec3a11b86641549b537efa7bc9c80398398a4900871f922263f0c760e",
+      "yes": false
+    },
+    {
+      "value": "2156-97-0",
+      "other": "21643-42-5",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 2156-97-0\nProduct CAS: 21643-42-5",
+      "key": "6fd000d679d9d7f94393e9c61508874398942e4ac3efd314e761d65872777dd7",
+      "yes": false
+    },
+    {
+      "value": "2156-97-0",
+      "other": "21643-42-5",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 21643-42-5\nProduct CAS: 2156-97-0",
+      "key": "ae82c7bcacd6f12a9891b2eab5da3bfc7968a5184e5f08b45686fa5948cefceb",
+      "yes": true
+    },
+    {
+      "value": "2156-97-0",
+      "other": "21643-42-5",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 21643-42-5\nProduct CAS: 2156-97-0",
+      "key": "3450a05e1b0e81be0f60fede86e37ca49e6b96b7fcf458f2d575f04461cb20be",
+      "yes": true
+    },
+    {
+      "value": "2156-97-0",
+      "other": "21643-42-5",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 21643-42-5\nIngredient CAS: 2156-97-0",
+      "key": "ca2b7f34f5aa593399126fc6b5a966b4c6e3e1cd046a3fa31441aa7484aa96f6",
+      "yes": true
+    },
+    {
+      "value": "2156-97-0",
+      "other": "21643-42-5",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 21643-42-5\nIngredient CAS: 2156-97-0",
+      "key": "9352bc4d4eea67636078b14667bc367093f39f5dc0a83aca6c657bc14a6a917e",
+      "yes": false
+    },
+    {
+      "value": "21643-42-5",
+      "other": "22465-48-1",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 21643-42-5\nIngredient CAS: 22465-48-1",
+      "key": "01f8da9da8f9d826cdfc544385f49342f75cda69d203e2c44ae89c07e81643cc",
+      "yes": true
+    },
+    {
+      "value": "21643-42-5",
+      "other": "22465-48-1",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 21643-42-5\nIngredient CAS: 22465-48-1",
+      "key": "76d934d61f5ee5154067c26a21f9bfc3bcf2afc67f019d9eeed8a8db0bb368e4",
+      "yes": true
+    },
+    {
+      "value": "21643-42-5",
+      "other": "22465-48-1",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 21643-42-5\nProduct CAS: 22465-48-1",
+      "key": "00ff6d265e32db294d4b6aaa1bd0f22460dd0ac927176dbe344d9dae4ce1525f",
+      "yes": false
+    },
+    {
+      "value": "21643-42-5",
+      "other": "22465-48-1",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 21643-42-5\nProduct CAS: 22465-48-1",
+      "key": "6bd63aeb32074e7be2bd8d85f0103f227438129e0e8227f9823d211f62f9fcc4",
+      "yes": false
+    },
+    {
+      "value": "21643-42-5",
+      "other": "22465-48-1",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 22465-48-1\nProduct CAS: 21643-42-5",
+      "key": "ddb8d1ac692cef0c24b93fb4f066c383cfe652c4e262a84c20cb170c6aac9cce",
+      "yes": true
+    },
+    {
+      "value": "21643-42-5",
+      "other": "22465-48-1",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 22465-48-1\nProduct CAS: 21643-42-5",
+      "key": "3d82f8cd32fbbabdfb993e537f0b50ecd37ae32c78c53b6908fee3c0c9e1b822",
+      "yes": true
+    },
+    {
+      "value": "21643-42-5",
+      "other": "22465-48-1",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 22465-48-1\nIngredient CAS: 21643-42-5",
+      "key": "d407c252db66ead1b330495a6e5820704a5fa7ab4557bb33c203441b037f9ee0",
+      "yes": true
+    },
+    {
+      "value": "21643-42-5",
+      "other": "22465-48-1",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 22465-48-1\nIngredient CAS: 21643-42-5",
+      "key": "7c19593d77d9391931818976937dec5bd9c34c85262f3949ea794c9c33a9420a",
+      "yes": false
+    },
+    {
+      "value": "22465-48-1",
+      "other": "25686-28-6",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 22465-48-1\nIngredient CAS: 25686-28-6",
+      "key": "570cb296b5e8f7b25eebc2091d69de4e7c5d8df35bde494d6cf9fd34c2e26a1b",
+      "yes": true
+    },
+    {
+      "value": "22465-48-1",
+      "other": "25686-28-6",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 22465-48-1\nIngredient CAS: 25686-28-6",
+      "key": "8cc3064ac69f8af6bf81c44aa7f4f68d9fa3c812d033bd9ab79272b146b5531a",
+      "yes": true
+    },
+    {
+      "value": "22465-48-1",
+      "other": "25686-28-6",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 22465-48-1\nProduct CAS: 25686-28-6",
+      "key": "00d9d194b44a501e485ced3b27f21e6c15db17c6cf8428222b36174dbb0bb10f",
+      "yes": false
+    },
+    {
+      "value": "22465-48-1",
+      "other": "25686-28-6",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 22465-48-1\nProduct CAS: 25686-28-6",
+      "key": "8c07081d1129332996fb924de44f7109d2fb190dd2b408d7d8f11c9f7a6574c7",
+      "yes": false
+    },
+    {
+      "value": "22465-48-1",
+      "other": "25686-28-6",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 25686-28-6\nProduct CAS: 22465-48-1",
+      "key": "10d43e579d1bb8a3fb055fcdebb8063c21d013fcc47a85fb64651fb3544a4f0e",
+      "yes": true
+    },
+    {
+      "value": "22465-48-1",
+      "other": "25686-28-6",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 25686-28-6\nProduct CAS: 22465-48-1",
+      "key": "4d7b3715e109e214cf6b8cb7fe1dd0428fce0662921227ca1b520c3535191578",
+      "yes": true
+    },
+    {
+      "value": "22465-48-1",
+      "other": "25686-28-6",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 25686-28-6\nIngredient CAS: 22465-48-1",
+      "key": "384e96926be3bf001f603045916415ecbd9ab686876b0eb41f0fa5b343fc9eb7",
+      "yes": true
+    },
+    {
+      "value": "22465-48-1",
+      "other": "25686-28-6",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 25686-28-6\nIngredient CAS: 22465-48-1",
+      "key": "b295b50f4edbabd95b3b17381530a593c56097e276e3bfafc46e8b97e97dc318",
+      "yes": false
+    },
+    {
+      "value": "25686-28-6",
+      "other": "2634-33-5",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 25686-28-6\nIngredient CAS: 2634-33-5",
+      "key": "ec9a74270cc679301ff9c0e9c22934d249dc763d0235390c61138fe15a1f6a3b",
+      "yes": true
+    },
+    {
+      "value": "25686-28-6",
+      "other": "2634-33-5",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 25686-28-6\nIngredient CAS: 2634-33-5",
+      "key": "8f78e2bbe9d6675e548095b12822c7c84d2c36a4a29b8517d92c539d5943e7f1",
+      "yes": true
+    },
+    {
+      "value": "25686-28-6",
+      "other": "2634-33-5",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 25686-28-6\nProduct CAS: 2634-33-5",
+      "key": "eba3a7a43788aaad54c1ee59cf9a958b4c7fab8850677eb3a97eb794997dc24d",
+      "yes": false
+    },
+    {
+      "value": "25686-28-6",
+      "other": "2634-33-5",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 25686-28-6\nProduct CAS: 2634-33-5",
+      "key": "760e569f01690007726f1a0da6b1cf3cbbdf11e66540b3d45f2e0617c0e1909c",
+      "yes": false
+    },
+    {
+      "value": "25686-28-6",
+      "other": "2634-33-5",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 2634-33-5\nProduct CAS: 25686-28-6",
+      "key": "d889171faef3e957c1d616daadfa3863308ee84e23d4673bb421af940b2fc9ba",
+      "yes": true
+    },
+    {
+      "value": "25686-28-6",
+      "other": "2634-33-5",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 2634-33-5\nProduct CAS: 25686-28-6",
+      "key": "66ca3d2a9c00a37074a54177de13326f32daf6d898b9ce080748557d9a3d0654",
+      "yes": true
+    },
+    {
+      "value": "25686-28-6",
+      "other": "2634-33-5",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 2634-33-5\nIngredient CAS: 25686-28-6",
+      "key": "316f15238f4b43e94421e35c8e98d4964bf0994fbcbf81ba5c794bccff060e0e",
+      "yes": true
+    },
+    {
+      "value": "25686-28-6",
+      "other": "2634-33-5",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 2634-33-5\nIngredient CAS: 25686-28-6",
+      "key": "289f499b26fa0c58600c02be3f93b3160cbcf3363d7bfb0068a5a5c2e994195c",
+      "yes": false
+    },
+    {
+      "value": "2634-33-5",
+      "other": "30007-47-7",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 2634-33-5\nIngredient CAS: 30007-47-7",
+      "key": "7123d8b2ccc2338f58dbfb4fe5fe947a647c281015240109b9a43fb2a3331c47",
+      "yes": true
+    },
+    {
+      "value": "2634-33-5",
+      "other": "30007-47-7",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 2634-33-5\nIngredient CAS: 30007-47-7",
+      "key": "6f65a020740eeeed31cd8da7bde0bc1b9cba5acffa94873969cebbc1708473f5",
+      "yes": true
+    },
+    {
+      "value": "2634-33-5",
+      "other": "30007-47-7",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 2634-33-5\nProduct CAS: 30007-47-7",
+      "key": "3fa6b4782b57fe5d4e3841b773780645243b5925d06296f8caa14f1fe3970151",
+      "yes": false
+    },
+    {
+      "value": "2634-33-5",
+      "other": "30007-47-7",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 2634-33-5\nProduct CAS: 30007-47-7",
+      "key": "4ba86727f1b5baed45c5c1dec1e9544b79a1873991a0e532053606844f9319e6",
+      "yes": false
+    },
+    {
+      "value": "2634-33-5",
+      "other": "30007-47-7",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 30007-47-7\nProduct CAS: 2634-33-5",
+      "key": "772ea367a937708684ebcd8447536a93bd83734bb3207acca8ed4396fe9282cc",
+      "yes": true
+    },
+    {
+      "value": "2634-33-5",
+      "other": "30007-47-7",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 30007-47-7\nProduct CAS: 2634-33-5",
+      "key": "745e69975877f45b11e42781c41c98719f4d7f56b80f01fc67712261ec871b0d",
+      "yes": true
+    },
+    {
+      "value": "2634-33-5",
+      "other": "30007-47-7",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 30007-47-7\nIngredient CAS: 2634-33-5",
+      "key": "4f650dbdf8966e7febcc5af35b5e1d30690959ca06432a455649fced63c290d9",
+      "yes": true
+    },
+    {
+      "value": "2634-33-5",
+      "other": "30007-47-7",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 30007-47-7\nIngredient CAS: 2634-33-5",
+      "key": "1894272d46e4024cd2c2a7249ba7807fb1306f1aa1b0f480cf88504ce6432e67",
+      "yes": false
+    },
+    {
+      "value": "30007-47-7",
+      "other": "54-64-8",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 30007-47-7\nIngredient CAS: 54-64-8",
+      "key": "ffb5bd90e59bb8b984363e128c44dd1ee053be7754cb939f0cf2e1e1fc298fbe",
+      "yes": true
+    },
+    {
+      "value": "30007-47-7",
+      "other": "54-64-8",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 30007-47-7\nIngredient CAS: 54-64-8",
+      "key": "a23eddd415b9d2c44c586e8ea9c23896f68e691a4d394ce9f9a6f6f5445a6339",
+      "yes": true
+    },
+    {
+      "value": "30007-47-7",
+      "other": "54-64-8",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 30007-47-7\nProduct CAS: 54-64-8",
+      "key": "d2d0b531d21959db14fc9fb5511714c138bd7450a54d349115cf62512806cb4f",
+      "yes": false
+    },
+    {
+      "value": "30007-47-7",
+      "other": "54-64-8",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 30007-47-7\nProduct CAS: 54-64-8",
+      "key": "b77eddd54e578f31e1591959c13d65d1ff17bb8795f7b3ffad5dd2f5f9f0781b",
+      "yes": false
+    },
+    {
+      "value": "30007-47-7",
+      "other": "54-64-8",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 54-64-8\nProduct CAS: 30007-47-7",
+      "key": "cc769ad648d4a87da721e49fa52551513de258745bdc0a2bc2c524025f733c54",
+      "yes": true
+    },
+    {
+      "value": "30007-47-7",
+      "other": "54-64-8",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 54-64-8\nProduct CAS: 30007-47-7",
+      "key": "b04c083b91d112f742b6a5e2d6b72c7cf2cdc124ee794e45397272f272a84a6e",
+      "yes": true
+    },
+    {
+      "value": "30007-47-7",
+      "other": "54-64-8",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 54-64-8\nIngredient CAS: 30007-47-7",
+      "key": "95ff39b4a74a6d5fdb98fca653e384fa0c6a9e9c1ad3e3f1bc7233ae88a52117",
+      "yes": false
+    },
+    {
+      "value": "30007-47-7",
+      "other": "54-64-8",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 54-64-8\nIngredient CAS: 30007-47-7",
+      "key": "51ca87cd5997ef7ca07f6d6aa3956fb4be94ffbc20f012bed6dcd49c0a020470",
+      "yes": false
+    },
+    {
+      "value": "54-64-8",
+      "other": "55965-84-9",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 54-64-8\nIngredient CAS: 55965-84-9",
+      "key": "1c34e1840353028619354a20deaa35df0dd31c5cc2a4e65b2455bad5381adee0",
+      "yes": true
+    },
+    {
+      "value": "54-64-8",
+      "other": "55965-84-9",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 54-64-8\nIngredient CAS: 55965-84-9",
+      "key": "48283f88e80d5a4b78439956af96b4ec92391bfeebb4f45730aa809d4bc66ce0",
+      "yes": true
+    },
+    {
+      "value": "54-64-8",
+      "other": "55965-84-9",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 54-64-8\nProduct CAS: 55965-84-9",
+      "key": "a9eef71f559c1d70c868beb69e1fcb6a3d4734a16a4bcfc275ea97900f01c757",
+      "yes": false
+    },
+    {
+      "value": "54-64-8",
+      "other": "55965-84-9",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 54-64-8\nProduct CAS: 55965-84-9",
+      "key": "86b1027db9ef38a22936e3aa2fb6e558ba92e25c0753446045f6d15d66b73603",
+      "yes": false
+    },
+    {
+      "value": "54-64-8",
+      "other": "55965-84-9",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 55965-84-9\nProduct CAS: 54-64-8",
+      "key": "0493f93755371f1d6283fd82d2f237956a6947257cd4f9f31ffd74d7e8c85aea",
+      "yes": true
+    },
+    {
+      "value": "54-64-8",
+      "other": "55965-84-9",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 55965-84-9\nProduct CAS: 54-64-8",
+      "key": "c960925e407e769b9d82dca02f07e40021ab403857a51ea4a9cf27b31f8d3bca",
+      "yes": true
+    },
+    {
+      "value": "54-64-8",
+      "other": "55965-84-9",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 55965-84-9\nIngredient CAS: 54-64-8",
+      "key": "1a3d53625712a25623c5ae1cec80f4a83f90d70f9a8ce69cd896fbc302cb9d79",
+      "yes": false
+    },
+    {
+      "value": "54-64-8",
+      "other": "55965-84-9",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 55965-84-9\nIngredient CAS: 54-64-8",
+      "key": "cc28393c13b990bfa9d21f3b9539436b91153c8a4dab5ef161226f9b3533cf46",
+      "yes": false
+    },
+    {
+      "value": "55965-84-9",
+      "other": "59675-67-1",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 55965-84-9\nIngredient CAS: 59675-67-1",
+      "key": "83b013374422f73bd6036c900f5ac142747073f675e7ca36cc43fd333dccd7a6",
+      "yes": true
+    },
+    {
+      "value": "55965-84-9",
+      "other": "59675-67-1",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 55965-84-9\nIngredient CAS: 59675-67-1",
+      "key": "7696218468cb32e3abb73cf429d7ca0dc6df44e3beeeeb1b6b7434886e26ba1f",
+      "yes": true
+    },
+    {
+      "value": "55965-84-9",
+      "other": "59675-67-1",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 55965-84-9\nProduct CAS: 59675-67-1",
+      "key": "7392c6e2244982b58a882e7111545c5bccf853ccc0e7cba52480b7c59ead20e3",
+      "yes": false
+    },
+    {
+      "value": "55965-84-9",
+      "other": "59675-67-1",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 55965-84-9\nProduct CAS: 59675-67-1",
+      "key": "10fe0326728cb3e669f71bc7b8aee53cc71e9041d53b060a76f591379a222eb6",
+      "yes": false
+    },
+    {
+      "value": "55965-84-9",
+      "other": "59675-67-1",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 59675-67-1\nProduct CAS: 55965-84-9",
+      "key": "fcb3fc672bfc4e01885f02222123b7f5263a68fdf3bc3b3ec17e7e3c66550d19",
+      "yes": true
+    },
+    {
+      "value": "55965-84-9",
+      "other": "59675-67-1",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 59675-67-1\nProduct CAS: 55965-84-9",
+      "key": "7c97f130b21ab4b2c7e8f9bd01a0907a07fd71484343df2eb29bd89fc6ae05e7",
+      "yes": true
+    },
+    {
+      "value": "55965-84-9",
+      "other": "59675-67-1",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 59675-67-1\nIngredient CAS: 55965-84-9",
+      "key": "a850107bd3060c99b8c3fe44c426bbe8b349fd4ef0b42ea055f1568a8ba95d0b",
+      "yes": true
+    },
+    {
+      "value": "55965-84-9",
+      "other": "59675-67-1",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 59675-67-1\nIngredient CAS: 55965-84-9",
+      "key": "5e3b687d8eeea281cd078d3df72e98a909691ec3b21dfa07dcfe532387ef0ddf",
+      "yes": false
+    },
+    {
+      "value": "59675-67-1",
+      "other": "623-53-0",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 59675-67-1\nIngredient CAS: 623-53-0",
+      "key": "eccacce72d4cf5567c96a9244ab51e64cdf2f989b88d4af8f36fb36dd6405c48",
+      "yes": true
+    },
+    {
+      "value": "59675-67-1",
+      "other": "623-53-0",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 59675-67-1\nIngredient CAS: 623-53-0",
+      "key": "178aa7d592f62ebe036f06f524ad7bb2d2acb76316befd2961847e0729a0622b",
+      "yes": true
+    },
+    {
+      "value": "59675-67-1",
+      "other": "623-53-0",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 59675-67-1\nProduct CAS: 623-53-0",
+      "key": "07e958fe4bead85b6922e398ed3e8dfd6ff5ad453478712f2d8b928a632d5715",
+      "yes": false
+    },
+    {
+      "value": "59675-67-1",
+      "other": "623-53-0",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 59675-67-1\nProduct CAS: 623-53-0",
+      "key": "ba06f61c56c816892f52b55222e2b32c6121880dd76c63c4cf33b29537947332",
+      "yes": false
+    },
+    {
+      "value": "59675-67-1",
+      "other": "623-53-0",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 623-53-0\nProduct CAS: 59675-67-1",
+      "key": "983ef8be6a48eb892b2779bc2db56df8980b4baf1fcb598d2efce66727bb1e3f",
+      "yes": true
+    },
+    {
+      "value": "59675-67-1",
+      "other": "623-53-0",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 623-53-0\nProduct CAS: 59675-67-1",
+      "key": "7a172cf35eb845b7e11cd290a911418719854acb18787e66af5857cca71eea5e",
+      "yes": true
+    },
+    {
+      "value": "59675-67-1",
+      "other": "623-53-0",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 623-53-0\nIngredient CAS: 59675-67-1",
+      "key": "e8b788a3f36b910ebac2b837a25ca2dd96ee1db766901d3bebeba443d75d9862",
+      "yes": true
+    },
+    {
+      "value": "59675-67-1",
+      "other": "623-53-0",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 623-53-0\nIngredient CAS: 59675-67-1",
+      "key": "fa965b87b170b121c3c24f64fe4dcd10afa25bdb0c1de2f18de155da37445905",
+      "yes": false
+    },
+    {
+      "value": "623-53-0",
+      "other": "63-74-1",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 623-53-0\nIngredient CAS: 63-74-1",
+      "key": "f7e87c993460c598178815095a57e0eae0019e77dfb78e5573ad549e79b101b0",
+      "yes": true
+    },
+    {
+      "value": "623-53-0",
+      "other": "63-74-1",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 623-53-0\nIngredient CAS: 63-74-1",
+      "key": "0ef93f8538c3e6cdc0e8c1dcc2000562112324d0a6d68186a6b2ab2bc0bdd317",
+      "yes": true
+    },
+    {
+      "value": "623-53-0",
+      "other": "63-74-1",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 623-53-0\nProduct CAS: 63-74-1",
+      "key": "9bed9508f11216f6b9040cf8569d3adc276bd3c4e1e012a015a7ac4126fe8048",
+      "yes": false
+    },
+    {
+      "value": "623-53-0",
+      "other": "63-74-1",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 623-53-0\nProduct CAS: 63-74-1",
+      "key": "a3a45d3ee461603ef00aa3d6ced1c6d339d43cde6967a60085263732580ed3f7",
+      "yes": false
+    },
+    {
+      "value": "623-53-0",
+      "other": "63-74-1",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 63-74-1\nProduct CAS: 623-53-0",
+      "key": "14d188bef51f07f4854a4277e0d993afbb06ec1fc0df2063002c832c08dc82bd",
+      "yes": true
+    },
+    {
+      "value": "623-53-0",
+      "other": "63-74-1",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 63-74-1\nProduct CAS: 623-53-0",
+      "key": "f64f46efa8cbf2f4bc1616fd0cafbf337a27daac3b693d4b04fb4bf1fcbbefb9",
+      "yes": true
+    },
+    {
+      "value": "623-53-0",
+      "other": "63-74-1",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 63-74-1\nIngredient CAS: 623-53-0",
+      "key": "03ef9a7ede5c31e7bdb630ccee0f25796b071d463910fe3251fce92da58d2aef",
+      "yes": true
+    },
+    {
+      "value": "623-53-0",
+      "other": "63-74-1",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 63-74-1\nIngredient CAS: 623-53-0",
+      "key": "2df67849628f1f08228904a8ba60f39b24a21cd101800320af1ee11c3f713b70",
+      "yes": false
+    },
+    {
+      "value": "63-74-1",
+      "other": "64742-54-7",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 63-74-1\nIngredient CAS: 64742-54-7",
+      "key": "7a2791a8e131d8b64e9326a7b37e19fc65af86ffdb660fe01c697e423af800de",
+      "yes": true
+    },
+    {
+      "value": "63-74-1",
+      "other": "64742-54-7",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 63-74-1\nIngredient CAS: 64742-54-7",
+      "key": "5e4ba2222e1ac181671f126d8c41191706b87c065eb48ca14bd3b2d950d06f4b",
+      "yes": true
+    },
+    {
+      "value": "63-74-1",
+      "other": "64742-54-7",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 63-74-1\nProduct CAS: 64742-54-7",
+      "key": "c27f5b337971431d3c49cb3bbd6a38a904e9c1be3e46f2f126807f6385ab66d8",
+      "yes": false
+    },
+    {
+      "value": "63-74-1",
+      "other": "64742-54-7",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 63-74-1\nProduct CAS: 64742-54-7",
+      "key": "9e22dfbce2585799b51017f157b09ca226b13328dc349169d93da6260ddc5aa4",
+      "yes": false
+    },
+    {
+      "value": "63-74-1",
+      "other": "64742-54-7",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 64742-54-7\nProduct CAS: 63-74-1",
+      "key": "947d967b9d5c92511eff1ab943519836048e1890b9ab928893ae6b6a3920d4f8",
+      "yes": true
+    },
+    {
+      "value": "63-74-1",
+      "other": "64742-54-7",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 64742-54-7\nProduct CAS: 63-74-1",
+      "key": "4d8424a70d9da0c5af4b675c9b6cb8ef0b70e607e517a0ed6d13f461e6591860",
+      "yes": true
+    },
+    {
+      "value": "63-74-1",
+      "other": "64742-54-7",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 64742-54-7\nIngredient CAS: 63-74-1",
+      "key": "f31b901ecee283406721f5336e5a3c83e374cfc82685d4dbb13b373988634f23",
+      "yes": false
+    },
+    {
+      "value": "63-74-1",
+      "other": "64742-54-7",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 64742-54-7\nIngredient CAS: 63-74-1",
+      "key": "a53f409de377257c20ee89f9fe8d5add500b0292ce4a3b08f393509b8ab520f0",
+      "yes": false
+    },
+    {
+      "value": "64742-54-7",
+      "other": "68424-09-9",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 64742-54-7\nIngredient CAS: 68424-09-9",
+      "key": "b8985367ebe1155cbfbd978ddaf2a46d208535250173abd5d394f6d7e8a0de23",
+      "yes": true
+    },
+    {
+      "value": "64742-54-7",
+      "other": "68424-09-9",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 64742-54-7\nIngredient CAS: 68424-09-9",
+      "key": "449dac677a57708a8d3b77fcfd348b50d137f74496345860920c4db60580e4e0",
+      "yes": true
+    },
+    {
+      "value": "64742-54-7",
+      "other": "68424-09-9",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 64742-54-7\nProduct CAS: 68424-09-9",
+      "key": "9f8e24fa5c7ec5087be04ac71eec7853a887d5e0058ce1d898a57a36e4593812",
+      "yes": false
+    },
+    {
+      "value": "64742-54-7",
+      "other": "68424-09-9",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 64742-54-7\nProduct CAS: 68424-09-9",
+      "key": "dc7e5c3526dede51f8e88480dd8121a6b7c43fabe5e8bfef6a13dd3498719788",
+      "yes": false
+    },
+    {
+      "value": "64742-54-7",
+      "other": "68424-09-9",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 68424-09-9\nProduct CAS: 64742-54-7",
+      "key": "99d504f10e7d81ce3bd0e23b9aff58ef508676f8f0b86435cff144f78ef45b74",
+      "yes": true
+    },
+    {
+      "value": "64742-54-7",
+      "other": "68424-09-9",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 68424-09-9\nProduct CAS: 64742-54-7",
+      "key": "eadd8438ed5fd99d1cc60eba2d841455800f8be226b0c5dedfd823d83e8dd65d",
+      "yes": true
+    },
+    {
+      "value": "64742-54-7",
+      "other": "68424-09-9",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 68424-09-9\nIngredient CAS: 64742-54-7",
+      "key": "6091d26dccaabb9083193d8d5a57a12cc4e076c728b7bafd57273d01f10fdfae",
+      "yes": true
+    },
+    {
+      "value": "64742-54-7",
+      "other": "68424-09-9",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 68424-09-9\nIngredient CAS: 64742-54-7",
+      "key": "bb414b493b699a7c07a504f245a955e8ab634746836378663ace313fbd45ac33",
+      "yes": false
+    },
+    {
+      "value": "68424-09-9",
+      "other": "71701-12-7",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 68424-09-9\nIngredient CAS: 71701-12-7",
+      "key": "05fa45733075aa5564c6acc51e0ce58b0456e401e3498d3bef25ae838f8f8cc8",
+      "yes": true
+    },
+    {
+      "value": "68424-09-9",
+      "other": "71701-12-7",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 68424-09-9\nIngredient CAS: 71701-12-7",
+      "key": "1df4725fb0a2840b251e0696010484ab2042019dfd27e06f8c7afcb4cbd4adde",
+      "yes": true
+    },
+    {
+      "value": "68424-09-9",
+      "other": "71701-12-7",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 68424-09-9\nProduct CAS: 71701-12-7",
+      "key": "e78619a9f6ca4fce006714b57d6f5c67c6c6271ae9a508e91a4e8a4b9a76ca0c",
+      "yes": false
+    },
+    {
+      "value": "68424-09-9",
+      "other": "71701-12-7",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 68424-09-9\nProduct CAS: 71701-12-7",
+      "key": "65157b6e8b24e13f9265ce1cf0c46af234ec3e366708290bae94115a892ac53e",
+      "yes": false
+    },
+    {
+      "value": "68424-09-9",
+      "other": "71701-12-7",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 71701-12-7\nProduct CAS: 68424-09-9",
+      "key": "4755a4837586bb828141fd38c9a3419b882d8674e21dd723e0354ba5ff82f907",
+      "yes": true
+    },
+    {
+      "value": "68424-09-9",
+      "other": "71701-12-7",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 71701-12-7\nProduct CAS: 68424-09-9",
+      "key": "fb467535d1117f613c76447d409506505a74567de7bd27b5283f6f9a85dac42d",
+      "yes": true
+    },
+    {
+      "value": "68424-09-9",
+      "other": "71701-12-7",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 71701-12-7\nIngredient CAS: 68424-09-9",
+      "key": "553743e4662c60eb8ccea239a6d5b7ec8baf62559a6effbcf5eda597690a4d7f",
+      "yes": true
+    },
+    {
+      "value": "68424-09-9",
+      "other": "71701-12-7",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 71701-12-7\nIngredient CAS: 68424-09-9",
+      "key": "68403d47392a0ef1275dfd6fea9228e3e04f3900edd89419b844de912c5eb33b",
+      "yes": false
+    },
+    {
+      "value": "71701-12-7",
+      "other": "71839-90-2",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 71701-12-7\nIngredient CAS: 71839-90-2",
+      "key": "f371c5221d72b8d720e8e4f353215cff65fd3fa246f9850f42db4362e8ee6c2d",
+      "yes": true
+    },
+    {
+      "value": "71701-12-7",
+      "other": "71839-90-2",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 71701-12-7\nIngredient CAS: 71839-90-2",
+      "key": "69d0ca05f48644999c8842717c935dfc95d82a7c4c956b3f6fce2cd76ee9fb37",
+      "yes": true
+    },
+    {
+      "value": "71701-12-7",
+      "other": "71839-90-2",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 71701-12-7\nProduct CAS: 71839-90-2",
+      "key": "b4561f4a322a02f2024e53fcb0b091575508bc029b230342bce1dfa7cc9e3770",
+      "yes": false
+    },
+    {
+      "value": "71701-12-7",
+      "other": "71839-90-2",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 71701-12-7\nProduct CAS: 71839-90-2",
+      "key": "c31bd32023aff31a0f6809bbbb2febd1a6be3924916ee2f0b4ab031bf5ff90ba",
+      "yes": false
+    },
+    {
+      "value": "71701-12-7",
+      "other": "71839-90-2",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 71839-90-2\nProduct CAS: 71701-12-7",
+      "key": "60b5399d5b7a8ffac1d99345b1a49264b1abdc690378d1d050d9b5c12f2b1d0e",
+      "yes": true
+    },
+    {
+      "value": "71701-12-7",
+      "other": "71839-90-2",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 71839-90-2\nProduct CAS: 71701-12-7",
+      "key": "9c49f2b638c5357ea645cdf4bd7ba43abb432cdba424557310a3349d8a0834f1",
+      "yes": true
+    },
+    {
+      "value": "71701-12-7",
+      "other": "71839-90-2",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 71839-90-2\nIngredient CAS: 71701-12-7",
+      "key": "7dbedc274f9f7f81fa1b2aa8bb1978a6cace4e0c3fad639a70dde2525b308541",
+      "yes": true
+    },
+    {
+      "value": "71701-12-7",
+      "other": "71839-90-2",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 71839-90-2\nIngredient CAS: 71701-12-7",
+      "key": "f3cf4ad22ffbac8795e84b922e81af356cce48683b9ed29e450fc691da9d312a",
+      "yes": false
+    },
+    {
+      "value": "71839-90-2",
+      "other": "7429-90-5",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 71839-90-2\nIngredient CAS: 7429-90-5",
+      "key": "d1175d0e5ba0c75bb1b76ac44b2d475e2fb4e5baf3dafc2cd07a8a9a24577505",
+      "yes": true
+    },
+    {
+      "value": "71839-90-2",
+      "other": "7429-90-5",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 71839-90-2\nIngredient CAS: 7429-90-5",
+      "key": "1bc2950e7af9e3cf8abf6a7f9a95489328e3775fe5b25831f1036f4e18f4a380",
+      "yes": true
+    },
+    {
+      "value": "71839-90-2",
+      "other": "7429-90-5",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 71839-90-2\nProduct CAS: 7429-90-5",
+      "key": "3105edd4ab30f1ee95e4ccbf3f58a4279ca99f06f6f66505fcbd86c341134ad1",
+      "yes": false
+    },
+    {
+      "value": "71839-90-2",
+      "other": "7429-90-5",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 71839-90-2\nProduct CAS: 7429-90-5",
+      "key": "0b94485a1c3f747d7fb311a2254f06df371f5442cf7244d0921bd0cfdb6271d2",
+      "yes": false
+    },
+    {
+      "value": "71839-90-2",
+      "other": "7429-90-5",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7429-90-5\nProduct CAS: 71839-90-2",
+      "key": "304555d8774daaad4836a40ca1a4752ab5e1eb91200851baaedded9a3b173905",
+      "yes": true
+    },
+    {
+      "value": "71839-90-2",
+      "other": "7429-90-5",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7429-90-5\nProduct CAS: 71839-90-2",
+      "key": "94e25b49faf5b3874012fe8db8e5d3fbf412d20cd7b8898927bca373a89f77c3",
+      "yes": true
+    },
+    {
+      "value": "71839-90-2",
+      "other": "7429-90-5",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 7429-90-5\nIngredient CAS: 71839-90-2",
+      "key": "593893fb1fb78e7b151e11e39d1df5cff09ebb79988ba6b4b5f766b3b926a046",
+      "yes": false
+    },
+    {
+      "value": "71839-90-2",
+      "other": "7429-90-5",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 7429-90-5\nIngredient CAS: 71839-90-2",
+      "key": "ed39cedcd62297bd05c8ab24055f2f08c6a513d92b6d3bc36ff6d402496bd124",
+      "yes": false
+    },
+    {
+      "value": "7429-90-5",
+      "other": "7439-89-6",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 7429-90-5\nIngredient CAS: 7439-89-6",
+      "key": "74f31634bbebcc0d3fa891217b4b0ffb99f1e8b9883ef064699e46bacdb1a7cd",
+      "yes": true
+    },
+    {
+      "value": "7429-90-5",
+      "other": "7439-89-6",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 7429-90-5\nIngredient CAS: 7439-89-6",
+      "key": "129d996f23a5bbd82d633047b6e523cd7fe70932c482a11a97996194338f440b",
+      "yes": true
+    },
+    {
+      "value": "7429-90-5",
+      "other": "7439-89-6",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7429-90-5\nProduct CAS: 7439-89-6",
+      "key": "b228d7d35ff94411bfea6c2dae83ef7f9aeac3aa7491ef4bd235b7cf79712789",
+      "yes": false
+    },
+    {
+      "value": "7429-90-5",
+      "other": "7439-89-6",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7429-90-5\nProduct CAS: 7439-89-6",
+      "key": "8fbe9d8fe3b33d79297fa0c125d3da8eb689fd09216fb6c0b350fe5d6d3ccbbd",
+      "yes": false
+    },
+    {
+      "value": "7429-90-5",
+      "other": "7439-89-6",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7439-89-6\nProduct CAS: 7429-90-5",
+      "key": "1e3f94dc9bd7e0e611bad152a79912e05c2c47442c029d03d9b91c6092eb0909",
+      "yes": true
+    },
+    {
+      "value": "7429-90-5",
+      "other": "7439-89-6",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7439-89-6\nProduct CAS: 7429-90-5",
+      "key": "c697b5789e5b54a227c60ab612aa9369d55e43ff035d73d3ad74c6f3244f2062",
+      "yes": true
+    },
+    {
+      "value": "7429-90-5",
+      "other": "7439-89-6",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 7439-89-6\nIngredient CAS: 7429-90-5",
+      "key": "694293bc11f7bce696ac6a6471ad682e8a472bbc7e41b1ac7050ff33a72aa1d3",
+      "yes": true
+    },
+    {
+      "value": "7429-90-5",
+      "other": "7439-89-6",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 7439-89-6\nIngredient CAS: 7429-90-5",
+      "key": "a3258662d2658c0db73a2aac380c944bf4f017c0619d6b725148e658fcc999aa",
+      "yes": false
+    },
+    {
+      "value": "7439-89-6",
+      "other": "7440-37-1",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 7439-89-6\nIngredient CAS: 7440-37-1",
+      "key": "7f54199c29386c93d1da9d8e828578f97f38ba93f0abbbee3f79f5a305bfc13d",
+      "yes": true
+    },
+    {
+      "value": "7439-89-6",
+      "other": "7440-37-1",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 7439-89-6\nIngredient CAS: 7440-37-1",
+      "key": "5955a3cfb502e392cf843f5b00b668a66115cecb6e2ced51eb38f822536733bb",
+      "yes": true
+    },
+    {
+      "value": "7439-89-6",
+      "other": "7440-37-1",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7439-89-6\nProduct CAS: 7440-37-1",
+      "key": "c9c95451f9a66943eefee5a5b86c1a415ab636317db9a4f622af6c221700cb8f",
+      "yes": false
+    },
+    {
+      "value": "7439-89-6",
+      "other": "7440-37-1",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7439-89-6\nProduct CAS: 7440-37-1",
+      "key": "6e0bb54997471eb5547b2635706a2eb4b7e78022c78e334206c13c685a8b4fe5",
+      "yes": false
+    },
+    {
+      "value": "7439-89-6",
+      "other": "7440-37-1",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7440-37-1\nProduct CAS: 7439-89-6",
+      "key": "d8172bc6f69678ece5599f81cf2bec76e2e07f9fbb08211583dc6ce6ff4a6829",
+      "yes": true
+    },
+    {
+      "value": "7439-89-6",
+      "other": "7440-37-1",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7440-37-1\nProduct CAS: 7439-89-6",
+      "key": "22d1ec17a32bd498fa4e12a6b8ddf62bb46b5685c0f6dbbe22aac54072b86d01",
+      "yes": true
+    },
+    {
+      "value": "7439-89-6",
+      "other": "7440-37-1",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 7440-37-1\nIngredient CAS: 7439-89-6",
+      "key": "d58f4f35a413832e2fd1053113d702c8129d2e63a438a5f4562d342c351314e0",
+      "yes": false
+    },
+    {
+      "value": "7439-89-6",
+      "other": "7440-37-1",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 7440-37-1\nIngredient CAS: 7439-89-6",
+      "key": "43d7629e68537221f662351e8040c4abbb0c1e3c984060f0b6ffab339381db97",
+      "yes": false
+    },
+    {
+      "value": "7440-37-1",
+      "other": "7440-44-0",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 7440-37-1\nIngredient CAS: 7440-44-0",
+      "key": "8a29faa812c1ed2b43a0b73977f69381b44ae6b3c6cd8effde884e39bc62497b",
+      "yes": true
+    },
+    {
+      "value": "7440-37-1",
+      "other": "7440-44-0",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 7440-37-1\nIngredient CAS: 7440-44-0",
+      "key": "7e23da775f7e98f99357e0327b93e39540f26be794041c99d38b349dac4d7791",
+      "yes": true
+    },
+    {
+      "value": "7440-37-1",
+      "other": "7440-44-0",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7440-37-1\nProduct CAS: 7440-44-0",
+      "key": "844b86e792d64164ccdc638226ca14c9fafb07ab5e47a9417c6ae632b0ca4602",
+      "yes": false
+    },
+    {
+      "value": "7440-37-1",
+      "other": "7440-44-0",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7440-37-1\nProduct CAS: 7440-44-0",
+      "key": "783214eebcb1868b44175cb3d77033273cb33ff0646b8af6173f8bf65a97c540",
+      "yes": false
+    },
+    {
+      "value": "7440-37-1",
+      "other": "7440-44-0",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7440-44-0\nProduct CAS: 7440-37-1",
+      "key": "2036ba05706c78f3b31f853645212ba9debd392571fc8b6276a3fd994eb9c35f",
+      "yes": true
+    },
+    {
+      "value": "7440-37-1",
+      "other": "7440-44-0",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7440-44-0\nProduct CAS: 7440-37-1",
+      "key": "3af897da9fb308b1008accb37e63b159b052b494cbecd00ea5ce6524f26c3e5a",
+      "yes": true
+    },
+    {
+      "value": "7440-37-1",
+      "other": "7440-44-0",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 7440-44-0\nIngredient CAS: 7440-37-1",
+      "key": "270b13d2ff5174f52bdb4e705ef791fc1bb092bbf4701e612479a44545df4c01",
+      "yes": true
+    },
+    {
+      "value": "7440-37-1",
+      "other": "7440-44-0",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 7440-44-0\nIngredient CAS: 7440-37-1",
+      "key": "bb3ff93d2e2672579483433f5d1049effd104450b92b554dfa6ab2fb0c9d249f",
+      "yes": false
+    },
+    {
+      "value": "7440-44-0",
+      "other": "7440-47-3",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 7440-44-0\nIngredient CAS: 7440-47-3",
+      "key": "ea769378849c4c2f54ff5272d101329d595bdd28d0310b48937d1c155815b5da",
+      "yes": true
+    },
+    {
+      "value": "7440-44-0",
+      "other": "7440-47-3",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 7440-44-0\nIngredient CAS: 7440-47-3",
+      "key": "31ca307d2688610544d6c97caedf2a48e83a552d345c8ef4ae4c98ec9f3449a0",
+      "yes": true
+    },
+    {
+      "value": "7440-44-0",
+      "other": "7440-47-3",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7440-44-0\nProduct CAS: 7440-47-3",
+      "key": "347db4130df79d056d81c11774343399c2dc8c1724c7d46d6c12f7970fbed4ef",
+      "yes": false
+    },
+    {
+      "value": "7440-44-0",
+      "other": "7440-47-3",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7440-44-0\nProduct CAS: 7440-47-3",
+      "key": "6398a1f58de9f7ffbbc4f60c011115aad667b33a2e696ef0b0d570599b075d80",
+      "yes": false
+    },
+    {
+      "value": "7440-44-0",
+      "other": "7440-47-3",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7440-47-3\nProduct CAS: 7440-44-0",
+      "key": "050f4704026ef96e6b9f6ed058bc4ddd9c0ea359a3fec90a7c527532390779e5",
+      "yes": true
+    },
+    {
+      "value": "7440-44-0",
+      "other": "7440-47-3",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7440-47-3\nProduct CAS: 7440-44-0",
+      "key": "9e6269c79626a90dd806b5ef69d59dd2344237420706acc382d8c8eb498b48a9",
+      "yes": true
+    },
+    {
+      "value": "7440-44-0",
+      "other": "7440-47-3",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 7440-47-3\nIngredient CAS: 7440-44-0",
+      "key": "6023d86973625eda70e74df39af5e671c63c4a1fadd3bc0d8bdfd51b36c3533d",
+      "yes": true
+    },
+    {
+      "value": "7440-44-0",
+      "other": "7440-47-3",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 7440-47-3\nIngredient CAS: 7440-44-0",
+      "key": "c807578c2e93acdca9ba2635b8ae8d62599f082ee9e21b572331af32e74d0fc4",
+      "yes": false
+    },
+    {
+      "value": "7440-47-3",
+      "other": "7440-50-8",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 7440-47-3\nIngredient CAS: 7440-50-8",
+      "key": "2eb142c6613ead668b0d0c31a5ac7b7e0c16644cadf41519589d50d001544201",
+      "yes": true
+    },
+    {
+      "value": "7440-47-3",
+      "other": "7440-50-8",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 7440-47-3\nIngredient CAS: 7440-50-8",
+      "key": "fa9bc5712dbf750051d2675d4cb2e1d7da334782f9e9aba11a8509873fab4565",
+      "yes": true
+    },
+    {
+      "value": "7440-47-3",
+      "other": "7440-50-8",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7440-47-3\nProduct CAS: 7440-50-8",
+      "key": "6dc71af2a81771a56dbb7a19c727ea0dd8ad456264ed99f10c0120cbbc8e18dc",
+      "yes": false
+    },
+    {
+      "value": "7440-47-3",
+      "other": "7440-50-8",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7440-47-3\nProduct CAS: 7440-50-8",
+      "key": "5005e2bfc4d9397372522447963174e1221b246d1c0f4917c74883906e344d23",
+      "yes": false
+    },
+    {
+      "value": "7440-47-3",
+      "other": "7440-50-8",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7440-50-8\nProduct CAS: 7440-47-3",
+      "key": "ecb71e3997e0a28d98f2ed9aee9bc841af5e541539d10221b7334b7cd86ed23c",
+      "yes": true
+    },
+    {
+      "value": "7440-47-3",
+      "other": "7440-50-8",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7440-50-8\nProduct CAS: 7440-47-3",
+      "key": "afc69bb91c03c62df3a9500571f1ef8c6856972ae0c81b62f19649b35792fc5c",
+      "yes": true
+    },
+    {
+      "value": "7440-47-3",
+      "other": "7440-50-8",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 7440-50-8\nIngredient CAS: 7440-47-3",
+      "key": "948517175b46589521193344d36be3e73084f7de8dea23d74e9c3fde7557f0cc",
+      "yes": true
+    },
+    {
+      "value": "7440-47-3",
+      "other": "7440-50-8",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 7440-50-8\nIngredient CAS: 7440-47-3",
+      "key": "44c8273981d2b152dc4355daacd34f80070cf0dbf7884755081bb7e970465e4d",
+      "yes": false
+    },
+    {
+      "value": "7440-50-8",
+      "other": "74421-71-9",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 7440-50-8\nIngredient CAS: 74421-71-9",
+      "key": "2bec8536a7365afa1b6cd8d1cebb87fec2a5376796d833eeffd3a009bdf0b262",
+      "yes": true
+    },
+    {
+      "value": "7440-50-8",
+      "other": "74421-71-9",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 7440-50-8\nIngredient CAS: 74421-71-9",
+      "key": "f1ddeff3d7917ffb34e84cd1e304b3d7f315d4ad5bf070716ac31d57cf5d64cc",
+      "yes": true
+    },
+    {
+      "value": "7440-50-8",
+      "other": "74421-71-9",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7440-50-8\nProduct CAS: 74421-71-9",
+      "key": "c1b47f4cdb93df17ad450f42af53ac329c403c7dabf2054c1677fa2656fd9c9f",
+      "yes": false
+    },
+    {
+      "value": "7440-50-8",
+      "other": "74421-71-9",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7440-50-8\nProduct CAS: 74421-71-9",
+      "key": "0bb9ae5866d7dea8abe8b5a66b7e8ee420a91e05944a91ae205d487155eed2de",
+      "yes": false
+    },
+    {
+      "value": "7440-50-8",
+      "other": "74421-71-9",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 74421-71-9\nProduct CAS: 7440-50-8",
+      "key": "b82e452331de631459f96dd37427aaaefd108e9165eceb50ae155056f8236ea4",
+      "yes": true
+    },
+    {
+      "value": "7440-50-8",
+      "other": "74421-71-9",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 74421-71-9\nProduct CAS: 7440-50-8",
+      "key": "c7978f0167fc18315f836363ec157e3b929e844539fd779ca86eb66c3c6d511d",
+      "yes": true
+    },
+    {
+      "value": "7440-50-8",
+      "other": "74421-71-9",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 74421-71-9\nIngredient CAS: 7440-50-8",
+      "key": "b232e36692791cd8641e0c979059dd292ea93baeb8626c4b1ce650c80cbda5a7",
+      "yes": true
+    },
+    {
+      "value": "7440-50-8",
+      "other": "74421-71-9",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 74421-71-9\nIngredient CAS: 7440-50-8",
+      "key": "2bb23e77ae30d44ff6d759afe55440a4d21fbee7aa8d2e1985e64c810ddfb04b",
+      "yes": false
+    },
+    {
+      "value": "74421-71-9",
+      "other": "7631-86-9",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 74421-71-9\nIngredient CAS: 7631-86-9",
+      "key": "68d0f01909fc04f6007d4055f9b3ee9769116e04ab84dca0668673b2dd16a57e",
+      "yes": true
+    },
+    {
+      "value": "74421-71-9",
+      "other": "7631-86-9",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 74421-71-9\nIngredient CAS: 7631-86-9",
+      "key": "cd89981307bc13897577851cc8959628dc0efed1762ebd8ab5da1de700ec7ab4",
+      "yes": true
+    },
+    {
+      "value": "74421-71-9",
+      "other": "7631-86-9",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 74421-71-9\nProduct CAS: 7631-86-9",
+      "key": "cac8911ef0badefb074fe3b934579e851388a2e7f5008c0d384741237ef1a2b6",
+      "yes": false
+    },
+    {
+      "value": "74421-71-9",
+      "other": "7631-86-9",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 74421-71-9\nProduct CAS: 7631-86-9",
+      "key": "2fb301174b24544083d5c8c31fbdc828ef739671be3d52f54822e9cca741b9f5",
+      "yes": false
+    },
+    {
+      "value": "74421-71-9",
+      "other": "7631-86-9",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7631-86-9\nProduct CAS: 74421-71-9",
+      "key": "f9f34f23d145fc591766c0db2262a7b78958da22287e19853d9107c4b006de5c",
+      "yes": true
+    },
+    {
+      "value": "74421-71-9",
+      "other": "7631-86-9",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7631-86-9\nProduct CAS: 74421-71-9",
+      "key": "4349e44b8615ce82f6923c94729d06b7265e99ed608bb498e1d9824666eb1583",
+      "yes": true
+    },
+    {
+      "value": "74421-71-9",
+      "other": "7631-86-9",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 7631-86-9\nIngredient CAS: 74421-71-9",
+      "key": "71510ce8a96dfa30a5561e188a97c0f763deafddf6f031fdb40bc8c1fe8075f9",
+      "yes": false
+    },
+    {
+      "value": "74421-71-9",
+      "other": "7631-86-9",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 7631-86-9\nIngredient CAS: 74421-71-9",
+      "key": "f31adf8e45c1f99faf2b5cf7673125e982711e10dbf029fe41356056e76001eb",
+      "yes": false
+    },
+    {
+      "value": "7631-86-9",
+      "other": "7631-89-9",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 7631-86-9\nIngredient CAS: 7631-89-9",
+      "key": "b28fdf3e28e22ab299b950f2bd0697ce1ffda13927aa506bdec0534359aa7254",
+      "yes": true
+    },
+    {
+      "value": "7631-86-9",
+      "other": "7631-89-9",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 7631-86-9\nIngredient CAS: 7631-89-9",
+      "key": "b4009752244feaf785b9f08d18f5bec13a1ae02d9407c77addc739f15deb96e1",
+      "yes": true
+    },
+    {
+      "value": "7631-86-9",
+      "other": "7631-89-9",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7631-86-9\nProduct CAS: 7631-89-9",
+      "key": "1837dcd16027a36248b2032472eb8f299bcbd8e7c827b149dfe552961e8158dc",
+      "yes": false
+    },
+    {
+      "value": "7631-86-9",
+      "other": "7631-89-9",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7631-86-9\nProduct CAS: 7631-89-9",
+      "key": "1e8364a4e1f839c61e4ca35e1798d8921cd1b562140c85c6aef50d408ec13b4a",
+      "yes": false
+    },
+    {
+      "value": "7631-86-9",
+      "other": "7631-89-9",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7631-89-9\nProduct CAS: 7631-86-9",
+      "key": "fd90e65e5750d9f4c0cd7c43b372e292776609f20fc922f056bd0214b83c8a57",
+      "yes": true
+    },
+    {
+      "value": "7631-86-9",
+      "other": "7631-89-9",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7631-89-9\nProduct CAS: 7631-86-9",
+      "key": "5de86bc0ae07783a2044bcf15e800ec6c18f653aba2cf4fe17644a6eeee121b8",
+      "yes": true
+    },
+    {
+      "value": "7631-86-9",
+      "other": "7631-89-9",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 7631-89-9\nIngredient CAS: 7631-86-9",
+      "key": "e6d9154c046bc4c9c1d6769daa81144a479534fa3b488d8e4c615bf0ee0dd372",
+      "yes": false
+    },
+    {
+      "value": "7631-86-9",
+      "other": "7631-89-9",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 7631-89-9\nIngredient CAS: 7631-86-9",
+      "key": "3a26292eb3930d71df2d6cb1f869ae336fb2d3d0fbed0750a02f9036157c17fb",
+      "yes": false
+    },
+    {
+      "value": "7631-89-9",
+      "other": "7647-14-5",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 7631-89-9\nIngredient CAS: 7647-14-5",
+      "key": "3714c9ee1812738a6b75fcda8544a231a9088062d694dd124384dcc3a54212d3",
+      "yes": true
+    },
+    {
+      "value": "7631-89-9",
+      "other": "7647-14-5",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 7631-89-9\nIngredient CAS: 7647-14-5",
+      "key": "4f223a59ede8ea02b74dbaf63d79df453acbd76d1159541253833e30e5d5d627",
+      "yes": true
+    },
+    {
+      "value": "7631-89-9",
+      "other": "7647-14-5",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7631-89-9\nProduct CAS: 7647-14-5",
+      "key": "9c69e887ed4642e7552715cb063ff5902f4f8cf0b89c8d8b67e0c9fc12607eb0",
+      "yes": false
+    },
+    {
+      "value": "7631-89-9",
+      "other": "7647-14-5",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7631-89-9\nProduct CAS: 7647-14-5",
+      "key": "6229a651e503d08eeddc7662fccd06946cce460380ad99df8bcf74783a480d1e",
+      "yes": false
+    },
+    {
+      "value": "7631-89-9",
+      "other": "7647-14-5",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7647-14-5\nProduct CAS: 7631-89-9",
+      "key": "d1082a06a40b5e322752d8eca829267e20c3b94efe1951517b7d85acc006a762",
+      "yes": true
+    },
+    {
+      "value": "7631-89-9",
+      "other": "7647-14-5",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7647-14-5\nProduct CAS: 7631-89-9",
+      "key": "f13e8f577c181a1888adf3e4ea194d17bff84803f2891dc5ff082e51645a72fb",
+      "yes": true
+    },
+    {
+      "value": "7631-89-9",
+      "other": "7647-14-5",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 7647-14-5\nIngredient CAS: 7631-89-9",
+      "key": "822063acb34e38c20fe1feeccb9072d85f4d0e92af3ca42abbad5259f1c90d12",
+      "yes": false
+    },
+    {
+      "value": "7631-89-9",
+      "other": "7647-14-5",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 7647-14-5\nIngredient CAS: 7631-89-9",
+      "key": "17a50993503539b0e755546a8546f51c91f8016cd37f8520ef3fccc3db0cf9a2",
+      "yes": false
+    },
+    {
+      "value": "7647-14-5",
+      "other": "7664-38-2",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 7647-14-5\nIngredient CAS: 7664-38-2",
+      "key": "3d94d4896375d6ba25ba39f85723d58bd9e1530181358b6c501c97cfbfd24124",
+      "yes": true
+    },
+    {
+      "value": "7647-14-5",
+      "other": "7664-38-2",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 7647-14-5\nIngredient CAS: 7664-38-2",
+      "key": "20b9d417758a0c554246726287883bb886a20afd849dc1c39031d362682a9330",
+      "yes": true
+    },
+    {
+      "value": "7647-14-5",
+      "other": "7664-38-2",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7647-14-5\nProduct CAS: 7664-38-2",
+      "key": "f433fffc890118055f7c94dbb7069619e1f8cc7a46b9cf8539045b27d8c9b65b",
+      "yes": false
+    },
+    {
+      "value": "7647-14-5",
+      "other": "7664-38-2",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7647-14-5\nProduct CAS: 7664-38-2",
+      "key": "791496b17edc87de653b928f8aac193ca12556a22540047b38774b53134ccb3c",
+      "yes": false
+    },
+    {
+      "value": "7647-14-5",
+      "other": "7664-38-2",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7664-38-2\nProduct CAS: 7647-14-5",
+      "key": "b5d8c63b9bbbcf638acd37373ce1be991edcf0bebba827cd9c087f4711733160",
+      "yes": true
+    },
+    {
+      "value": "7647-14-5",
+      "other": "7664-38-2",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7664-38-2\nProduct CAS: 7647-14-5",
+      "key": "1f2704fe13cc887030fff2c5dac0fcd13f52f5fc4e95b4bb005a07418a5c8e31",
+      "yes": true
+    },
+    {
+      "value": "7647-14-5",
+      "other": "7664-38-2",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 7664-38-2\nIngredient CAS: 7647-14-5",
+      "key": "ead3a7875b1b00e8a718879a14000660cf4217f3df3c37691b6366b9180ce7dd",
+      "yes": true
+    },
+    {
+      "value": "7647-14-5",
+      "other": "7664-38-2",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 7664-38-2\nIngredient CAS: 7647-14-5",
+      "key": "0408f077c1fdd6807f22abf0c487c6bce6211b66c7ebe802924ebce69072d1ee",
+      "yes": false
+    },
+    {
+      "value": "7664-38-2",
+      "other": "7782-42-5",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 7664-38-2\nIngredient CAS: 7782-42-5",
+      "key": "0f9f08f325ba550ff765f86a8ef40ea43ba6ac7bf23a7d91d0a47531c234213b",
+      "yes": true
+    },
+    {
+      "value": "7664-38-2",
+      "other": "7782-42-5",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 7664-38-2\nIngredient CAS: 7782-42-5",
+      "key": "b4d25b65b41403e62f2a0bbe46a35c7cfc250b4d11bb5f75772af7cc9ba2163b",
+      "yes": true
+    },
+    {
+      "value": "7664-38-2",
+      "other": "7782-42-5",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7664-38-2\nProduct CAS: 7782-42-5",
+      "key": "cb29b8bde77e398a0a2b84cc28ec297939f2c7d1e0cbf0eafbfb9f4db497c7eb",
+      "yes": false
+    },
+    {
+      "value": "7664-38-2",
+      "other": "7782-42-5",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7664-38-2\nProduct CAS: 7782-42-5",
+      "key": "388b889a22e12fa3b0c18f0723718d729bbd8a097cc81f50bfa2e11a1437c29f",
+      "yes": false
+    },
+    {
+      "value": "7664-38-2",
+      "other": "7782-42-5",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7782-42-5\nProduct CAS: 7664-38-2",
+      "key": "4942078062baaca5924f059ca968f7213cdb727e38bb64a6350b53f759623f17",
+      "yes": true
+    },
+    {
+      "value": "7664-38-2",
+      "other": "7782-42-5",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7782-42-5\nProduct CAS: 7664-38-2",
+      "key": "ff91eb32dee3dd4659d4ea1a1e0d0decc1bdc3175f8412696f4586bab4c6c126",
+      "yes": true
+    },
+    {
+      "value": "7664-38-2",
+      "other": "7782-42-5",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 7782-42-5\nIngredient CAS: 7664-38-2",
+      "key": "778579a525e5764fdb0ac968c50cdfda11a04b0b8729e10154776491c9d994ca",
+      "yes": true
+    },
+    {
+      "value": "7664-38-2",
+      "other": "7782-42-5",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 7782-42-5\nIngredient CAS: 7664-38-2",
+      "key": "b5bd1da7f400671b32ce3b0e2cf98816ff5f215a8d32384e123e0d4f1444e09d",
+      "yes": false
+    },
+    {
+      "value": "7782-42-5",
+      "other": "80-62-6",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 7782-42-5\nIngredient CAS: 80-62-6",
+      "key": "58f0143cf5acbb9f5bbbd39381c751834397718fad1f50666ce6f3e4d9d18a1d",
+      "yes": true
+    },
+    {
+      "value": "7782-42-5",
+      "other": "80-62-6",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 7782-42-5\nIngredient CAS: 80-62-6",
+      "key": "55fcec92a647560ce8a59d8c187687243a50f322bbf2163a00aaaf5f4eac0302",
+      "yes": true
+    },
+    {
+      "value": "7782-42-5",
+      "other": "80-62-6",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 7782-42-5\nProduct CAS: 80-62-6",
+      "key": "849143177a0b8d0b5ebb3bfc77393bd3d5dffd8637a264f5869c4bd57e5fcc70",
+      "yes": false
+    },
+    {
+      "value": "7782-42-5",
+      "other": "80-62-6",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 7782-42-5\nProduct CAS: 80-62-6",
+      "key": "33f145cb45ccfb5b02da519299d427107ea5140bd65659e286dfb5d82cdc2c10",
+      "yes": false
+    },
+    {
+      "value": "7782-42-5",
+      "other": "80-62-6",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 80-62-6\nProduct CAS: 7782-42-5",
+      "key": "1f193f6c5a33b6ae0f1257e01d151b7849692bebd3aadcc6135fb8c711e4d9a0",
+      "yes": true
+    },
+    {
+      "value": "7782-42-5",
+      "other": "80-62-6",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 80-62-6\nProduct CAS: 7782-42-5",
+      "key": "02d4b7c654864f3ba81ee6730530b8fa14a105fd57d02e9bf0359130e1fb68b4",
+      "yes": true
+    },
+    {
+      "value": "7782-42-5",
+      "other": "80-62-6",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 80-62-6\nIngredient CAS: 7782-42-5",
+      "key": "ae48052b1e0acbb4393fb963768eb355a0a50230d4c5d9b5c95cb0bdaeec53cf",
+      "yes": true
+    },
+    {
+      "value": "7782-42-5",
+      "other": "80-62-6",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 80-62-6\nIngredient CAS: 7782-42-5",
+      "key": "672c9fb7ef188cfbee0f9ea99341d2658652734b44f597696423066c1a9e16f7",
+      "yes": false
+    },
+    {
+      "value": "80-62-6",
+      "other": "811-97-2",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 80-62-6\nIngredient CAS: 811-97-2",
+      "key": "9cbcf8c3a6d4464b3b9d42cd18d1c2df83397185a805edceb38f38499da3e3b5",
+      "yes": true
+    },
+    {
+      "value": "80-62-6",
+      "other": "811-97-2",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 80-62-6\nIngredient CAS: 811-97-2",
+      "key": "de7ad0007eaf5bc1d3c1f254fc2fa47d74d21a964aa6781f62c831f4be120611",
+      "yes": true
+    },
+    {
+      "value": "80-62-6",
+      "other": "811-97-2",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 80-62-6\nProduct CAS: 811-97-2",
+      "key": "a8de3decac6394ea8f2c3fa18f29084d72eaea745f5383959630729d2a38618d",
+      "yes": false
+    },
+    {
+      "value": "80-62-6",
+      "other": "811-97-2",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 80-62-6\nProduct CAS: 811-97-2",
+      "key": "13ae5637e6409b2f48f74ab4566af8c012c2d37f97284fd7a8f3771d5a3edd19",
+      "yes": false
+    },
+    {
+      "value": "80-62-6",
+      "other": "811-97-2",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 811-97-2\nProduct CAS: 80-62-6",
+      "key": "afadc0066836a172340309c6e6013fb11916e0f2e02bf56610b223b79b1e2636",
+      "yes": true
+    },
+    {
+      "value": "80-62-6",
+      "other": "811-97-2",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 811-97-2\nProduct CAS: 80-62-6",
+      "key": "3b49b78e289974ccb2578bab28fd167e7d201ba84e04932491fdc2dc1a33d176",
+      "yes": true
+    },
+    {
+      "value": "80-62-6",
+      "other": "811-97-2",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 811-97-2\nIngredient CAS: 80-62-6",
+      "key": "3ec6fa10a56a93628843dc1e1ec6a8fa6205695b1e0e75560bd4c1e603e0cf6b",
+      "yes": false
+    },
+    {
+      "value": "80-62-6",
+      "other": "811-97-2",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 811-97-2\nIngredient CAS: 80-62-6",
+      "key": "b6d758caa61e6fb9cd3cd2e2c8707726b063669309d4ca6e472e84cd14997079",
+      "yes": false
+    },
+    {
+      "value": "811-97-2",
+      "other": "9004-70-0",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 811-97-2\nIngredient CAS: 9004-70-0",
+      "key": "ded46031fc8c1e1e1a90f577e176408fd4f79a7ef3642ef7678ec0dc8f1e97be",
+      "yes": true
+    },
+    {
+      "value": "811-97-2",
+      "other": "9004-70-0",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 811-97-2\nIngredient CAS: 9004-70-0",
+      "key": "11d86c8742b1bb43654628f220bea6a522da06dfc1ebd0bbc960ddbde84b1e9b",
+      "yes": true
+    },
+    {
+      "value": "811-97-2",
+      "other": "9004-70-0",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 811-97-2\nProduct CAS: 9004-70-0",
+      "key": "e4e31a777f566ea28edc61b4ef9c7436a4bc42bd93d8b7d2f3b335ae2b28e664",
+      "yes": false
+    },
+    {
+      "value": "811-97-2",
+      "other": "9004-70-0",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 811-97-2\nProduct CAS: 9004-70-0",
+      "key": "671065c9d2919b0445bbd11a577b7c8a53031c290980e33a19e721ebe00ffcad",
+      "yes": false
+    },
+    {
+      "value": "811-97-2",
+      "other": "9004-70-0",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 9004-70-0\nProduct CAS: 811-97-2",
+      "key": "7d686d2e6b5839ff74752c0d5466150220556d70407ec299aa52d08bcadaab56",
+      "yes": true
+    },
+    {
+      "value": "811-97-2",
+      "other": "9004-70-0",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 9004-70-0\nProduct CAS: 811-97-2",
+      "key": "d804e6a45227e81ab1b1a217819d55df1a72203a5cf14351938b969d1e0cf066",
+      "yes": true
+    },
+    {
+      "value": "811-97-2",
+      "other": "9004-70-0",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 9004-70-0\nIngredient CAS: 811-97-2",
+      "key": "1a4d46f2a2d0ccde32f85cebc52f4f8e9fc0590eea35ae2f844ef28b65c2faaa",
+      "yes": false
+    },
+    {
+      "value": "811-97-2",
+      "other": "9004-70-0",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 9004-70-0\nIngredient CAS: 811-97-2",
+      "key": "3c4dd0398a187765f95d8ea8ead51451ea127a5adffbe7cc459f6b839220d298",
+      "yes": false
+    },
+    {
+      "value": "9004-70-0",
+      "other": "907204-31-3",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 9004-70-0\nIngredient CAS: 907204-31-3",
+      "key": "dd7c8350aeb2222dcb6ef70bfa99693be06c2bdd8d099f4c14e12bf3da7e6cf4",
+      "yes": true
+    },
+    {
+      "value": "9004-70-0",
+      "other": "907204-31-3",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 9004-70-0\nIngredient CAS: 907204-31-3",
+      "key": "2504e7c4019fc1782a2a8a2bf986fd7147cba19971fdc18d886276b57e504096",
+      "yes": true
+    },
+    {
+      "value": "9004-70-0",
+      "other": "907204-31-3",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 9004-70-0\nProduct CAS: 907204-31-3",
+      "key": "471c4f06f5cd2da720488936849a7e5abc6f8b2e5ba8ca2bdee7e8e23c7111f3",
+      "yes": false
+    },
+    {
+      "value": "9004-70-0",
+      "other": "907204-31-3",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 9004-70-0\nProduct CAS: 907204-31-3",
+      "key": "80eb667d47cbf47e37f4e1c43f408be8c13a66e510f7074c948fbf96f664149d",
+      "yes": false
+    },
+    {
+      "value": "9004-70-0",
+      "other": "907204-31-3",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 907204-31-3\nProduct CAS: 9004-70-0",
+      "key": "98061d2d9fa5857e7d823474757dbda19da6992bf60b376a2c94c40d548fef92",
+      "yes": true
+    },
+    {
+      "value": "9004-70-0",
+      "other": "907204-31-3",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 907204-31-3\nProduct CAS: 9004-70-0",
+      "key": "f7599120fc93cd059df22d390d55135f3cc90487949e3ca5f32277740b40443e",
+      "yes": true
+    },
+    {
+      "value": "9004-70-0",
+      "other": "907204-31-3",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 907204-31-3\nIngredient CAS: 9004-70-0",
+      "key": "627d09c32b7b7ef3f53fabf0ec14be3cadba188cb1fa72292d0346169762df11",
+      "yes": true
+    },
+    {
+      "value": "9004-70-0",
+      "other": "907204-31-3",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 907204-31-3\nIngredient CAS: 9004-70-0",
+      "key": "68987e290e96ddff34378564547bcf0d7eb258f4252e9ca654d630ec3aa03475",
+      "yes": false
+    },
+    {
+      "value": "907204-31-3",
+      "other": "96-49-1",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 907204-31-3\nIngredient CAS: 96-49-1",
+      "key": "263b374ff048c61fa32edd09a222745d9758968b234f46c806d82ceb1f9a5f99",
+      "yes": true
+    },
+    {
+      "value": "907204-31-3",
+      "other": "96-49-1",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 907204-31-3\nIngredient CAS: 96-49-1",
+      "key": "d974e6dff8158564ae3b246e2143253738d439f9da063e5db065c376d65cb333",
+      "yes": true
+    },
+    {
+      "value": "907204-31-3",
+      "other": "96-49-1",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 907204-31-3\nProduct CAS: 96-49-1",
+      "key": "6be07ece1b309046043030aaa223ea14abe2b6b08cc918360592450a6b87117f",
+      "yes": false
+    },
+    {
+      "value": "907204-31-3",
+      "other": "96-49-1",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 907204-31-3\nProduct CAS: 96-49-1",
+      "key": "963151f4316e9610addacd7330834c4c7b138719115559e3e4e8831e2fff5813",
+      "yes": false
+    },
+    {
+      "value": "907204-31-3",
+      "other": "96-49-1",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 96-49-1\nProduct CAS: 907204-31-3",
+      "key": "f148309415e9ac35466e26393c79f2b22609c1799f0c4f0904b864ef71e12d79",
+      "yes": true
+    },
+    {
+      "value": "907204-31-3",
+      "other": "96-49-1",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 96-49-1\nProduct CAS: 907204-31-3",
+      "key": "06eb5fedac52e0b67f1323d45f0ad11a114a96d983ba0ac3079eb13502c7d1a7",
+      "yes": true
+    },
+    {
+      "value": "907204-31-3",
+      "other": "96-49-1",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 96-49-1\nIngredient CAS: 907204-31-3",
+      "key": "479139b33390cc9baacb2bc57e54379cde3212236df97b48a2e29e733869336c",
+      "yes": false
+    },
+    {
+      "value": "907204-31-3",
+      "other": "96-49-1",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 96-49-1\nIngredient CAS: 907204-31-3",
+      "key": "1d69a8497efa1f0e248b3f7aa7537ba5cbdbac1c01d95293f8ff13bfca8d53ce",
+      "yes": false
+    },
+    {
+      "value": "96-49-1",
+      "other": "10043-35-3",
+      "position": 0,
+      "positive": true,
+      "rule": 0,
+      "quote": "Product CAS: 96-49-1\nIngredient CAS: 10043-35-3",
+      "key": "d826da4e54d93515ffe1af33d4b35368dabb8a4922fa1a37cec686597bb6b22b",
+      "yes": true
+    },
+    {
+      "value": "96-49-1",
+      "other": "10043-35-3",
+      "position": 0,
+      "positive": true,
+      "rule": 1,
+      "quote": "Product CAS: 96-49-1\nIngredient CAS: 10043-35-3",
+      "key": "93c5181ccc70e50764a383bbb7aa6da3638ac6826888175f5b10ab6812abfe46",
+      "yes": true
+    },
+    {
+      "value": "96-49-1",
+      "other": "10043-35-3",
+      "position": 0,
+      "positive": false,
+      "rule": 0,
+      "quote": "Ingredient CAS: 96-49-1\nProduct CAS: 10043-35-3",
+      "key": "270ef2998834085371d0d6bb705b27b82899140cdb653af69336a913aa4ac017",
+      "yes": false
+    },
+    {
+      "value": "96-49-1",
+      "other": "10043-35-3",
+      "position": 0,
+      "positive": false,
+      "rule": 1,
+      "quote": "Ingredient CAS: 96-49-1\nProduct CAS: 10043-35-3",
+      "key": "d012f97059ac404724f3f7031867d1154d97832b2b9fcc7c9bf90a59639290c2",
+      "yes": false
+    },
+    {
+      "value": "96-49-1",
+      "other": "10043-35-3",
+      "position": 1,
+      "positive": true,
+      "rule": 0,
+      "quote": "Ingredient CAS: 10043-35-3\nProduct CAS: 96-49-1",
+      "key": "13285ad144a38cab8c79b09d57f08f030933a365e491aad4406d623f61692c4d",
+      "yes": true
+    },
+    {
+      "value": "96-49-1",
+      "other": "10043-35-3",
+      "position": 1,
+      "positive": true,
+      "rule": 1,
+      "quote": "Ingredient CAS: 10043-35-3\nProduct CAS: 96-49-1",
+      "key": "b5aae2d28fedad94bc0af2b0e58d07cd23c014418495e744257896aab6a569da",
+      "yes": true
+    },
+    {
+      "value": "96-49-1",
+      "other": "10043-35-3",
+      "position": 1,
+      "positive": false,
+      "rule": 0,
+      "quote": "Product CAS: 10043-35-3\nIngredient CAS: 96-49-1",
+      "key": "69a3a4f090ea1e4293b2e2035ccac3a1b1d52120fcedf9d658079d4e365eee9c",
+      "yes": true
+    },
+    {
+      "value": "96-49-1",
+      "other": "10043-35-3",
+      "position": 1,
+      "positive": false,
+      "rule": 1,
+      "quote": "Product CAS: 10043-35-3\nIngredient CAS: 96-49-1",
+      "key": "a6485ba9ac70c1abbff32cf92ca9f056dfe1538a37260ce929c4a4a377a889d3",
+      "yes": false
+    }
+  ]
+}

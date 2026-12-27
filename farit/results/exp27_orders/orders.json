@@ -1,0 +1,7677 @@
+{
+  "split": "dev",
+  "rows": [
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "layer": "native",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "arm": "P2",
+      "field": "molecular_weight",
+      "layer": "native",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P2",
+      "field": "molecular_weight",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": false,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "layer": "native",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "layer": "native",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "layer": "native",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "layer": "native",
+      "sv": false,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "layer": "native",
+      "sv": false,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P2",
+      "field": "molecular_weight",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P2",
+      "field": "molecular_weight",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": false,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": false,
+      "kind": "reading",
+      "hits": [
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "layer": "native",
+      "sv": false,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P2",
+      "field": "molecular_weight",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P2",
+      "field": "molecular_weight",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P2",
+      "field": "molecular_weight",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P2",
+      "field": "chemical_formula",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P2",
+      "field": "molecular_weight",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "P2",
+      "field": "molecular_weight",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P2",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P2",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P2",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P2",
+      "field": "product_cas_number",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P2",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P1",
+      "field": "product_cas_number",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P1",
+      "field": "molecular_weight",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P1",
+      "field": "product_cas_number",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P1",
+      "field": "chemical_formula",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P1",
+      "field": "molecular_weight",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": false,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P1",
+      "field": "product_cas_number",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P1",
+      "field": "chemical_formula",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P1",
+      "field": "molecular_weight",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "native",
+      "sv": false,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": false,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P1",
+      "field": "product_cas_number",
+      "layer": "native",
+      "sv": false,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P1",
+      "field": "chemical_formula",
+      "layer": "native",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P1",
+      "field": "product_cas_number",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P1",
+      "field": "molecular_weight",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P1",
+      "field": "product_cas_number",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P1",
+      "field": "chemical_formula",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "P1",
+      "field": "product_cas_number",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "P1",
+      "field": "chemical_formula",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P1",
+      "field": "product_cas_number",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P1",
+      "field": "chemical_formula",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P1",
+      "field": "molecular_weight",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P1",
+      "field": "product_cas_number",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P1",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P1",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P1",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P1",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": false,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "native",
+      "sv": false,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "P0",
+      "field": "product_cas_number",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P0",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P0",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P0",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "P0",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "bf16",
+      "field": "product_cas_number",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": false,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "bf16",
+      "field": "product_cas_number",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "bf16",
+      "field": "molecular_weight",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "bf16",
+      "field": "product_cas_number",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "bf16",
+      "field": "product_cas_number",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "bf16",
+      "field": "chemical_formula",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "bf16",
+      "field": "molecular_weight",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": false,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "layer": "native",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "bf16",
+      "field": "product_cas_number",
+      "layer": "native",
+      "sv": true,
+      "kind": "rows",
+      "hits": [
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "native",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_01.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_02.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_03.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_04.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_05.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_06.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_07.pdf",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_08.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_09.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_10.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "bf16",
+      "field": "product_cas_number",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_11.pdf",
+      "arm": "bf16",
+      "field": "molecular_weight",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_12.pdf",
+      "arm": "bf16",
+      "field": "product_cas_number",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_13.pdf",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_14.pdf",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_15.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "bf16",
+      "field": "product_cas_number",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "bf16",
+      "field": "chemical_formula",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_16.pdf",
+      "arm": "bf16",
+      "field": "molecular_weight",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_17.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": false,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_18.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_19.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "bf16",
+      "field": "product_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "bf16",
+      "field": "supplier_name",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "bf16",
+      "field": "substance_or_mixture",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "missing",
+      "hits": [
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "doc": "sds_20.pdf",
+      "arm": "bf16",
+      "field": "flash_point",
+      "layer": "ocr",
+      "sv": true,
+      "kind": "both",
+      "hits": [
+        [
+          true,
+          true
+        ]
+      ]
+    }
+  ]
+}

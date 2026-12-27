@@ -48,6 +48,7 @@ function workspaceNotes() {
 }
 
 function deskView() {
+  const read = researchRead();
   const prior = desk.checkpoint;
   const updated = prior ? catalog.history.filter(chapter=>!prior.chapters.includes(chapter.id)) : catalog.history.slice(-2);
   const changed = prior ? Object.keys(catalog.revisions).filter(id=>prior.revisions[id]!==catalog.revisions[id]) : [];
@@ -58,6 +59,7 @@ function deskView() {
   const last = catalog.history.at(-1);
   const resume = recent[0] || {href:last.id.startsWith("update.") ? toNode(nodes[last.id],{view:"map"}) : decisionHref(nodes[last.nodes.at(-1)]),label:last.title};
   const mark = element("button",{class:"quiet",onclick:()=>{
+    markResearchRead();
     desk.checkpoint={chapters:catalog.history.map(item=>item.id),revisions:catalog.revisions,date:new Date().toISOString()};
     saveDesk();
     byId("main").replaceChildren(deskView());
@@ -67,6 +69,8 @@ function deskView() {
       element("a",{href:resume.href},resume.label+" →"),
       element("p",{},element("b",{},"Последняя запись · "),last.outcome)),
     element("nav",{class:"guide-actions","aria-label":"Быстрые переходы"},
+      navLink(root,read?"Что нового · "+catalog.research.docs.filter(d=>read.marks[d.path]!==d.hash).length:"Что нового",{view:"catchup"}),
+      navLink(root,"Реестр утверждений",{view:"claims"}),navLink(root,"Git",{view:"git"}),
       element("a",{href:route({source:"brief-dec18",anchor:"",compare:false})},"Разбор 18 декабря"),
       element("a",{href:"exp18_mlx/index.html"},"Ротация маркеров ↗"),
       navLink(root,"Сравнить методы",{view:"audit",subset:"",sample:""}),

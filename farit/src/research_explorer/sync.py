@@ -8,21 +8,28 @@ import sys
 import time
 
 import feed
+import research_state
 from runner import atomic, LOG, ROOT
 
 
 def sync(remote, retry):
     status = LOG / "status.json"
     old = json.loads(status.read_text()) if status.exists() else {}
-    if not retry and old.get("retry_after",0) > time.time():
-        print("Пауза после ошибки. См.",status)
-        return 1
+    paused = not retry and old.get("retry_after",0) > time.time()
     state = {"started":dt.datetime.now().astimezone().isoformat(timespec="seconds"),
              "mode":"DeepSeek" if remote else "local","status":"running","model_calls":0,"sessions":[]}
     atomic(status,state)
     try:
         before = json.loads(feed.INDEX.read_text())
-        updated = feed.refresh(remote=remote,stats=state)
+        state["rechecked"] = research_state.refresh()
+        updated = 0
+        if paused:
+            state.update(retry_after=old["retry_after"], feed_error="retry pending")
+        else:
+            try:
+                updated = feed.refresh(remote=remote,stats=state)
+            except Exception as exc:
+                state.update(retry_after=time.time()+3600, feed_error=str(exc)[:500])
         after = json.loads(feed.INDEX.read_text())
         changed = sorted(k for k in before["seen"].keys() | after["seen"].keys()
                          if before["seen"].get(k)!=after["seen"].get(k)
@@ -37,6 +44,9 @@ def sync(remote, retry):
             subprocess.run(cmd+["--offline"],cwd=ROOT,check=True)
             check = subprocess.run(cmd+["--check"],cwd=ROOT,capture_output=True,text=True)
         state.update(status="review" if check.returncode else "ok",details=check.stderr[:1600])
+        if state.get("feed_error"):
+            state["status"] = "feed_error"
+            return 1
         return check.returncode
     except Exception as exc:
         state.update(status="error",error=str(exc)[:900],retry_after=time.time()+3600)

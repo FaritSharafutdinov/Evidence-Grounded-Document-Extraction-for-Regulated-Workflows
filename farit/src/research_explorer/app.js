@@ -13,7 +13,7 @@ for (const node of allNodes) {
 const getChildren = id => children.get(id) || [];
 const areas = getChildren(root.id).filter(node => node.type === "area");
 const viewNames = {
-  desk: "Обзор работы", audit: "Сравнение",
+  desk: "Обзор работы", catchup:"Что нового", claims:"Утверждения", git:"Git", audit: "Сравнение",
   intro: "Введение", map: "Карта понятий", answer: "Ответ и оценка", corpus: "Корпус SDS", evidence: "Доказательства и эксперименты",
   system: "Система и данные", decisions: "Дерево решений", history: "История",
 };
@@ -250,6 +250,7 @@ function sidePanel(node) {
       node.id === "dataset.sds" && state.graphScreen ? corpusAction() : null,
       node.type === "experiment" && state.view === "map" ? navLink(node,"Результаты и данные →",{view:"evidence",trail:""}) : null,
       catalog.audit[node.id] ? auditLink(node) : null,
+      catalog.research.docs.some(d=>d.node===node.id) ? [navLink(node,"Утверждения",{view:"claims"}),navLink(node,"История Git",{view:"git"})] : null,
       node.topic ? [fileLink(sources[node.id].href,"Оригинал ↗"),
         navLink(nodes[node.topic.node],node.topic.label+" →",{view:node.topic.view,trail:""}),
         navLink(root,"Все публикации",{view:"desk"})] : null,
@@ -575,7 +576,9 @@ function render() {
   main.dataset.view = state.view;
   main.classList.toggle("map-page", state.view === "map");
   document.body.classList.toggle("graph-screen", state.graphScreen);
-  if (state.view === "desk" || state.view === "audit") {
+  if (["catchup","claims","git"].includes(state.view)) {
+    main.replaceChildren(researchView(node));
+  } else if (state.view === "desk" || state.view === "audit") {
     main.replaceChildren(state.view === "desk" ? deskView() : auditView(node));
     const activeRecord=main.querySelector(".audit-list [aria-current]");
     if (activeRecord) {

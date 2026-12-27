@@ -20,6 +20,7 @@ import pymupdf
 import library
 import lessons
 import feed
+import research_state
 import tempfile
 import fcntl
 
@@ -403,7 +404,7 @@ def build(args):
     if args.sync_library and pending:
         raise ValueError(f"Проверьте источники перед публикацией: {problems + omissions + pending}")
     catalog = {
-        "papers": papers, "updates": updates,
+        "research": research_state.snapshot(nodes), "papers": papers, "updates": updates,
         "audit": audit_records(sources, dev),
         "issues": omissions + pending,
         "revisions": {key: expected.get(key) if item["status"]!="external" else library.digest(json.dumps(papers[key[6:]],sort_keys=True))
@@ -416,13 +417,13 @@ def build(args):
     payload = json.dumps(catalog, ensure_ascii=False, separators=(",", ":"))
     payload = payload.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
     template = (HERE / "index.html").read_text(encoding="utf-8")
-    stylesheets = ("style.css", "guide_style.css", "intro_style.css", "source_compare.css", "decisions.css", "desk.css")
+    stylesheets = ("style.css", "guide_style.css", "intro_style.css", "source_compare.css", "decisions.css", "desk.css", "research.css")
     styles = "\n".join((HERE / name).read_text(encoding="utf-8") for name in stylesheets)
     html = template.replace("/* STYLES */", styles)
     html = html.replace("/* NETWORK */", (HERE / "network.js").read_text(encoding="utf-8"))
     html = html.replace("/* GUIDE */", (HERE / "guide.js").read_text(encoding="utf-8"))
     html = html.replace("/* READING */", (HERE / "reading.js").read_text(encoding="utf-8"))
-    html = html.replace("/* APP */", (HERE / "desk.js").read_text(encoding="utf-8") +
+    html = html.replace("/* APP */", (HERE / "research.js").read_text(encoding="utf-8") + "\n" + (HERE / "desk.js").read_text(encoding="utf-8") +
                         "\n" + (HERE / "decisions.js").read_text(encoding="utf-8") +
                         "\n" + (HERE / "app.js").read_text(encoding="utf-8"))
     html = html.replace("<!-- KNOWLEDGE -->", payload)
